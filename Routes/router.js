@@ -1,4 +1,3 @@
-"use strict"
 /**
  * Авто-роутер: кожен views/pages/**\/*.ejs стає GET-маршрутом за шляхом файлу.
  *   pages/index.ejs            -> /
