@@ -1,0 +1,132 @@
+<%
+    /*
+     * Єдиний <head> для всіх сторінок. Сторінка передає лише об'єкт `page`
+     * (path, title, description, ogImage?, noindex?, article?, service?, breadcrumbs?, css?, recaptcha?).
+     * Глобальні дані — з locals.configs (див. configs.example.js).
+     */
+    const cfg = locals.configs || {}
+    const {
+        siteUrl = "", legalName = "Alpha Fleet Services Corp", phone = "", email = "",
+        address = {}, social = [], themeColor = "#1170a8"
+    } = cfg
+    const p = locals.page || {}
+    const brand = "Tacoma Truck Repair Center"
+    const abs = (u) => (/^https?:\/\//.test(u) ? u : siteUrl + (u.startsWith("/") ? u : "/" + u))
+    const canonical = siteUrl + (p.path || "/")
+    const defaultOg = "/og/default-1200x630.jpg"
+    const ogImage = abs(p.ogImage || defaultOg)
+    const isArticle = !!p.article
+    const robots = (p.noindex ? "noindex,follow" : "index,follow") + ",max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+
+    /* ---- JSON-LD ---- */
+    const business = {
+        "@type": "AutoRepair",
+        "@id": siteUrl + "/#business",
+        name: brand,
+        legalName,
+        url: siteUrl + "/",
+        telephone: "+1" + String(phone).replace(/\D/g, ""),
+        email,
+        image: abs(defaultOg),
+        logo: abs("/img/logo.svg"),
+        foundingDate: "2008",
+        address: {
+            "@type": "PostalAddress",
+            streetAddress: address.street,
+            addressLocality: address.city,
+            addressRegion: address.state,
+            postalCode: address.zip,
+            addressCountry: "US"
+        },
+        openingHoursSpecification: [{
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            opens: "08:00", closes: "18:00"
+        }],
+        areaServed: [{ "@type": "City", name: "Tacoma" }, { "@type": "City", name: "Seattle" }],
+        sameAs: social
+    }
+    const website = { "@type": "WebSite", "@id": siteUrl + "/#website", url: siteUrl + "/", name: brand, publisher: { "@id": business["@id"] } }
+    const crumbs = p.breadcrumbs || []
+    const graph = [business, website]
+    if (!isArticle) {
+        graph.push({
+            "@type": p.schemaType || "WebPage", "@id": canonical + "#webpage", url: canonical,
+            name: p.title, description: p.description, inLanguage: "en-US",
+            isPartOf: { "@id": website["@id"] }, about: { "@id": business["@id"] },
+            ...(crumbs.length ? { breadcrumb: { "@id": canonical + "#breadcrumb" } } : {})
+        })
+    }
+    if (crumbs.length) {
+        graph.push({
+            "@type": "BreadcrumbList", "@id": canonical + "#breadcrumb",
+            itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: siteUrl + c.path }))
+        })
+    }
+    if (p.service) {
+        graph.push({
+            "@type": "Service", name: p.service.name, serviceType: p.service.type, url: canonical,
+            provider: { "@id": business["@id"] }, areaServed: business.areaServed
+        })
+    }
+    if (isArticle) {
+        graph.push({
+            "@type": "BlogPosting", "@id": canonical + "#article", mainEntityOfPage: canonical,
+            headline: p.h1, description: p.description, datePublished: p.article.datePublished,
+            image: [p.article.image ? abs(p.article.image) : ogImage], inLanguage: "en-US",
+            author: { "@id": business["@id"] }, publisher: { "@id": business["@id"] }
+        })
+    }
+    const jsonld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")
+%>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><%= p.title %></title>
+    <meta name="description" content="<%= p.description %>">
+    <meta name="robots" content="<%= robots %>">
+    <link rel="canonical" href="<%= canonical %>">
+    <meta name="theme-color" content="<%= themeColor %>">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="<%= isArticle ? 'article' : 'website' %>">
+    <meta property="og:url" content="<%= canonical %>">
+    <meta property="og:title" content="<%= p.title %>">
+    <meta property="og:description" content="<%= p.description %>">
+    <meta property="og:site_name" content="<%= brand %>">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="<%= ogImage %>">
+    <meta property="og:image:alt" content="<%= p.h1 || brand %>">
+    <% if (!p.ogImage) { %><meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630"><% } %>
+    <% if (isArticle) { %><meta property="article:published_time" content="<%= p.article.datePublished %>"><% } %>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<%= p.title %>">
+    <meta name="twitter:description" content="<%= p.description %>">
+    <meta name="twitter:image" content="<%= ogImage %>">
+
+    <!-- Icons (типи відповідають реальним файлам) -->
+    <link rel="icon" href="/favicons/_favico128.jpg" type="image/jpeg" sizes="128x128" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="/favicons/_favico128.png" type="image/png" sizes="128x128" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/favicons/_favico192.jpg" type="image/jpeg" sizes="192x192">
+    <link rel="apple-touch-icon" href="/favicons/_favico180.jpg" sizes="180x180">
+    <meta name="msapplication-TileImage" content="/favicons/_favico270.jpg">
+    <meta name="msapplication-TileColor" content="#ffffff">
+
+    <!-- <link rel="manifest" href="/media-manifest.json"> -->
+
+    <!-- Fonts + styles -->
+    <%- include("../__preload_font.ejs") %>
+
+    <link rel="preload" href="<%= p.css || '/Pages/default.css' %>" as="style" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="<%= p.css || '/Pages/default.css' %>"></noscript>
+
+    <% if (p.recaptcha && locals.CAPTCHA_SITE_KEY) { %>
+        <script src="https://www.google.com/recaptcha/api.js?render=<%= locals.CAPTCHA_SITE_KEY %>" async defer></script>
+    <% } %>
+
+    <%- include("./tracking") %>
+
+    <script type="application/ld+json"><%- jsonld %></script>
+</head>

@@ -1,0 +1,58 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/contact",
+        "title": "Contact & Directions | Tacoma Truck Repair Center",
+        "description": "Call, email or visit Tacoma Truck Repair Center at 7402 Pacific Hwy E, Milton, WA. Shop hours Monday–Friday 8 a.m.–6 p.m., 24-hour roadside assistance.",
+        "h1": "Contact Tacoma Truck Repair Center",
+        "schemaType": "ContactPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Contact Tacoma Truck Repair Center", "path": "/contact"}],
+        "css": "/Pages/contact.css",
+        "recaptcha": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Contact Tacoma Truck Repair Center</h1>
+        <div class="contact-grid">
+            <section aria-labelledby="contact-info">
+                <h2 id="contact-info">Shop address &amp; hours</h2>
+                <address>
+                    <strong>Tacoma Truck Repair Center</strong><br>
+                    <%= address.street %><br>
+                    <%= address.city %>, <%= address.state %> <%= address.zip %><br>
+                    Phone: <a href="tel:<%= tel(phone) %>"><%= phone %></a><br>
+                    Email: <a href="mailto:<%= email %>"><%= email %></a>
+                </address>
+                <p><strong>Business hours:</strong> Monday–Friday, 8&nbsp;a.m.–6&nbsp;p.m.</p>
+                <p><strong>After-hours roadside assistance:</strong> 24 hours, Monday–Sunday</p>
+            </section>
+            <section aria-labelledby="contact-form">
+                <h2 id="contact-form">Send us a message</h2>
+                <p>We would love to hear from you! Fill out this form and we will get in touch with you shortly.</p>
+                <form action="/feed" id="contact" method="POST">
+                    <div class="field"><label for="name">Name <abbr title="required">*</abbr></label><input id="name" name="name" type="text" autocomplete="name" required></div>
+                    <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+                    <div class="field"><label for="email">Email <abbr title="required">*</abbr></label><input id="email" name="contact_email" type="email" autocomplete="email" required></div>
+                    <div class="field"><label for="subject">Subject <abbr title="required">*</abbr></label><input id="subject" name="subject" type="text" required></div>
+                    <div class="field"><label for="message">Comments, questions <abbr title="required">*</abbr></label><textarea id="message" name="message" rows="6" required></textarea></div>
+                    <button type="submit">Send message</button>
+                    <p id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+        <section aria-labelledby="map-title">
+            <h2 id="map-title">Find us</h2>
+            <iframe title="Map: Tacoma Truck Repair Center, <%= address.street %>, <%= address.city %>, <%= address.state %>" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2708.274571290536!2d-122.33045200000001!3d47.25033399999999!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5490f8bc12340773%3A0xd4f0f201839502d!2sAlpha+Fleet+Services!5e0!3m2!1sru!2sua!4v1425371165070" width="600" height="450" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </section>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

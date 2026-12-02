@@ -1,0 +1,553 @@
+{
+  "media": [
+    {
+      "page": "/",
+      "old": "/uploads/services/1428865423_12824624m.jpg",
+      "new": "/media/home/1428865423-12824624m",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/",
+      "old": "/uploads/services/1426120313_bb01510d7dd646ad79dc5164d87603b2.jpg",
+      "new": "/media/home/1426120313-bb01510d7dd646ad79dc5164d87603b2",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/",
+      "old": "/uploads/services/1425989568_3.jpg",
+      "new": "/media/home/1425989568-3",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/",
+      "old": "/uploads/services/1509573772_screen-shot-2017-11-01-at-30223-pm.png",
+      "new": "/media/home/1509573772-screen-shot-2017-11-01-at-30223-pm",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/why-choose-us",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/0-02-01-6e13503771c143c8a7d942ca9ee7af4a1a68e934ac66f134f62fbe5271637a4e_full.jpg",
+      "new": "/media/why-choose-us/0-02-01-6e13503771c143c8a7d942ca9ee7af4a1a68e934ac66f134f62fbe5271637a4e-full",
+      "alt": "",
+      "width": "500",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/company-profile",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/volvo_truck-1024x768.jpg",
+      "new": "/media/company-profile/volvo-truck-1024x768",
+      "alt": "",
+      "width": "550",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/meet-our-staff",
+      "old": "uploads/staff/thumbs/1628900930_4.png",
+      "new": "/media/meet-our-staff/1628900930-4",
+      "alt": "Mike Svoboda",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/meet-our-staff",
+      "old": "uploads/staff/thumbs/1628901093_5.png",
+      "new": "/media/meet-our-staff/1628901093-5",
+      "alt": "Vlad Muz",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/meet-our-staff",
+      "old": "uploads/staff/thumbs/1628900665_3.png",
+      "new": "/media/meet-our-staff/1628900665-3",
+      "alt": "Valerii Tsuk",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/meet-our-staff",
+      "old": "uploads/staff/thumbs/1631809311_16289005402.png",
+      "new": "/media/meet-our-staff/1631809311-16289005402",
+      "alt": "Tahir Usmanov",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/our-community",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/bsvfsjkskjskjss.jpg",
+      "new": "/media/our-community/bsvfsjkskjskjss",
+      "alt": "",
+      "width": "500",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/our-community",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/insta.png",
+      "new": "/media/our-community/insta",
+      "alt": "",
+      "width": "80",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/our-community",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/face.png",
+      "new": "/media/our-community/face",
+      "alt": "",
+      "width": "80",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-cleaning-prices",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/0-02-01-fcba579e39d99832dffd22aac865a1e6393053db7ab17f201d02960d6d66f8b3_full.jpg",
+      "new": "/media/dpf-cleaning-prices/0-02-01-fcba579e39d99832dffd22aac865a1e6393053db7ab17f201d02960d6d66f8b3-full",
+      "alt": "DPF Service Prices",
+      "width": "600",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-cleaning-prices",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/Freedom-Microsite-Scroll-Concept_05.png",
+      "new": "/media/dpf-cleaning-prices/freedom-microsite-scroll-concept-05",
+      "alt": "DPF Service Prices",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-cleaning-prices",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/230.png",
+      "new": "/media/dpf-cleaning-prices/230",
+      "alt": "DPF Service Prices",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/shop-repair",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/Untitled-1.jpg",
+      "new": "/media/shop-repair/untitled-1",
+      "alt": "",
+      "width": null,
+      "align": "right",
+      "external": false
+    },
+    {
+      "page": "/road-service-prices",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/truck31913newtopleft.jpg",
+      "new": "/media/road-service-prices/truck31913newtopleft",
+      "alt": "Tow Truck",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/what-we-service",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/What we service.jpg",
+      "new": "/media/what-we-service/what-we-service",
+      "alt": "Truck brake service Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/what-we-service",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/10688374_1067814926566097_8311540758461243062_o.jpg",
+      "new": "/media/what-we-service/10688374-1067814926566097-8311540758461243062-o",
+      "alt": "",
+      "width": "600",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/medium-heavy-duty-trucks",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/Semi_truck_repair_seattle.jpg",
+      "new": "/media/medium-heavy-duty-trucks/semi-truck-repair-seattle",
+      "alt": "Semi truck repair seattle",
+      "width": "500",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/autos-light-trucks",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/Preventive maitenance.jpg",
+      "new": "/media/autos-light-trucks/preventive-maitenance",
+      "alt": "Preventive maitenance",
+      "width": "500",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/thermo-king-refrigeration-service-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/thermo-king-refrigerated-trailer-repair.jpg",
+      "new": "/media/thermo-king-refrigeration-service-tacoma/thermo-king-refrigerated-trailer-repair",
+      "alt": "Thermo King refrigerator repair near me",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/thermo-king-refrigeration-service-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/thermo-king-refrigeration-repair.jpg",
+      "new": "/media/thermo-king-refrigeration-service-tacoma/thermo-king-refrigeration-repair",
+      "alt": "High-quality Refrigerator Repair Near Me Thermo King",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/refrigerated-trailer-and-reefer-repair-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/refrigerated-trailer-repair.jpg",
+      "new": "/media/refrigerated-trailer-and-reefer-repair-tacoma/refrigerated-trailer-repair",
+      "alt": "Refrigerated Trailer Service in Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/def-system-service-and-repair-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/service-DEF-system.png",
+      "new": "/media/def-system-service-and-repair-tacoma/service-def-system",
+      "alt": "Service DEF system, problems, cleaning",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/def-system-service-and-repair-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/diesel-exhaust-fluid-service.png",
+      "new": "/media/def-system-service-and-repair-tacoma/diesel-exhaust-fluid-service",
+      "alt": "DEF system repair, problems",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/def-system-service-and-repair-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/tm-iotm-krueger-lrg.jpg",
+      "new": "/media/def-system-service-and-repair-tacoma/tm-iotm-krueger-lrg",
+      "alt": "DEF filter replacement",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-filter-service-and-repair-in-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/knopka2.jpg",
+      "new": "/media/dpf-filter-service-and-repair-in-tacoma/knopka2",
+      "alt": "DPF Service Prices",
+      "width": "508",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-filter-service-and-repair-in-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/DPF-filter-service.jpg",
+      "new": "/media/dpf-filter-service-and-repair-in-tacoma/dpf-filter-service",
+      "alt": "Diesel Particulate Filter Service, DPF service Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-filter-service-and-repair-in-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/diesel-particulate-filter-service.jpg",
+      "new": "/media/dpf-filter-service-and-repair-in-tacoma/diesel-particulate-filter-service",
+      "alt": "Diesel Particulate Filter Cleaner | DPF cleaning near me",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/dpf-filter-service-and-repair-in-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/knopka3.jpg",
+      "new": "/media/dpf-filter-service-and-repair-in-tacoma/knopka3",
+      "alt": "DPF Service Prices",
+      "width": "530",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/aluminium-welding-trucks-tacoma",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/Utah-metalwork-shop-57374680_ml-1030x687.jpg",
+      "new": "/media/aluminium-welding-trucks-tacoma/utah-metalwork-shop-57374680-ml-1030x687",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/trailer-service-and-repair",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/steel-flatbed-trailer-500x500.jpg",
+      "new": "/media/trailer-service-and-repair/steel-flatbed-trailer-500x500",
+      "alt": "Trailer Repair in Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/trailer-service-and-repair",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/dry-van.jpg",
+      "new": "/media/trailer-service-and-repair/dry-van",
+      "alt": "Trailer Service in Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/trailer-service-and-repair",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/todays-refrigeratedUntitled-1.jpg",
+      "new": "/media/trailer-service-and-repair/todays-refrigerateduntitled-1",
+      "alt": "Trailer Repair Tacoma",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/24-hour-truck-service",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/02.jpg",
+      "new": "/media/24-hour-truck-service/02",
+      "alt": "24 hour truck service near me",
+      "width": "500",
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/fleet-service",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/truck-tires-michelin.jpg",
+      "new": "/media/fleet-service/truck-tires-michelin",
+      "alt": "michelin truck tires Tacoma, truck tires Seattle",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/our-hours",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/truck-clock13.jpg",
+      "new": "/media/our-hours/truck-clock13",
+      "alt": "Truck and clock illustrating 24-hour service",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness",
+      "old": "https://ustruck.com/hubfs/Imported_Blog_Media/iStock-478065667-Large-1024x779.png",
+      "new": "/media/blog-healthy-habits-on-the-road-tips-for-truck-driver-wellness/istock-478065667-large-1024x779",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/the-role-of-professional-truck-repair-shops",
+      "old": "https://cottrill.ca/wp-content/uploads/2020/06/truck-maintenance.jpg",
+      "new": "/media/blog-the-role-of-professional-truck-repair-shops/truck-maintenance",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/transmission-and-clutch-care-tips-for-your-truck",
+      "old": "https://i0.wp.com/a1emergencyroadside.com/wp-content/uploads/2023/08/Semi-Truck-Clutch-Repair-3.jpg?fit=830%2C670&ssl=1",
+      "new": "/media/blog-transmission-and-clutch-care-tips-for-your-truck/semi-truck-clutch-repair-3",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers",
+      "old": "https://assets.website-files.com/624275424be2aa305e98af7d/63517ad4d923a70dc0da1ac4_4%20Tips%20For%20Driving%20a%20Semi-Truck%20in%20Winter.jpg",
+      "new": "/media/blog-ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers/63517ad4d923a70dc0da1ac4-4-20tips-20for-20driving-20a-20semi-truck-20in-20winter",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/truck-repair-welding-techniques-and-applications",
+      "old": "https://www.tafensw.edu.au/api/assets/img?path=Course-Areas/Engineering/TAFE-NSW-Engineering-6.jpg?sc_lang=en",
+      "new": "/media/blog-truck-repair-welding-techniques-and-applications/img",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners",
+      "old": "https://extramiletx.com/wp-content/uploads/2021/09/how-to-extend-the-oil-change-interval-for-your-semi-truck.jpg",
+      "new": "/media/blog-diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners/how-to-extend-the-oil-change-interval-for-your-semi-truck",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/common-problems-with-trailer-repair-and-how-to-fix-them",
+      "old": "https://www.pensketruckrental.com/media-library/image.jpg?id=25624376&width=1245&height=700&quality=85&coordinates=0%2C0%2C0%2C1",
+      "new": "/media/blog-common-problems-with-trailer-repair-and-how-to-fix-them/image",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/managing-truck-engine-overheating",
+      "old": "https://img.fleetmaintenance.com/files/base/ebm/fm/image/2021/06/16x9/overheating_coolant.5ee8cfe03440b.60dc8d42bd411.png?auto=format,compress&fit=crop&h=278&w=500&q=45",
+      "new": "/media/blog-managing-truck-engine-overheating/overheating-coolant-5ee8cfe03440b-60dc8d42bd411",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/seasonal-changes-and-your-truck-important-maintenance-advice",
+      "old": "https://www.fueloyal.com/wp-content/uploads/2017/01/15-Tips-for-Truck-Driving-in-Winter-Weather-2.jpg",
+      "new": "/media/blog-seasonal-changes-and-your-truck-important-maintenance-advice/15-tips-for-truck-driving-in-winter-weather-2",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/blog/truck-upgrades-and-accessories-improving-performance-and-comfort",
+      "old": "https://cdn.shopify.com/s/files/1/0025/8326/5338/articles/unitruck-seotool-10775-waystoupgrade-blogbanner1_800x.jpg?v=1574693315",
+      "new": "/media/blog-truck-upgrades-and-accessories-improving-performance-and-comfort/unitruck-seotool-10775-waystoupgrade-blogbanner1-800x",
+      "alt": "",
+      "width": null,
+      "align": null,
+      "external": true
+    },
+    {
+      "page": "/specials/air-filter-replacement",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/s-l500.jpg",
+      "new": "/media/specials-air-filter-replacement/s-l500",
+      "alt": "",
+      "width": "90",
+      "align": "right",
+      "external": false
+    },
+    {
+      "page": "/specials/brake-shoes-replacement",
+      "old": "https://tacomatruck.repair/uploads/tiny/images/26755289_1538810322871381_363227934_n.jpg",
+      "new": "/media/specials-brake-shoes-replacement/26755289-1538810322871381-363227934-n",
+      "alt": "Brake shoes replacement",
+      "width": "150",
+      "align": "left",
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1703770817_truck-driver-jobs.jpeg",
+      "new": "/media/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness",
+      "alt": "Healthy Habits on the Road: Tips for Truck Driver Wellness",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1702137182_truck-repair-shop.jpeg",
+      "new": "/media/blog/the-role-of-professional-truck-repair-shops",
+      "alt": "The Role of Professional Truck Repair Shops",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1696234218_truck-transmission-clutch.jpeg",
+      "new": "/media/blog/transmission-and-clutch-care-tips-for-your-truck",
+      "alt": "Transmission and Clutch Care Tips for Your Truck",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1695044124_truck-checks-maintenance.jpeg",
+      "new": "/media/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers",
+      "alt": "Ensuring Your Truck is Ready for the Road: Vital Inspections for All Truckers",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1691423770_welding-truck.jpeg",
+      "new": "/media/blog/truck-repair-welding-techniques-and-applications",
+      "alt": "Truck Repair Welding Techniques and Applications",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1689425629_truck-oil-change.jpeg",
+      "new": "/media/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners",
+      "alt": "DIY vs. Professional Oil Changes: Weighing the Pros and Cons for Truck Owners",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1689080859_tractor-trailer.jpeg",
+      "new": "/media/blog/common-problems-with-trailer-repair-and-how-to-fix-them",
+      "alt": "Common Problems with Trailer Repair and How to Fix Them",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1688215316_truck-engine-overheat.jpeg",
+      "new": "/media/blog/managing-truck-engine-overheating",
+      "alt": "Managing Truck Engine Overheating",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1687783342_truck-maintenance-seasons.jpeg",
+      "new": "/media/blog/seasonal-changes-and-your-truck-important-maintenance-advice",
+      "alt": "Seasonal Changes and Your Truck: Important Maintenance Advice",
+      "width": null,
+      "align": null,
+      "external": false
+    },
+    {
+      "page": "/blog",
+      "old": "/uploads/blog/thumbs/1686997817_truck-upgrades.jpeg",
+      "new": "/media/blog/truck-upgrades-and-accessories-improving-performance-and-comfort",
+      "alt": "Truck Upgrades and Accessories: Improving Performance and Comfort",
+      "width": null,
+      "align": null,
+      "external": false
+    }
+  ]
+}

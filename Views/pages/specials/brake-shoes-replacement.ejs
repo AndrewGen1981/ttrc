@@ -1,0 +1,46 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/brake-shoes-replacement",
+        "title": "Brake Shoes Replacement Special | Tacoma Truck Repair Center",
+        "description": "Brake Shoes Replacement special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Brake Shoes Replacement",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Brake Shoes Replacement", "path": "/specials/brake-shoes-replacement"}],
+        "css": "/Pages/specials-brake-shoes-replacement.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Brake Shoes Replacement</h1>
+        <p><%- tools.picture("/media/specials-brake-shoes-replacement/26755289-1538810322871381-363227934-n", {"alt": "Brake shoes replacement", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "className": "media-left", "width": 150}) %> We really appreciate your loyalty to Tacoma Truck Repair Center, and we want to reward your trust with our special promotion!!!</p>
+        <p>Includes all of the following for this special coupon offer:</p>
+        <ul>
+            <li>4 High Grade Brake shoes</li>
+        </ul>
+        <ul>
+            <li>2 Brake kit</li>
+        </ul>
+        <ul>
+            <li>Brake shoes replacement labor for one axle</li>
+        </ul>
+        <ul>
+            <li>Free all around inspections</li>
+        </ul>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$179.00</dd></div>
+        <div><dt>Regular price</dt><dd>$200.00</dd></div>
+        <div><dt>You save</dt><dd>$21</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

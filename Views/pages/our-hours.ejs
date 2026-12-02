@@ -1,0 +1,65 @@
+<%
+    const { phone } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+
+    const page = {
+        "path": "/our-hours",
+        "title": "Business Hours | Tacoma Truck Repair Center",
+        "description": "Shop hours Monday-Friday, 8 a.m.-6 p.m. After-hours roadside assistance is available 24 hours, Monday-Sunday.",
+        "h1": "Business Hours",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About", "path": "/about"},
+            {"name": "Business Hours", "path": "/our-hours"}
+        ],
+        "css": "/pages/our-hours.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Business Hours</h1>
+
+                    <p>Shop hours: <b>Monday-Friday, 8&nbsp;a.m. - 6&nbsp;p.m.</b></p>
+                    <p>After-hours roadside assistance: <b>24 hours, Monday-Sunday</b>.</p>
+
+                    <div class="buttons">
+                        <a href="/appointment" class="cta-button">Request Service
+                            <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                        </a>
+
+                        <% if (phone) { %>
+                            <a href="tel:<%= tel(phone) %>" class="cta-button -gray-400">
+                                <svg><use href="/__header.svg#phone"></use></svg>
+                                Call for emergency roadside service
+                            </a>
+                        <% } %>
+                    </div>
+                </div>
+
+                <%- tools.picture("/media/our-hours", { eager: true }) %>
+            </div>
+        </section>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

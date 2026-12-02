@@ -1,0 +1,37 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/clutch-adjusment",
+        "title": "Clutch adjustment Special | Tacoma Truck Repair Center",
+        "description": "Clutch adjustment special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Clutch adjustment",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Clutch adjustment", "path": "/specials/clutch-adjusment"}],
+        "css": "/Pages/specials-clutch-adjusment.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Clutch adjustment</h1>
+        <ul>
+            <li>Clutch adjustment</li>
+            <li>Free all around inspection</li>
+        </ul>
+        <p>New customers Only.</p>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$9.99</dd></div>
+        <div><dt>Regular price</dt><dd>$39.99</dd></div>
+        <div><dt>You save</dt><dd>$30</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<%
+    const services = (locals.nav || [])
+        .find(i => i.href === "/what-we-service")?.children || [];
+
+    const page = {
+        "path": "/what-we-service",
+        "title": "Truck & Trailer Services in Tacoma, WA | TTRC",
+        "description": "Truck and trailer repair and maintenance in Tacoma and Milton, WA: engines, transmissions, DPF/DEF, reefers, welding and more.",
+        "h1": "What we Service",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "What we Service", "path": "/what-we-service"}
+        ],
+        "css": "/pages/what-we-service.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <img src="/favicons/source/logo.svg" alt="Tacoma Truck Repair Center main logo" />
+                <h1>What <b>We Service</b></h1>
+                <p>✦✦✦✦✦</p>
+                <p>Since opening our doors in Milton, WA, in 2008, Tacoma Truck Repair Center has proudly served the Greater Seattle area with dependable truck and trailer repair services. We continue to expand our capabilities to meet the growing needs of our fleet customers, offering everything from air conditioning and brake repairs to chassis work and comprehensive maintenance.</p>
+                <p>Modern commercial trucks must do more than simply stay on the road. They need to operate safely, reliably, and efficiently. Regular inspections and timely repairs are essential to preventing minor issues from becoming costly breakdowns. Even seemingly small problems can lead to more serious mechanical failures if left unaddressed. Our team helps you catch problems early, reduce downtime, and keep your equipment operating at its best.</p>
+                <p>Many members of our team have previous experience working at major truck dealerships, giving us valuable insight into both the technical and customer service sides of the industry. We believe professional truck repair should come with honest communication, personal attention, and dependable results. Why take your trucks to a dealership when Tacoma Truck Repair Center can handle your fleet's repair and maintenance needs with experienced technicians and customer-focused service?</p>
+            </div>
+        </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Services we provide",
+                    cards: services.map(s => Object.assign(s, {
+                        title: s.label,
+                        info: "Learn more…",
+                        svg: `/__header.svg#${ s.icon }`,
+                        html: `<svg class="bg"><use href="/__header.svg#${ s.icon }"></use></svg>`
+                    }))
+                }) %>
+
+            </div>
+        </section>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

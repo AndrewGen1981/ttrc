@@ -1,0 +1,102 @@
+<%
+    const page = {
+        "path": "/why-choose-us",
+        "title": "Why Choose Us | Tacoma Truck Repair Center",
+        "description": "Why fleets and owner-operators choose Tacoma Truck Repair Center: 24/7 service, ASE certified technicians, all truck brands and an 18-month, 18,000-mile warranty.",
+        "h1": "Why Choose Tacoma Truck Repair Center",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About", "path": "/about"},
+            {"name": "Why Choose Tacoma Truck Repair Center", "path": "/why-choose-us"}
+        ],
+        "css": "/pages/why-choose-us.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Why Choose <br><b>Tacoma Truck Repair Center</b></h1>
+                    
+                    <p>I want to personally <b>thank you for considering Tacoma Truck Repair Center</b>. We are committed to being your trusted partner for heavy-duty diesel truck and trailer repairs. With so many options throughout the Greater Seattle area, my team and I truly appreciate the opportunity to earn your business. Building lasting customer relationships through honest, reliable, and high-quality service is at the heart of everything we do. Our customers rely on our extensive experience and in-depth knowledge of truck and trailer repair. We understand how important it is to keep your equipment on the road, which is why we strive to provide prompt, professional, and courteous service every time.</p>
+                    <p>Explore the benefits of working with Tacoma Truck Repair Center, conveniently located in Milton, WA.</p>
+
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/why-choose-us", { alt: "", sizes: "(min-width: 768px) 720px, 100vw", eager: true, width: 500}) %>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3>We Offer <b>24/7/365 Service</b></h3>
+                <p>Our mission is to make your inconvenient situation better, from scheduled maintenance to transmission and engine overhauls our highly trained mechanics can service it. Tacoma Truck Repair Center aims to provide prompt and courteous service, high quality repairs, and far superior service than the dealerships. We guarantee that every complication will be serviced quickly, reducing vehicle downtime and inconvenience to our customers. We service all makes and models of diesel trucks and trailers.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h3><b>Full Service</b> Repair Center</h3>
+                <p>Tacoma Truck Repair Center is a well-established heavy-duty diesel truck and trailer repair company located in Milton, WA. Founded in 2008, our company continues to proudly serve the Greater Seattle area by providing honest and high quality truck repair and maintenance services. We are committed to being your preferred repair company and strive to provide cost effective and comprehensive service to meet our fleet customers needs.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3>Our capacity</h3>
+                <p>We service all makes and models including: Volvo, Freightliner, Kenworth, International, Peterbilt, Mack, Western Star, Isuzu, Transit Buses, School Buses, RV, and all types of Semi-truck Trailers.</p>
+                <p>We specialize in all engine types including: Caterpillar, Cummins, Detroit, Mercedes, Maxforce, and many more.</p>
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Our Services Review",
+                    cards: [
+                        {
+                            href: "/24-hour-truck-service",
+                            svg: "/__header.svg#life-buoy",
+                            title: "24/7 Roadside Assistance",
+                            info: "24 Hour Emergency Roadside Assistance Service in Greater Seattle Area."
+                        },{
+                            href: "/trailer-service-and-repair",
+                            svg: "/__header.svg#wrench",
+                            title: "Trailer Repair & Service",
+                            info: "Fleet Maintenance and Repair at YOUR Location."
+                        },{
+                            href: "/meet-our-staff",
+                            svg: "/__header.svg#award",
+                            title: "Meet Our Staff",
+                            info: "Highly Qualified ASE Certified Technicians."
+                        },{
+                            href: "/trailer-service-and-repair",
+                            svg: "/__header.svg#truck",
+                            title: "Meet Our Staff",
+                            info: "All Brands of Trucks Serviced."
+                        }
+                    ]
+                }) %>
+                
+            </div>
+        </section>
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

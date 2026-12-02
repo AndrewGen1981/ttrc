@@ -1,0 +1,27 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/employment",
+        "title": "Careers & Employment | Tacoma Truck Repair Center",
+        "description": "Job openings at Tacoma Truck Repair Center, an Equal Opportunity Employer.",
+        "h1": "Employment",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Employment", "path": "/employment"}],
+        "css": "/Pages/employment.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Employment</h1>
+        <p><strong> Tacoma Truck Repair Center</strong> is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, genetic information, disability or protected veteran status. If you’d like more information about your EEO rights as an applicant under the law, please <a href="https://www.dol.gov/ofccp/regs/compliance/posters/pdf/eeopost.pdf" rel="noopener noreferrer">EEO rights as an applicant (U.S. Department of Labor)</a>.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

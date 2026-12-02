@@ -1,0 +1,79 @@
+<%
+    const page = {
+        "path": "/company-profile",
+        "title": "Company Profile | Tacoma Truck Repair Center",
+        "description": "Tacoma Truck Repair Center is a well-established heavy-duty diesel truck and trailer repair company located in Milton, WA.",
+        "h1": "Company Profile",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About", "path": "/about"},
+            {"name": "Company Profile", "path": "/company-profile"}
+        ],
+        "css": "/pages/company-profile.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Company <b>Profile</b></h1>
+                    
+                    <p>Tacoma Truck Repair Center is an established heavy-duty diesel truck and trailer repair company based in Milton, WA. Founded in 2008, we proudly serve the Greater Seattle area, providing honest, high-quality truck repair and maintenance services.</p>
+                    <p>Our goal is to be your trusted repair partner by delivering reliable, cost-effective solutions tailored to meet the needs of our fleet customers. We are committed to providing comprehensive service that helps keep your trucks and trailers safe, reliable, and on the road.</p>
+
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/company-profile", {
+                    alt: "Heavy-duty diesel truck and trailer repair company",
+                    sizes: "(min-width: 768px) 720px, 100vw",
+                    eager: true, width: 550
+                }) %>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3>Experienced <b>ASE-Certified Technicians</b></h3>
+                <p>From routine maintenance to major engine and transmission overhauls, our ASE-certified technicians have the knowledge and experience to service all makes of heavy-duty trucks, including Volvo, Peterbilt, Freightliner, Kenworth, International, and more. We also specialize in flatbeds, trailers, and refrigerated trailers (reefers). Our technicians receive ongoing training to stay current with the latest repair technologies and industry advancements, ensuring your equipment gets the attention it deserves.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h3>Keep Your Fleet <b>Safe and Compliant</b></h3>
+                <p>We help keep your fleet safe and compliant with periodic safety inspections and annual DOT inspections. Our team can schedule inspections at a time that works best for your operation, minimizing downtime and keeping your vehicles on the road. We are committed to meeting the highest safety standards with every inspection.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3>Quality Repairs <b>Without the Dealership Delays</b></h3>
+                <p>At Tacoma Truck Repair Center, we combine skilled technicians, modern equipment, and efficient service processes to deliver dependable repairs at competitive prices. We offer discounted labor rates, faster turnaround times, and personalized customer service compared to major truck dealership service departments. We understand how important it is to keep your equipment on the road, so we work hard to diagnose and resolve every issue promptly and correctly the first time, helping reduce downtime and get your fleet back to work.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+    
+</body>
+</html>

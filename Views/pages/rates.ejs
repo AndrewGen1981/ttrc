@@ -1,0 +1,32 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/rates",
+        "title": "Truck Repair Rates | Tacoma Truck Repair Center",
+        "description": "Shop labor, road service and DPF cleaning rates at Tacoma Truck Repair Center.",
+        "h1": "Rates",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Rates", "path": "/rates"}],
+        "css": "/Pages/rates.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Rates</h1>
+        <ul class="card-links">
+            <li><a href="/shop-repair">Shop repair rates</a></li>
+            <li><a href="/road-service-prices">Road service &amp; towing rates</a></li>
+            <li><a href="/dpf-cleaning-prices">DPF cleaning prices</a></li>
+            <li><a href="/def-dpf-maintenance">Truck &amp; trailer wash prices</a></li>
+        </ul>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

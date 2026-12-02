@@ -1,0 +1,38 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/holiday-oil-change-discount",
+        "title": "Holiday Oil Change Discount Special | TTRC",
+        "description": "Holiday Oil Change Discount special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Holiday Oil Change Discount",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Holiday Oil Change Discount", "path": "/specials/holiday-oil-change-discount"}],
+        "css": "/Pages/specials-holiday-oil-change-discount.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Holiday Oil Change Discount</h1>
+        <p>Get our Holiday Oil Change Discount!!!</p>
+        <p>This 2017 year is almost over and we also want to give out presents to our valuable customers around holiday season.</p>
+        <p>Get your $50 discount for Filters KIT when you do exchange engine oil for your truck at Tacoma Truck Repair Center.</p>
+        <p>Also we propose you special prices for oil: Mobil Delvac or Delo 400 Heavy Duty Oil 15W40 only for $15.5/Gallon.</p>
+        <p>So don't waste your time and prepare your truck for a new season!!!</p>
+        <p>*Offer valid by <a href="https://alphafleetservice.com/appointment" rel="noopener noreferrer">appointment</a> only from December 20 till January 10.</p>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$250.00</dd></div>
+        <div><dt>Regular price</dt><dd>$340.00</dd></div>
+        <div><dt>You save</dt><dd>$90</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

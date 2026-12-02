@@ -1,0 +1,161 @@
+<%
+    const {
+        siteUrl, legalName, dbaName,
+        phone, email, address
+   } = locals.configs || {}
+
+   const tel = (v) => String(v || "").replace(/\D/g, "")
+
+    const page = {
+        "path": "/about",
+        "title": "About Us | Tacoma Truck Repair Center",
+        "description": "Tacoma Truck Repair Center is a full-service diesel truck and trailer repair shop in Milton, WA. Meet the company behind the service.",
+        "h1": "About Tacoma Truck Repair Center",
+        "schemaType": "AboutPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About Tacoma Truck Repair Center", "path": "/about"}
+        ],
+        "css": "/pages/about.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>About our company</h1>
+                    <p>Learn more about Tacoma Truck Repair Center, our commitment to quality workmanship, and the experienced team dedicated to keeping your trucks and trailers on the road throughout the Greater Seattle area.</p>
+
+                    <a href="#privacyPolicy" class="cta-button -gray-400">Check our Privacy Policy
+                        <svg><use href="/__assets.svg#shield-check"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/about", { eager: true }) %>
+            </div>
+        </section>
+
+        <article class="block">
+            <div class="inner-block">
+                <h2>Your Trusted Partner for <b>Diesel Truck &amp; Trailer Repair</b></h2>
+
+                <p>Our reputation for excellent service is built on the dedication and expertise of our team. Every day, our professionals strive to provide reliable, high-quality service and personalized attention to every customer.</p>
+                <p>At Tacoma Truck Repair Center, we believe lasting customer relationships are built on honesty, trust, and quality workmanship. Our customers rely on our extensive experience and in-depth knowledge of truck and trailer repair. We understand how important it is to keep your equipment on the road, which is why we focus on delivering prompt, dependable, and courteous service.</p>
+                <p>We are committed to maintaining the highest standards of service through skilled technicians, modern equipment, and efficient repair processes. We offer competitive labor rates, faster turnaround times, quality repairs, and personalized customer service that set us apart from major truck dealerships. Our goal is to get your equipment back on the road safely and efficiently, with every repair done right the first time.</p>
+            </div>
+        </article>
+
+        <article id="privacyPolicy" class="block -bold">
+            <div class="inner-block">
+                <h3>PRIVACY POLICY</h3>
+
+                <p>Last Updated: <u>December 2, 2026</u></p>
+                <p><b><%= legalName %></b> / dba <b><%= dbaName %></b> ("we," "us," or "our") operates the website <a href="<%= siteUrl %>"><%= siteUrl %></a> and provides 24/7 commercial truck, trailer, fleet repair, and emergency roadside assistance services (the "Services"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our shop, request emergency roadside assistance, use our website, or utilize our Services. Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not access the site or use our services.</p>
+            </div>
+        </article>
+
+        <article class="block">
+            <div class="inner-block">
+                <h3>① <b>INFORMATION</b> WE COLLECT</h3>
+                <p>We may collect information about you, your dispatchers, your drivers, and your commercial vehicles in a variety of ways. The information we may collect includes:</p>
+                
+                <ul>
+                    <li>Contact and Business Data: Name, company name, corporate billing address, email address, and telephone number. We also collect USDOT numbers, MC numbers, and fleet manager contact details where applicable.</li>
+                    <li>Real-Time Location Data: When you or your driver requests emergency 24/7 roadside assistance, we collect precise or approximate geographic location information (such as GPS coordinates, highway mile markers, or nearby landmarks) to accurately dispatch our mobile technicians to your location.</li>
+                    <li>Vehicle and Fleet Data: Information related to the trucks, trailers, or reefers brought into our shop or serviced on the road. This includes Vehicle Identification Numbers (VIN), license plate numbers, unit numbers, make, model, mileage, error codes, engine diagnostic data, and maintenance history.</li>
+                    <li>Payment and Commercial Credit Data: Financial information, such as credit card numbers, corporate billing accounts, or industry-specific fleet payment methods (e.g., Comdata, EFS, T-Chek). Most financial data is securely transferred to and processed by our third-party payment processors.</li>
+                    <li>Communication Data: Information derived from text messages (SMS), phone calls, or emails between your team (drivers/dispatchers) and our 24/7 dispatch center.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+                <h3>② USE OF <b>YOUR INFORMATION</b></h3>
+                <p>Having accurate information allows us to minimize your downtime and get your commercial vehicles back on the road safely. Specifically, we use this information to:</p>
+                
+                <ul>
+                    <li>Dispatch mobile repair technicians and service trucks immediately to your exact location for 24/7 roadside assistance.</li>
+                    <li>Diagnose mechanical issues, manage truck/trailer repair orders, and source replacement parts.</li>
+                    <li>Coordinate updates, repair status, and cost estimates in real-time with fleet managers, dispatchers, and insurance adjusters.</li>
+                    <li>Process fast roadside payments, fleet checks, or manage commercial credit accounts.</li>
+                    <li>Prevent fraudulent service calls and protect against unauthorized vehicle releases.</li>
+                    <li>Send urgent operational text messages (SMS) to drivers regarding technician ETA (Estimated Time of Arrival) or repair status.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="block">
+            <div class="inner-block">
+                <h3>③ <b>DISCLOSURE</b> OF YOUR INFORMATION</h3>
+                <p>We do not sell, rent, or trade your personal or business data to third parties. We may share information we have collected in the following specific scenarios:</p>
+                
+                <ul>
+                    <li>Fleet Owners and Employers: If a driver requests roadside service for a company-owned commercial vehicle, we share all location, diagnostic, repair data, and invoices directly with their employer or fleet management company.</li>
+                    <li>Parts and Towing Partners: We may share vehicle specifications (such as VIN or trailer model) with parts distributors or heavy-duty towing partners if a breakdown requires additional third-party roadside support.</li>
+                    <li>By Law or to Protect Rights: If required to do so by law, to respond to legal process, or to comply with Federal Motor Carrier Safety Administration (FMCSA) or Department of Transportation (DOT) regulatory audits.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+                <h3>④ SMS & TEXT MESSAGING DISCLOSURE (<b>TCPA COMPLIANCE</b>)</h3>
+                <p>By providing your mobile phone number to our <b>24/7 dispatch</b> team or through our website, you consent to receive text messages (SMS) related to your service requests (e.g., dispatch confirmations, technician ETAs, and invoices).</p>
+                
+                <ul>
+                    <li>Message and data rates may apply.</li>
+                    <li>You can opt-out of text communications at any time by replying STOP to any message received.</li>
+                    <li>SMS consent and phone numbers will not be shared, sold, or rented to third parties for marketing purposes.</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="block">
+            <div class="inner-block">
+                <h3>⑤ <b>SECURITY</b> OF YOUR INFORMATION</h3>
+                <p>We implement administrative, technical, and physical security measures to protect your data. This includes securing remote diagnostic tool data and protecting physical vehicle keys on our lot. However, please note that no method of electronic transmission over the internet or cellular networks can be guaranteed 100% secure.</p>
+            </div>
+        </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+                <h3>⑥ CONTACT US</h3>
+                <p>If you have questions or comments about this Privacy Policy, please contact us at:</p>
+
+                <ul>
+                    <li><%= legalName %> / dba <%= dbaName %>.</li>
+                    <li><address>
+                        <span><%= address.street %></span>,
+                        <span><%= address.city %></span>,
+                        <span><%= address.state %></span>,
+                        <span><%= address.zip %></span>.
+                    </address></li>
+                    <li><a href="mailto:<%= email %>"><%= email %></a></li>
+                    <li><a href="tel:<%= tel(phone) %>"><%= phone %></a></li>
+                </ul>
+                
+            </div>
+        </article>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

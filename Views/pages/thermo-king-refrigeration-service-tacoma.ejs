@@ -1,0 +1,35 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/thermo-king-refrigeration-service-tacoma",
+        "title": "Thermo King Refrigeration Repair in Tacoma | TTRC",
+        "description": "Thermo King refrigeration unit service and repair for refrigerated trucks and trailers in Tacoma, WA.",
+        "h1": "High-quality Refrigerator Repair Thermo King",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "What We Service", "path": "/what-we-service"}, {"name": "High-quality Refrigerator Repair Thermo King", "path": "/thermo-king-refrigeration-service-tacoma"}],
+        "css": "/Pages/thermo-king-refrigeration-service-tacoma.css",
+        "service": {"name": "High-quality Refrigerator Repair Thermo King", "type": "Thermo King refrigeration unit repair"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>High-quality Refrigerator Repair Thermo King</h1>
+        <p><%- tools.picture("/media/thermo-king-refrigeration-service-tacoma/thermo-king-refrigerated-trailer-repair", {"alt": "Thermo King refrigerator repair near me", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
+        <p>For suppliers and carriers of perishable food an important factor to maintain its reputation and the success of the market is the technical condition of the refrigeration equipment installed on trucks for transportation of food products. Tacoma Truck Repair Center offers its services on the repair and maintenance of thermo king trailer refrigerator repair near me. To provide these services we use own service station.</p>
+        <p>The quality and duration of trouble-free operation of refrigeration equipment depends on the purity of its installation. Our specialized service uses all the necessary equipment and experts for thermo king refrigerated trailer repair. Installation of modern refrigerators must be made in accordance with all the requirements for installing them, using the necessary equipment and test systems.</p>
+        <p>Professional maintenance of the refrigerator is a systematic approach to the inspection of all its parts. In the course of which produced a comprehensive diagnosis of refrigerated trailer repair, followed by adjustment of refrigeration equipment to the required operating parameters. Depending on the complexity and the technical condition of units, at a minimum, an annual inspection should be.</p>
+        <p>Timeliness of thermo king refrigeration service allows to get rid of the need to carry out costly repairs of refrigerators, to make partial or complete replacement of refrigeration equipment for a long time. That will allow you to save considerably on the costs of trailer maintenance and avoid potential downtime of technology. The use of original spare parts influences on the work of refrigerated trailors.</p>
+        <p><%- tools.picture("/media/thermo-king-refrigeration-service-tacoma/thermo-king-refrigeration-repair", {"alt": "High-quality Refrigerator Repair Near Me Thermo King", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
+        <p>Refrigeration units that work exclusively on the freeze, recommended thermo king refrigeration repair at least once a year. And refrigeration units that work on heating and freezing it is required at least two times for the year (usually in spring and autumn).</p>
+        <p>The main thing in this matter, that thermo king reefer repair Tacoma will be conducted by experts with the necessary qualifications. Only this will guarantee a long and distinguished service of refrigeration units. Professional service and repair of refrigerated trailers is a modern need for food carriers.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

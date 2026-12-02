@@ -1,0 +1,42 @@
+.text-link {
+    padding: 3px 1.5rem;
+
+    color: #fff;
+    background-color: hsla(from var(--accent-rose) h s l / 0.85);
+    border-radius: 2rem;
+
+    &:is(:hover, :focus-visible) {
+        background-color: var(--accent-red);
+    }
+}
+
+ul.flex-box {
+    margin-block: 3rem;
+
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+ul.flex-box li {
+    padding: 5px 1.5rem;
+
+    --c: hsl(random(auto, 0deg, 360deg, 45deg) 70% 50%);
+    --c1: hsla(from var(--c) h s l / 0.5);
+
+    border: 2px solid var(--accent-rose);
+    border-color: var(--c1);
+    border-radius: 2rem;
+
+    transition: border-color 0.25s;
+
+    user-select: none;
+
+    &:is(:hover, :focus-visible) {
+        border-color: var(--c);
+    }
+}

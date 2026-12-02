@@ -1,0 +1,51 @@
+footer {
+    padding-block: 5rem;
+    background-color: var(--header-color);
+    color: #bbb;
+}
+
+footer > * {
+    text-align: center;
+}
+
+footer article {
+    margin-inline: auto;
+    padding-block: 3rem;
+
+    width: var(--max-width);
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3.5rem;
+
+    border-bottom: 1px solid #bbb;
+}
+
+footer article > * {
+    flex: 1;
+}
+
+footer article h2 {
+    font-size: 2.8rem;
+    color: var(--accent-gold);
+}
+footer article ul {
+    list-style-type: none;
+}
+footer article a {
+    font-size: 1.25rem;
+    font-style: normal;
+    
+    text-decoration-color: var(--accent-gold);
+    text-underline-offset: 2px;
+
+    color: inherit;
+
+    display: block;
+
+    margin-bottom: 5px;
+}
+footer article a:not([href^="mailto:"]) {
+    text-transform: capitalize;
+}

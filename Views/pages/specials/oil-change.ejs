@@ -1,0 +1,39 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/oil-change",
+        "title": "Oil Change Special | Tacoma Truck Repair Center",
+        "description": "Oil Change special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Oil Change",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Oil Change", "path": "/specials/oil-change"}],
+        "css": "/Pages/specials-oil-change.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Oil Change</h1>
+        <p>Includes all of the following for this special coupon offer:</p>
+        <ul>
+            <li>Oil change labor</li>
+            <li>Rotella 15w40 Mineral Oil, Grade3 plus filter set (3 standard filters)</li>
+            <li>Free Grease truckBrake adjustment &amp; </li>
+            <li>Free all arou</li>
+        </ul>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$260.00</dd></div>
+        <div><dt>Regular price</dt><dd>$288.88</dd></div>
+        <div><dt>You save</dt><dd>$28.88</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

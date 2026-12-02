@@ -1,0 +1,87 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/trailer-service-and-repair",
+        "title": "Trailer Repair & Service in Tacoma, WA | TTRC",
+        "description": "Quality trailer repair and service in Tacoma, WA from the certified technicians at Tacoma Truck Repair Center.",
+        "h1": "Service and Trailer Repair Tacoma",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "What We Service", "path": "/what-we-service"}, {"name": "Service and Trailer Repair Tacoma", "path": "/trailer-service-and-repair"}],
+        "css": "/Pages/trailer-service-and-repair.css",
+        "service": {"name": "Service and Trailer Repair Tacoma", "type": "Trailer repair and service"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Service and Trailer Repair Tacoma</h1>
+        <p>At Tacoma Truck Repair Center we offer quality trailer repair Tacoma services. Our mechanics have been serving different models of trailers in Tacoma for a long period. Trailers with engines such as Mercedes, Caterpillar, Cummins, Mack and Detroit develop different complications. There are some parts which we know can develop complications and make your trailer behave in a certain way. Immediately you arrive at our facility, we will listen to your observation concerning the trailer, and we will diagnose the problem quickly. Even if the trailer has developed complications which make it impossible to drive it to our auto shop, you can call us for a road service where we will repair the truck from where it is stuck in Tacoma. There are many reasons why you should choose our trailer repair Tacoma, here are some:</p>
+        <ul>
+            <li>We service all models of trailers. Some of the models we service in our facility include models such as Freightliner, Volvo, Kenworth, Peterbilt, International, Western Star, Mack, Isuzu among others. Apart from trailers, we also work on semi-trailers. You can visit our facility or get in touch with us online. As qualified mechanics, we can work on your trailer and ensure it is in operation within a short period. Remember failure to repair your trailer fast can lead to delays which will cost you a lot if the trailer is used in business operations.</li>
+            <li>Quality repair on all parts of trailers. For your trailer to work at optimum, all parts of the trailer should be working well. In our facility, we can carry out services such as engine overhaul. Electrical services, radiator, brake inspection, DOT inspection service, clutch, fuel system among other services. In short, we can work on any part of your trailer. Even if it requires welding, our experienced welders can handle the job.</li>
+            <li>Preventive maintenance. For your trailer to work well, you should carry out regular preventive maintenance. We are a one-stop solution for all your preventive maintenance services. Our mechanics will work on different parts of your car to ensure it works well. We check engine diagnostics, A/C systems, fuels system, the differential unit among other parts. Your trailer will serve very well in long-distance transportation if you visit us for preventive maintenance.</li>
+            <li>Emergency repairs. For trailers which are in transit through Tacoma, you would love to have emergency services so that you can proceed with the journey. You should not be stressed, order our emergency repair services and our professional mechanics will arrive in time to work on your diesel engine. We understand the working of trailers in and out. We take the shortest time possible to serve our customers.</li>
+            <li>Quick repair services guaranteed. We use the latest and most advanced truck repair software to diagnose your trailer. All the spare parts we will fit on your trailer are genuine. You always have your trailer working as if it was new after our mechanics work on it. Our highly experienced mechanics ensure they use the right spare parts which will work well on your car. If you are looking for a way you can improve the reliability of your truck, then you need to call us for trailer repair Tacoma services.</li>
+        </ul>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <p>Flatbed Trailer</p>
+                        <p><%- tools.picture("/media/trailer-service-and-repair/steel-flatbed-trailer-500x500", {"alt": "Trailer Repair in Tacoma", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
+                    </td>
+                    <td>
+                        <p>Flatbed trailers are some of the most common types of trailers. And they also have the most common types of breakage. They are: payload corossion and chassis breackage.</p>
+                        <p>Tacoma Truck Repair Center provides different types of welding and full range of chassis repair services to help you deal with your problems.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Dry Vans</p>
+                        <p><%- tools.picture("/media/trailer-service-and-repair/dry-van", {"alt": "Trailer Service in Tacoma", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
+                    </td>
+                    <td>
+                        <p>Dry vans, otherwise known as enclosed trailers, are some of the most common freight containers for shipping cargo on the interstate. The most common problem of this type of trailers is loosing of its waterproof ability. Here our aluminium welding service can solve a problem.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Refrigerated Trailer</p>
+                        <p><%- tools.picture("/media/trailer-service-and-repair/todays-refrigerateduntitled-1", {"alt": "Trailer Repair Tacoma", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
+                    </td>
+                    <td>
+                        <p>Refrigerated trailers are primarily dry vans that are insulated and have a cooling system to keep the enclosed goods fresh. Most often breackage of this type of trailer is problems with refrigerated units.</p>
+                        <p>Tacoma Truck Repair Center can offer a repair for wide range of different refrigerated units. For more info, follow this link <a href="/carrier-refrigeration-service">tacomatruck.repair/carrier-refrigeration-service</a></p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <p>We also provide repair of the next type of trilers:</p>
+        <ul>
+            <li>Lowboy Trailers;</li>
+            <li>Step Deck Trailers;</li>
+            <li>Extendable flatbed trailers;</li>
+            <li>Stretch Single Drop Deck Trailer;</li>
+            <li>Removable gooseneck trailers (RNG);</li>
+            <li>Sidekit trailers;</li>
+            <li>Extendable double drop trailers;</li>
+            <li>Stretch RNG trailers;</li>
+            <li>Conestoga trailers.</li>
+        </ul>
+        <p>Tacoma Truck Repair Center</p>
+        <p>Contact Details:</p>
+        <p>Main address: 405 B Porter Way 98354 Tacoma, WA ,</p>
+        <p>Tel:</p>
+        <p><%= phone %></p>
+        <p>, Fax:</p>
+        <p>253-617-0626</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

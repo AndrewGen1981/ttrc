@@ -1,0 +1,60 @@
+<script>
+    // Скрипт у head виконується миттєво, блокуючи рендеринг на частку мілісекунди.
+    // Завдяки цьому браузер ОДРАЗУ дізнається, яку тему застосовувати, і блику не буде.
+    const savedTheme = localStorage.getItem("APP-LIGHTDARK-KEY") || "system"
+    document.documentElement.setAttribute("data-theme", savedTheme)
+</script>
+
+
+<!-- Titles -->
+
+<%
+    const { titles = [] } = locals
+    const { appName = "My App" } = locals.config || {}
+
+    const TITLES = [
+        appName,
+        ...(Array.isArray(titles) ? titles : [ titles ])
+    ]
+
+    const titlesString = TITLES.filter(Boolean).join(" | ")
+%>
+
+<title><%= titlesString %></title>
+
+
+<!-- Favicons -->
+
+<link rel="icon" type="image/x-icon" sizes="128x128" href="/favicons/_favico128.jpg" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/x-icon" sizes="128x128" href="/favicons/_favico128.png" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" href="/favicons/_favico192.jpg" sizes="192x192">
+
+<link rel="apple-touch-icon" href="/favicons/_favico180.jpg">
+<meta name="msapplication-TileImage" content="/favicons/_favico270.jpg">
+
+
+<!-- Standards -->
+
+<% if (locals.standards?.buttons) { %>
+    <link rel="stylesheet" href="/__standards/buttons.css">
+<% } %>
+<% if (locals.standards?.forms) { %>
+    <link rel="stylesheet" href="/__standards/forms.css">
+<% } %>
+<% if (locals.standards?.tables) { %>
+    <link rel="stylesheet" href="/__standards/tables.css">
+<% } %>
+<% if (locals.standards?.timestamps) { %>
+    <link rel="stylesheet" href="/__standards/timestamps.css">
+<% } %>
+
+
+<!-- Swal -->
+
+<% if (locals.needSwal) { %>
+    <link rel="stylesheet" href="/sweetalert2/sweetalert2.min.css">
+    <script src="/sweetalert2/sweetalert2.min.js"></script>
+
+    <link rel="stylesheet" href="/__standards/swal.css">
+<% } %>

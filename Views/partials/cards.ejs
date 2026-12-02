@@ -1,0 +1,26 @@
+<% const { label = "Key Benefits", cards = [] } = locals %>
+
+<% if (cards.length) { %>
+
+    <link rel="stylesheet" href="/partials/cards.css">
+
+    <ul class="cards" aria-label="<%= label %>">
+        <% for (const c of locals.cards || []) { %>
+            <li>
+                <a href="<%= c.href || '#' %>"
+                    <% if (c.rel) { %>rel="<%= c.rel %>"<% } %>
+                    <% if (c.target) { %>target="<%= c.target %>"<% } %>
+                >
+                    <figure>
+                        <svg><use href="<%= c.svg %>"></use></svg>
+                    </figure>
+                    <h4><%= c.title %></h4>
+                    <span><%= c.info %></span>
+
+                    <% if (c.html) { %><%- c.html %><% } %>
+                </a>
+            </li>
+        <% } %>
+    </ul>
+
+<% } %>

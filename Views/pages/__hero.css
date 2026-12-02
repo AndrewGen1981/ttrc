@@ -1,0 +1,96 @@
+.hero {
+    background-color: var(--header-color);
+
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::after {
+    content: "";
+    
+    position: absolute;
+    inset-inline: 0; bottom: 0;
+    height: clamp(96px, 17vw, 232px);
+    
+    background: var(--main-color);
+
+    -webkit-mask: url("/hero-tiles.svg") center bottom / 100% 100% no-repeat;
+    mask: url("/hero-tiles.svg") center bottom / 100% 100% no-repeat;
+    
+    pointer-events: none;
+    z-index: 1;
+}
+
+@supports not (mask: url(x)) { .hero::after { display: none; } }
+
+
+.hero .image-box {
+    margin-inline: auto;
+
+    width: 100%;
+    max-width: var(--max-width);
+
+    position: relative;
+    isolation: isolate;
+}
+
+.hero .image-box::after {
+    content: "";
+    
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to right,
+        #000000db,
+        #00000047
+    );
+
+    pointer-events: none;
+}
+
+.hero .hero-titles {
+    padding: 5rem 7rem;
+
+    position: absolute;
+    inset: 0;
+
+    display: grid;
+    align-content: center;
+    gap: 4rem;
+
+    color: #cfcfcf;
+    z-index: 1;
+}
+
+.hero .hero-titles h1 {
+    font-size: 5rem;
+    font-weight: 400;
+}
+
+.hero .hero-titles p {
+    max-width: 80ch;
+
+    font-size: 1.6rem;
+    line-height: 1.7;
+    /* text-align: justify; */
+    text-wrap: balance;
+    /* color: #ccc; */
+}
+
+.hero .hero-titles b {
+    font-size: inherit;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+.hero .image-box img {
+    width: 100%;
+
+    display: block;
+    border-radius: 5px;
+
+    object-fit: contain;
+    object-position: center;
+}

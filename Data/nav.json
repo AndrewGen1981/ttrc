@@ -1,0 +1,161 @@
+[
+    {
+        "label": "About Us",
+        "href": "/about",
+        "icon": "building-2",
+        "children": [
+            {
+                "label": "Why Choose Us",
+                "href": "/why-choose-us",
+                "icon": "award"
+            },
+            {
+                "label": "About Our Company",
+                "href": "/company-profile",
+                "icon": "building"
+            },
+            {
+                "label": "Meet Our Team",
+                "href": "/meet-our-staff",
+                "icon": "users"
+            },
+            {
+                "label": "Community Involvement",
+                "href": "/our-community",
+                "icon": "handshake"
+            },
+            {
+                "label": "Business Hours",
+                "href": "/our-hours",
+                "icon": "clock"
+            }
+        ]
+    },
+    {
+        "label": "Services",
+        "href": "/what-we-service",
+        "icon": "wrench",
+        "children": [
+            {
+                "label": "Medium- and Heavy-Duty Truck Repair",
+                "href": "/medium-heavy-duty-trucks",
+                "icon": "truck"
+            },
+            {
+                "label": "Fleet Preventive Maintenance",
+                "href": "/autos-light-trucks",
+                "icon": "clipboard-check"
+            },
+            {
+                "label": "Refrigeration Unit Repair",
+                "href": "/carrier-refrigeration-service",
+                "icon": "snowflake"
+            },
+            {
+                "label": "DEF System Service & Repair",
+                "href": "/def-system-service-and-repair-tacoma",
+                "icon": "droplets"
+            },
+            {
+                "label": "DPF Service & Repair",
+                "href": "/dpf-filter-service-and-repair-in-tacoma",
+                "icon": "filter"
+            },
+            {
+                "label": "Aluminum & Steel Welding",
+                "href": "/aluminium-welding-trucks-tacoma",
+                "icon": "flame"
+            },
+            {
+                "label": "Trailer Repair & Service",
+                "href": "/trailer-service-and-repair",
+                "icon": "truck"
+            },
+            {
+                "label": "Refrigerated Trailer Repair",
+                "href": "/refrigerated-trailer-and-reefer-repair-tacoma",
+                "icon": "snowflake"
+            },
+            {
+                "label": "Thermo King Unit Repair",
+                "href": "/thermo-king-refrigeration-service-tacoma",
+                "icon": "thermometer-snowflake"
+            },
+            {
+                "label": "24/7 Roadside Assistance",
+                "href": "/24-hour-truck-service",
+                "icon": "life-buoy"
+            },
+            {
+                "label": "Towing Services",
+                "href": "/fleet-service",
+                "icon": "fishing-hook"
+            },
+            {
+                "label": "Truck & Trailer Wash",
+                "href": "/def-dpf-maintenance",
+                "icon": "droplets"
+            }
+        ]
+    },
+    {
+        "label": "Rates & Pricing",
+        "href": "/rates",
+        "icon": "circle-dollar-sign",
+        "children": [
+            {
+                "label": "In-Shop Repair Rates",
+                "href": "/shop-repair",
+                "icon": "wrench"
+            },
+            {
+                "label": "Road Service Rates",
+                "href": "/road-service-prices",
+                "icon": "truck"
+            },
+            {
+                "label": "DPF Cleaning Prices",
+                "href": "/dpf-cleaning-prices",
+                "icon": "filter"
+            },
+            {
+                "label": "Specials",
+                "href": "/specials",
+                "icon": "badge-percent"
+            }
+        ]
+    },
+    {
+        "label": "Careers",
+        "href": "/employment",
+        "icon": "briefcase-business",
+        "children": [
+            {
+                "label": "Heavy-Duty Shop Manager",
+                "href": "/now-hiring",
+                "icon": "user-round-cog"
+            },
+            {
+                "label": "Diesel Truck Mechanic",
+                "href": "/why-work-here",
+                "icon": "wrench"
+            }
+        ]
+    },
+    {
+        "label": "Blog",
+        "href": "/blog",
+        "icon": "newspaper"
+    },
+    {
+        "label": "Contact Us",
+        "href": "/contact",
+        "icon": "phone"
+    },
+    {
+        "label": "Schedule an Appointment",
+        "href": "/appointment",
+        "icon": "calendar-check",
+        "cta": true
+    }
+]

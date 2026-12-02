@@ -1,0 +1,60 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/appointment",
+        "title": "Book a Service Appointment | Tacoma Truck Repair Center",
+        "description": "Request a service appointment for your truck or trailer. Send the form and our service advisor will confirm a time.",
+        "h1": "Request an Appointment",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Request an Appointment", "path": "/appointment"}],
+        "css": "/Pages/appointment.css",
+        "recaptcha": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Request an Appointment</h1>
+        <p>Appointment Request</p>
+        <p>Please take a moment to complete this form. Once our service advisor receives it, we will contact you to confirm your appointment time or arrange another time if your requested time was not available. </p>
+        <p>Only * fields are required, the others are helpful if you have an extra moment.</p>
+        <form method="POST" action="/appointment" id="appointment">
+            <div class="field"><label for="name">Name <abbr title="required">*</abbr></label><input autocomplete="name" id="name" name="name" required="" type="text"/></div>
+            <div class="field"><label for="email">Email <abbr title="required">*</abbr></label><input autocomplete="email" id="email" name="email" required="" type="email"/></div>
+            <div class="field"><label for="address">Address</label><input autocomplete="street-address" id="address" name="address" type="text"/></div>
+            <div class="field"><label for="city">City</label><input autocomplete="address-level2" id="city" name="city" type="text"/></div>
+            <div class="field"><label for="state">State</label><select autocomplete="address-level1" id="state" name="state"> <option value="">Select…</option><option value="Alabama">Alabama</option><option value="Alaska">Alaska</option><option value="Arizona">Arizona</option><option value="Arkansas">Arkansas</option><option value="California">California</option><option value="Colorado">Colorado</option><option value="Connecticut">Connecticut</option><option value="Delaware">Delaware</option><option value="District of Columbia">District of Columbia</option><option value="Florida">Florida</option><option value="Georgia">Georgia</option><option value="Hawaii">Hawaii</option><option value="Idaho">Idaho</option><option value="Illinois">Illinois</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Kansas">Kansas</option><option value="Kentucky">Kentucky</option><option value="Louisiana">Louisiana</option><option value="Maine">Maine</option><option value="Maryland">Maryland</option><option value="Massachusetts">Massachusetts</option><option value="Michigan">Michigan</option><option value="Minnesota">Minnesota</option><option value="Mississippi">Mississippi</option><option value="Missouri">Missouri</option><option value="Montana">Montana</option><option value="Nebraska">Nebraska</option><option value="Nevada">Nevada</option><option value="New Hampshire">New Hampshire</option><option value="New Jersey">New Jersey</option><option value="New Mexico">New Mexico</option><option value="New York">New York</option><option value="North Carolina">North Carolina</option><option value="North Dakota">North Dakota</option><option value="Ohio">Ohio</option><option value="Oklahoma">Oklahoma</option><option value="Oregon">Oregon</option><option value="Pennsylvania">Pennsylvania</option><option value="Rhode Island">Rhode Island</option><option value="South Carolina">South Carolina</option><option value="South Dakota">South Dakota</option><option value="Tennessee">Tennessee</option><option selected="selected" value="Texas">Texas</option><option value="Utah">Utah</option><option value="Vermont">Vermont</option><option value="Virginia">Virginia</option><option value="Washington">Washington</option><option value="West Virginia">West Virginia</option><option value="Wisconsin">Wisconsin</option><option value="Wyoming">Wyoming</option><option value="Armed Forces Americas">Armed Forces Americas</option><option value="Armed Forces Europe">Armed Forces Europe</option><option value="Armed Forces Pacific">Armed Forces Pacific</option> </select></div>
+            <div class="field"><label for="zip_code">ZIP Code</label><input autocomplete="postal-code" id="zip_code" name="zip_code" type="text"/></div>
+            <div class="field"><label for="daytime_phone">Daytime Phone <abbr title="required">*</abbr></label><input autocomplete="tel" id="daytime_phone" inputmode="tel" name="daytime_phone" required="" type="tel"/></div>
+            <div class="field"><label for="alternate_phone">Alternate Phone</label><input autocomplete="tel" id="alternate_phone" inputmode="tel" name="alternate_phone" type="tel"/></div>
+            <p>Best Contact Method	</p>
+            <p><input id="cont_met1" name="contact_method" type="radio" value="Email"/> <label for="cont_met1">Email</label></p>
+            <p><input checked="" id="cont_met2" name="contact_method" type="radio" value="Phone"/> <label for="cont_met2">Phone</label></p>
+            <p><input id="cont_met3" name="contact_method" type="radio" value="Alternate Phone"/> <label for="cont_met3">Alternate Phone</label></p>
+            <p>Will you be waiting or need a ride?</p>
+            <p><input checked="" id="wait_or_ride1" name="wait_or_ride" type="radio" value="I would like to wait in your waiting room"/> <label for="wait_or_ride1">I would like to wait in your waiting room</label></p>
+            <p><input id="wait_or_ride2" name="wait_or_ride" type="radio" value="I would like to arrange a shuttle ride"/> <label for="wait_or_ride2">I would like to arrange a shuttle ride</label></p>
+            <p><input id="wait_or_ride3" name="wait_or_ride" type="radio" value="I have a ride"/> <label for="wait_or_ride3">I have a ride</label></p>
+            Date/Time Requested
+            <div class="field"><label for="date1">Date - 1st Choice <abbr title="required">*</abbr></label><input id="date1" name="date1" required="" type="date"/></div>
+            <div class="field"><label for="date2">Date - 2st Choice <abbr title="required">*</abbr></label><input id="date2" name="date2" required="" type="date"/></div>
+            <div class="field"><label for="time_slot1">Time slot</label><input id="time_slot1" name="time_slot1" type="text"/></div>
+            <div class="field"><label for="time_slot2">Time slot</label><input id="time_slot2" name="time_slot2" type="text"/></div>
+            Vehicle & Service Information
+            <div class="field"><label for="car_make">Car Make</label><input id="car_make" name="car_make" type="text"/></div>
+            <div class="field"><label for="model">Model</label><input id="model" name="model" type="text"/></div>
+            <div class="field"><label for="year">Year</label><input id="year" name="year" type="text"/></div>
+            <div class="field"><label for="descr">Describe problem and or services needed <abbr title="required">*</abbr></label><textarea id="descr" name="descr" required=""></textarea></div>
+            <button type="submit">Submit</button>
+            <p aria-live="polite" id="form-status" role="status"></p>
+        </form>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

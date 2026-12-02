@@ -1,0 +1,19 @@
+#privacyPolicy {
+    scroll-margin: 7rem;
+}
+
+.inner-block ul {
+    margin-top: 2rem;
+    list-style: inside;
+}
+.inner-block ul li {
+    margin-left: 5rem;
+    margin-bottom: 3rem;
+
+    margin-trim: block;
+
+    & address {
+        display: inline-block;
+        color: var(--accent-red);
+    }
+}

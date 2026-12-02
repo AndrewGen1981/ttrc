@@ -1,0 +1,99 @@
+ul.staff-list li {
+    margin: 5rem auto;
+    padding: 2rem;
+
+    width: min(125ch, 100%);
+
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-areas: "pic info";
+    gap: 5rem;
+}
+ul.staff-list li:nth-child(even) {
+    grid-template-columns: 1fr 300px;
+    grid-template-areas: "info pic";
+
+    background-color: #81818112;
+}
+
+/* Picture */
+
+ul.staff-list li picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: clip;
+    position: relative;
+
+    grid-area: pic;
+}
+
+ul.staff-list li picture::after {
+    content: "";
+    position: absolute;
+
+    inset: 0;
+
+    background-color: #1212121a;
+    clip-path: ellipse(100% 100% at 0 0);
+
+    transition: transform 0.25s;
+}
+
+ul.staff-list li:nth-child(even) picture::after {
+    clip-path: ellipse(100% 100% at 100% 0);
+}
+
+ul.staff-list li:nth-child(odd):is(:hover, :focus-visible) picture::after {
+    transform: translate(-100%, -100%);
+}
+ul.staff-list li:nth-child(even):is(:hover, :focus-visible) picture::after {
+    transform: translate(100%, -100%);
+}
+
+ul.staff-list li img {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+
+    outline: 1px solid #7b7b7b38;
+    border-radius: 5px;
+}
+
+
+/* Info */
+
+ul.staff-list li .info {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+
+    grid-area: info;
+}
+ul.staff-list li .info h4 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    font-size: 3rem;
+}
+ul.staff-list li .info h4 svg {
+    width: 24px;
+    height: 24px;
+    aspect-ratio: 1;
+    fill: none;
+    stroke: var(--accent-red);
+    stroke-width: 2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+ul.staff-list li .info h5 {
+    font-size: 1.6rem;
+    color: var(--accent-rose);
+}
+ul.staff-list li .info p {
+    max-width: 80ch;
+    text-align: unset;
+    text-wrap: balance;
+}

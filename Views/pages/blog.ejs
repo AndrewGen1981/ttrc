@@ -1,0 +1,40 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const posts = locals.posts || []
+    const page = {
+        "path": "/blog",
+        "title": "Truck Repair & Maintenance Blog | Tacoma Truck Repair Center",
+        "description": "Maintenance advice, repair guides and trucking tips from the team at Tacoma Truck Repair Center.",
+        "h1": "Blog",
+        "schemaType": "CollectionPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}],
+        "css": "/Pages/blog.css",
+    }
+    const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Blog</h1>
+        <ul class="post-list">
+            <% posts.forEach((post, i) => { %>
+            <li>
+                <article>
+                    <%- tools.picture("/media/blog/" + post.slug, { alt: "", sizes: "(min-width: 768px) 320px, 100vw", eager: i === 0, className: "post-thumb" }) %>
+                    <h2><a href="<%= post.path %>"><%= post.title %></a></h2>
+                    <p><time datetime="<%= post.date %>"><%= fmt(post.date) %></time></p>
+                    <p><%= post.excerpt %></p>
+                </article>
+            </li>
+            <% }) %>
+        </ul>
+        <%# TODO: пагінація (?page=N): self-canonical на кожну сторінку, <a rel="next"> не потрібен для Google, але корисний для UX %>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

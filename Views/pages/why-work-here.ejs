@@ -1,0 +1,42 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/why-work-here",
+        "title": "Heavy-Duty Diesel Mechanic Job in Tacoma | TTRC",
+        "description": "Family-owned heavy-duty diesel truck and trailer repair shop is hiring an experienced semi-truck mechanic in Tacoma, WA.",
+        "h1": "Heavy-Duty Diesel Truck Mechanic Needed",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Employment", "path": "/employment"}, {"name": "Heavy-Duty Diesel Truck Mechanic Needed", "path": "/why-work-here"}],
+        "css": "/Pages/why-work-here.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Heavy-Duty Diesel Truck Mechanic Needed</h1>
+        <section>
+            Family owned independent, Full Service Heavy-Duty Diesel Truck and Trailer Repair Facility is looking for an experienced, self motivated mechanic for semi trucks. We specialize on Volvo, Freightliner, Kenworth, Peterbilt semi trucks.
+            Our dream mechanic will have
+            - 3-5 years experience as a mechanic
+            - Shown the ability to be teachable, to learn new skills and to diagnose problems
+            - Diesel engines (Cat, Cummins, Detroit) maintenance, troubleshooting, repair & and rebuild
+            - Transmission maintenance, troubleshooting, repair & rebuild
+            - Hydraulic troubleshooting & repair on cylinders, pumps & motors
+            - Electrical troubleshooting & Computer diagnostics & repair
+            - Brake & clutch troubleshooting & repair
+            - Welding & Fabrication
+        </section>
+        <section>
+            This is a wrench turning position with management opportunities.
+            Please send your cover letter and resume detailing your experience.
+        </section>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

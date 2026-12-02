@@ -1,0 +1,38 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/free-computer-scan-of-your-truck",
+        "title": "Free computer scan of your truck! Special | TTRC",
+        "description": "Free computer scan of your truck! special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Free computer scan of your truck!",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Free computer scan of your truck!", "path": "/specials/free-computer-scan-of-your-truck"}],
+        "css": "/Pages/specials-free-computer-scan-of-your-truck.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Free computer scan of your truck!</h1>
+        <p>Free computer scan of your truck!</p>
+        <p>Hello, we would like to thank all our customers for their loyalty to Tacoma Truck Repair Center.</p>
+        <p>We offer fair and honest prices in the semi truck repair industry.</p>
+        <p>From November 15th- December 15th, we are offering a FREE computer scan of your truck*</p>
+        <p>Do not hesitate to use our special offer!</p>
+        <p>*By appointments only. Call for software availability for your truck. $60 computer scan fee will be waived. Hourly rate of $89/hour starts when the computer is plugged into the truck.</p>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$0.00</dd></div>
+        <div><dt>Regular price</dt><dd>$60.00</dd></div>
+        <div><dt>You save</dt><dd>$60</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[
+  {
+    "from": "/24-hour-emergency-service-in-dfw-metroplex-area",
+    "to": "/why-choose-us",
+    "status": 301,
+    "note": "порожня сторінка (лише заголовок)"
+  },
+  {
+    "from": "/fleet-maintenance-and-repair-at-your-location",
+    "to": "/why-choose-us",
+    "status": 301,
+    "note": "порожня сторінка (лише заголовок)"
+  },
+  {
+    "from": "/very-well-qualified-automotive-service-technicians",
+    "to": "/why-choose-us",
+    "status": 301,
+    "note": "порожня сторінка (лише заголовок)"
+  },
+  {
+    "from": "/seriously-committed-to-diesel-engine-trucks",
+    "to": "/why-choose-us",
+    "status": 301,
+    "note": "порожня сторінка (лише заголовок)"
+  }
+]

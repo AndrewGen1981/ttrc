@@ -1,0 +1,138 @@
+<script>
+    // Скрипт у head виконується миттєво, блокуючи рендеринг на частку мілісекунди.
+    // Завдяки цьому браузер ОДРАЗУ дізнається, яку тему застосовувати, і блику не буде.
+    const savedTheme = localStorage.getItem("APP-LIGHTDARK-KEY") || "system"
+    document.documentElement.setAttribute("data-theme", savedTheme)
+</script>
+
+
+<%
+    const navItems = locals.nav || []
+    const current = (locals.page || {}).path
+    
+    const { phone = "", social = {} } = locals.configs || {}
+    const { instagram, facebook, tiktok } = social
+    
+    const e = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;")
+    const isActive = (it) => it.href === current || (it.children || []).some(isActive)
+
+    const renderNav = (items) => items.map((it) => {
+        const kids = it.children || []
+        const cls = [ kids.length ? "has-sub" : "", it.cta ? "cta" : "", isActive(it) ? "is-active" : "" ].filter(Boolean).join(" ")
+        const link = `<a href="${ e(it.href) }"${ it.href === current ? ' aria-current="page"' : "" }><svg><use href="__header.svg#${ it.icon }"></use></svg>${ e(it.label) }</a>`
+        if (!kids.length) return `<li${cls ? ` class="${cls}"` : ""}>${link}</li>`
+        const id = "sub-" + it.href.replace(/\W+/g, "-")
+        return `<li class="${cls}">${link}<button type="button" class="sub-toggle" aria-expanded="false" aria-controls="${id}"><span class="visually-hidden">Toggle ${e(it.label)} submenu</span></button><ul id="${id}" class="sub-items">${renderNav(kids)}</ul></li>`
+    }).join("")
+%>
+
+
+<link rel="stylesheet" href="/partials/header.css">
+
+<% if (locals.needSwal) { %>
+    <link rel="stylesheet" href="/sweetalert2/sweetalert2.min.css">
+    <script src="/sweetalert2/sweetalert2.min.js"></script>
+<% } %>
+
+
+<header>
+    <div class="header-line -top">
+
+        <dl>
+            <dt><svg><use href="/__header.svg#clock"></use></svg></dt>
+            <dd>
+                <strong>Monday-Friday</strong>
+                <span>8&nbsp;am - 6&nbsp;pm</span>
+            </dd>
+        </dl>
+        <dl>
+            <dt><svg><use href="/__header.svg#rotate-cw-clock"></use></svg></dt>
+            <dd>
+                <strong>After-Hours Road Service</strong>
+                <span>24 hours, Mon-Sun</span>
+            </dd>
+        </dl>
+        <dl>
+            <dt><svg><use href="/__header.svg#phone"></use></svg></dt>
+            <dd>
+                <strong>Call Us</strong>
+                <a href="tel:<%= String(phone).replace(/\D/g, '') %>"><%= phone %></a>
+            </dd>
+        </dl>
+        <% if (instagram) { %>
+            <dl>
+                <!-- <dt><svg><use href="/__header.svg#camera"></use></svg></dt> -->
+                <dd>
+                    <strong>Explore Us</strong>
+                    <a href="<%= instagram %>" rel="me noopener noreferrer" target="_blank">Instagram</a>
+                </dd>
+            </dl>
+        <% } %>
+        <% if (facebook) { %>
+            <dl>
+                <!-- <dt><svg><use href="/__header.svg#heart"></use></svg></dt> -->
+                <dd>
+                    <strong>Follow Us</strong>
+                    <a href="<%= facebook %>" rel="me noopener noreferrer" target="_blank">Facebook</a>
+                </dd>
+            </dl>
+        <% } %>
+        <% if (tiktok) { %>
+            <dl>
+                <!-- <dt><svg><use href="/__header.svg#eighth-note"></use></svg></dt> -->
+                <dd>
+                    <strong>Catch Us</strong>
+                    <a href="<%= tiktok %>" rel="me noopener noreferrer" target="_blank">TikTok</a>
+                </dd>
+            </dl>
+        <% } %>
+
+        <select name="lightDark" id="lightDark">
+            <option value="system" selected>🌒 System</option>
+            <option value="light">☀️ Light</option>
+            <option value="dark">🌑 Dark</option>
+        </select>
+
+    </div>
+
+    <hr>
+
+    <div class="header-line -bottom">
+        <a class="logo" href="/" aria-label="Tacoma Truck Repair Center — home">
+            <img src="/favicons/source/logo-gold.png" width="37" height="37" alt="Tacoma Truck Repair Center" />
+            <span>TacomaTruck.Repair</span>
+        </a>
+        <nav id="primary-nav" aria-label="Primary">
+            <ul><%- renderNav(navItems) %></ul>
+        </nav>
+    </div>
+</header>
+
+
+<script defer>
+    const lightDark = document.getElementById("lightDark")
+
+    if (lightDark) {
+
+        // Беремо тему, яку head вже витягнув з localStorage
+        const currentTheme = document.documentElement.getAttribute("data-theme") || "system";
+        lightDark.value = currentTheme;
+
+        lightDark.addEventListener("change", () => {
+            const newValue = lightDark.value
+            localStorage.setItem("APP-LIGHTDARK-KEY", newValue)
+
+            // Для плавного переходу при зміні теми. Браузер сам зробить плавний перехід між станами "до" та "після"
+
+            if (document.startViewTransition) {
+                document.startViewTransition(() => {
+                    document.documentElement.setAttribute("data-theme", newValue)
+                })
+            } else {
+                // Фолбек для старих браузерів
+                document.documentElement.setAttribute("data-theme", newValue)
+            }
+        })
+    }
+
+</script>

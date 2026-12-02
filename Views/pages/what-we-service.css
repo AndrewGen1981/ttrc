@@ -1,0 +1,79 @@
+.block.-header h1 {
+    font-size: 6.5rem;
+    text-align: center;
+
+    & b {
+        color: var(--accent-red);
+    }
+}
+
+.block.-header p {
+    margin-inline: auto;
+    max-width: 115ch;
+}
+
+.block ul.cards li a {
+    position: relative;
+    overflow: clip;
+}
+
+.block ul.cards li a span {
+    color: #fff;
+}
+
+.block ul.cards li figure {
+    background-color: transparent;
+}
+
+.block ul.cards li svg {
+    transition:
+        stroke 0.25s ease,
+        transform 0.25s ease;
+}
+
+.block ul.cards li figure svg {
+    --size: 5rem;
+
+    width: var(--size);
+    height: var(--size);
+
+    stroke: var(--accent-gold);
+}
+
+.block ul.cards li svg.bg {
+    --size: 15rem;
+
+    width: var(--size);
+    height: var(--size);
+
+    fill: none;
+    stroke: #c3b13a45;
+    stroke-width: 3px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    opacity: 0.05;
+
+    position: absolute;
+    right: 0; bottom: 0;
+
+    transform: translate(25%, 25%);
+}
+
+.block ul.cards li:is(:hover, :focus-visible) {
+
+    & span {
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    & svg {
+        transform: translate(-25%, -25%);
+    }
+    & svg:not(.bg) {
+        stroke: #fff;
+    }
+    & svg.bg {
+        stroke: #c3b13a;
+    }
+}

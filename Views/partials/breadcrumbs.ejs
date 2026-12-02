@@ -1,0 +1,17 @@
+<% const crumbs = (locals.page || {}).breadcrumbs || [] %>
+<% if (crumbs.length > 1) { %>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+        <% crumbs.forEach((c, i) => { %>
+            <li>
+                <% if (i < crumbs.length - 1) { %>
+                    <a href="<%= c.path %>"><%= c.name %></a>
+                    <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                <% } else { %>
+                    <span aria-current="page"><%= c.name %></span>
+                <% } %>
+            </li>
+        <% }) %>
+    </ol>
+</nav>
+<% } %>

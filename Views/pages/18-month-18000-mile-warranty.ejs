@@ -1,0 +1,29 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/18-month-18000-mile-warranty",
+        "title": "18-Month, 18,000-Mile Warranty | Tacoma Truck Repair Center",
+        "description": "Full-service heavy-duty diesel truck and trailer repair in Milton, WA since 2008, serving the Greater Seattle area.",
+        "h1": "18 Month, 18,000 Mile Warranty",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "About", "path": "/about"}, {"name": "Why Choose Us", "path": "/why-choose-us"}, {"name": "18 Month, 18,000 Mile Warranty", "path": "/18-month-18000-mile-warranty"}],
+        "css": "/Pages/18-month-18000-mile-warranty.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>18 Month, 18,000 Mile Warranty</h1>
+        <p>Tacoma Truck Repair Center is a well-established heavy-duty diesel truck and trailer repair company located in Milton, WA. Founded in 2008, our company continues to proudly serve the Greater Seattle area by providing honest and high quality truck repair and maintenance services. We are committed to being your preferred repair company and strive to provide cost effective and comprehensive service to meet our fleet customers needs.</p>
+        <p>We service all makes and models including: Volvo, Freightliner, Kenworth, International, Peterbilt, Mack, Western Star, Isuzu, Transit Buses, School Buses, RV, and all types of Semi–truck Trailers.</p>
+        <p>We specialize in all engine types including: Caterpillar, Cummins, Detroit, Mercedes, Maxforce, and many more.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,53 @@
+.vehicles {
+    margin-inline: auto;
+    padding-block: 3rem;
+
+    width: var(--max-width);
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(65rem, 100%), 1fr));
+    gap: 2rem;
+}
+
+.vehicles .vehicle-info {
+    display: grid;
+    align-content: center;
+    gap: 2rem;
+}
+.vehicles .vehicle-info :is(p, strong) {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    text-wrap: balance;
+}
+
+.vehicles .vehicle-info .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.vehicles ul.vehicle-makes {
+    list-style: none;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
+    gap: 1rem;
+}
+
+.vehicles ul.vehicle-makes li {
+    padding: 2rem;
+
+    background-color: #fbfbfb;
+    box-shadow: #8f8f8f 1px 1px 6px 0;
+
+    border-radius: 5px;
+}
+
+.vehicles ul.vehicle-makes li img {
+    width: 100%;
+    aspect-ratio: 1;
+    
+    display: block;
+    object-fit: contain;
+    object-position: center;
+}

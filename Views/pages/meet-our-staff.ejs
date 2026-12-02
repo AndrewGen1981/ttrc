@@ -1,0 +1,117 @@
+<%
+    const page = {
+        "path": "/meet-our-staff",
+        "title": "Meet Our Staff | Tacoma Truck Repair Center",
+        "description": "Meet the managers and diesel technicians of Tacoma Truck Repair Center.",
+        "h1": "Meet Our Staff",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About", "path": "/about"},
+            {"name": "Meet Our Staff", "path": "/meet-our-staff"}
+        ],
+        "css": "/pages/meet-our-staff.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <%
+        const staff = [
+            {
+                image: "mike",
+                name: "Mike Svoboda",
+                svg: "__staff.svg#users-round",
+                position: "General Manager",
+                info: "Mike brings extensive experience in diesel mechanics and shop management. He assists customers with service appointments, parts ordering, repair updates, and general inquiries, making sure every customer receives knowledgeable and helpful service."
+            },{
+                image: "muz",
+                name: "Vlad Muz",
+                svg: "__staff.svg#bolt",
+                position: "Operations Manager",
+                info: "Vlad is an experienced master diesel technician specializing in major and minor truck repairs, engine overhauls, and equipment maintenance. His expertise includes air conditioning systems, air and hydraulic brakes, preventive maintenance, DOT inspections, safety checks, and diesel equipment tune-ups."
+            },{
+                image: "tsuk",
+                name: "Valerii Tsuk",
+                svg: "__staff.svg#engine",
+                position: "Lead Technician",
+                info: "A Universal Technical Institute graduate, Valerii specializes in diesel truck diagnostics, major and minor repairs, preventive maintenance, DOT inspections, and safety checks. His additional expertise in electrical troubleshooting and gas and arc welding makes him a valuable member of our repair team."
+            },{
+                image: "tahir",
+                name: "Tahir Usmanov",
+                svg: "__staff.svg#wand",
+                position: "Technician & Welding Specialist",
+                info: "Tahir has extensive experience in automotive and diesel truck repair, handling everything from tire changes, brake service, clutches, and transmissions to truck and trailer alignment. His skills also include air brakes, air and spring suspensions, welding, and tire maintenance."
+            }
+        ]
+    %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Meet <b>Our Staff</b></h1>
+                    
+                    <p>At <b>Tacoma Truck Repair Center</b>, we've brought together a dedicated team of skilled professionals who take pride in providing exceptional service and personal attention to every customer.</p>
+
+                    <a href="/appointment" class="cta-button">Let's Connect
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/meet-our-staff", {
+                    alt: "Our Staff",
+                    sizes: "(min-width: 768px) 720px, 100vw",
+                    eager: true,
+                    width: 500
+                }) %>
+            </div>
+        </section>
+
+        <article class="block">
+            <div class="inner-block">
+                <h3>Get to know the people behind our work - <b>meet our team!</b></h3>
+
+                <ul class="staff-list" aria-label="Our team">
+                    <% for (const p of staff) { %>
+                        <li>
+                            <picture>
+                                <source type="image/avif" srcset="/media/meet-our-staff/staff/<%= p.image %>.avif">
+                                <source type="image/webp" srcset="/media/meet-our-staff/staff/<%= p.image %>.webp">
+                                <img src="/media/meet-our-staff/staff/<%= p.image %>.webp"
+                                    alt="<%= p.name %>, <%= p.position %>"
+                                    width="350" height="350"
+                                    loading="lazy" decoding="async">
+                            </picture>
+                            <div class="info">
+                                <h4>
+                                    <svg><use href="<%= p.svg %>"></use></svg>
+                                    <%= p.name %>
+                                </h4>
+                                <h5><%= p.position %></h5>
+                                <p><%= p.info %></p>
+                            </div>
+                        </li>
+                    <% } %>
+                </ul>
+            </div>
+        </article>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

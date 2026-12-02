@@ -1,0 +1,37 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/dot-inspection",
+        "title": "D.O.T. Inspection Special | Tacoma Truck Repair Center",
+        "description": "D.O.T. Inspection special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "D.O.T. Inspection",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "D.O.T. Inspection", "path": "/specials/dot-inspection"}],
+        "css": "/Pages/specials-dot-inspection.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>D.O.T. Inspection</h1>
+        <p>All 6 levels of D.O.T. Inspection:</p>
+        <ul>
+            <li>$30 - TRUCK;</li>
+            <li>$15 - TRAILER.</li>
+        </ul>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$30.00</dd></div>
+        <div><dt>Regular price</dt><dd>$50.00</dd></div>
+        <div><dt>You save</dt><dd>$20</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

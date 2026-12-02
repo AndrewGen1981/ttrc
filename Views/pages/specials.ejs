@@ -1,0 +1,138 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials",
+        "title": "Truck Repair Specials & Coupons | Tacoma Truck Repair Center",
+        "description": "Coupons and discounts on oil changes, brakes, filters, batteries and inspections for trucks at Tacoma Truck Repair Center.",
+        "h1": "Truck Repair Specials",
+        "schemaType": "CollectionPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Truck Repair Specials", "path": "/specials"}],
+        "css": "/Pages/specials.css",
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Truck Repair Specials</h1>
+        <ul class="specials-list">
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/air-filter-replacement">Air Filter Replacement</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$15.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$30.00</dd></div>
+                    <div><dt>You save</dt><dd>$15</dd></div>
+                    </dl>
+                    <p><a href="/specials/air-filter-replacement">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/brake-shoes-replacement">Brake Shoes Replacement</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$179.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$200.00</dd></div>
+                    <div><dt>You save</dt><dd>$21</dd></div>
+                    </dl>
+                    <p><a href="/specials/brake-shoes-replacement">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/holiday-oil-change-discount">Holiday Oil Change Discount</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$250.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$340.00</dd></div>
+                    <div><dt>You save</dt><dd>$90</dd></div>
+                    </dl>
+                    <p><a href="/specials/holiday-oil-change-discount">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/free-computer-scan-of-your-truck">Free computer scan of your truck!</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$0.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$60.00</dd></div>
+                    <div><dt>You save</dt><dd>$60</dd></div>
+                    </dl>
+                    <p><a href="/specials/free-computer-scan-of-your-truck">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/4-volvo-batteries--free-installation-">4  VOLVO batteries +  free Installation</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$356.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$540.00</dd></div>
+                    <div><dt>You save</dt><dd>$184</dd></div>
+                    </dl>
+                    <p><a href="/specials/4-volvo-batteries--free-installation-">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/">FREE brake adjustment</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$0.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$30.00</dd></div>
+                    <div><dt>You save</dt><dd>$30</dd></div>
+                    </dl>
+                    <p><a href="/specials/">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/antifreeze-replacement">Antifreeze replacement</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$159.90</dd></div>
+                    <div><dt>Regular price</dt><dd>$288.00</dd></div>
+                    <div><dt>You save</dt><dd>$128.1</dd></div>
+                    </dl>
+                    <p><a href="/specials/antifreeze-replacement">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/dot-inspection">D.O.T. Inspection</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$30.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$50.00</dd></div>
+                    <div><dt>You save</dt><dd>$20</dd></div>
+                    </dl>
+                    <p><a href="/specials/dot-inspection">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/oil-change">Oil Change</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$260.00</dd></div>
+                    <div><dt>Regular price</dt><dd>$288.88</dd></div>
+                    <div><dt>You save</dt><dd>$28.88</dd></div>
+                    </dl>
+                    <p><a href="/specials/oil-change">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+            <li>
+                <article class="special">
+                    <h2><a href="/specials/clutch-adjusment">Clutch adjusment</a></h2>
+                    <dl class="price-list">
+                    <div><dt>Special price</dt><dd>$9.99</dd></div>
+                    <div><dt>Regular price</dt><dd>$39.99</dd></div>
+                    <div><dt>You save</dt><dd>$30</dd></div>
+                    </dl>
+                    <p><a href="/specials/clutch-adjusment">Full details &amp; printable coupon</a></p>
+                </article>
+            </li>
+        </ul>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

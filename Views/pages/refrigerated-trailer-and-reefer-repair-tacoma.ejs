@@ -1,0 +1,33 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/refrigerated-trailer-and-reefer-repair-tacoma",
+        "title": "Refrigerated Trailer & Reefer Repair in Tacoma | TTRC",
+        "description": "Service and repair of refrigerated trailers, reefer units and their refrigeration and heating systems in Tacoma, WA.",
+        "h1": "Refrigerated Trailer Service in Tacoma",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "What We Service", "path": "/what-we-service"}, {"name": "Refrigerated Trailer Service in Tacoma", "path": "/refrigerated-trailer-and-reefer-repair-tacoma"}],
+        "css": "/Pages/refrigerated-trailer-and-reefer-repair-tacoma.css",
+        "service": {"name": "Refrigerated Trailer Service in Tacoma", "type": "Refrigerated trailer and reefer repair"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Refrigerated Trailer Service in Tacoma</h1>
+        <p><%- tools.picture("/media/refrigerated-trailer-and-reefer-repair-tacoma/refrigerated-trailer-repair", {"alt": "Refrigerated Trailer Service in Tacoma", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
+        <p>Repair services for refrigeration and heating systems are in demand when there is a need for the refrigerated trailer service. Since the need to maintain the temperature in the transport is becoming more and more urgent.</p>
+        <p>Requirements for cargo of perishable raw materials and products, whether food products or industrial raw material or objects of art, are becoming more and more rigidevery year. The manufacturer of transport refrigeration equipment, respectively, in response to market demand, complicates designs of the models aimed at the preservation of optimum parameters during the delivery of perishable goods. And as you know, the complexity of the process equipment in the market, are not always aimed at preserving the reliability of the whole operation. Therefore freighter is forced to optimize their investment in the refrigerated trailer service (the maintenance and repair of refrigeration units).</p>
+        <h2>Refrigerated Trailer Repair</h2>
+        <p>Before starting repair work, always run diagnostic measures. All the refrigerated trailer repair starts with the diagnostic. Often when performing complex repair work, can not do without repetitive diagnostic procedures that allow to control the condition and correct operation of the particular node for understanding the causes of failure of technologically associated aggregate. In modern models of motor reefer refrigeration and heating systems, diagnostic work, associated with the analysis of emergency mistakes, help to hold the processor control system.</p>
+        <p>Unfortunately, after the purchase of refrigeration equipment and some term of its operation, there are cases of breakage and failure of any parts. Our company is ready to take on the maintenance and repair of refrigeration systems, refrigerators, aggregates. We offer refrigerated trailer repair Tacoma and in other cities.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

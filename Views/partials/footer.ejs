@@ -1,0 +1,58 @@
+<%
+    const { phone = "", email = "", address = {}, social = [], legalName = "Alpha Fleet Services Corp" } = locals.configs || {}
+    const services = ((locals.nav || []).find((i) => i.href === "/what-we-service") || {}).children || []
+%>
+
+<link rel="stylesheet" href="/partials/footer.css">
+
+<footer class="site-footer">
+
+    <article>
+        <section aria-labelledby="f-contact">
+            <h2 id="f-contact">Contact</h2>
+            <address>
+                <strong>Tacoma Truck Repair Center</strong><br>
+                <%= address.street %><br>
+                <%= address.city %>, <%= address.state %> <%= address.zip %><br>
+                <a href="tel:<%= String(phone).replace(/\D/g, '') %>"><%= phone %></a><br>
+                <a href="mailto:<%= email %>"><%= email %></a>
+            </address>
+        </section>
+    
+        <nav aria-labelledby="f-services">
+            <h2 id="f-services">Services</h2>
+            <ul>
+                <% services.forEach((s) => { %>
+                    <li><a href="<%= s.href %>"><%= s.label %></a></li>
+                <% }) %>
+            </ul>
+        </nav>
+    
+        <nav aria-labelledby="f-company">
+            <h2 id="f-company">Company</h2>
+            <ul>
+                <li><a href="/about">About</a></li>
+                <li><a href="/about#privacyPolicy">🛡️ Privacy policy</a></li>
+                <li><a href="/meet-our-staff">🛠️ Meet our staff</a></li>
+                <li><a href="/specials">🏷️ Specials</a></li>
+                <li><a href="/blog">📰 Blog</a></li>
+                <li><a href="/employment">🤝 Employment</a></li>
+                <li><a href="/contact">📧 Contact</a></li>
+            </ul>
+        </nav>
+    
+        <section aria-labelledby="f-follow">
+            <h2 id="f-follow">Follow us</h2>
+            <ul>
+                <% for (const [k, v] of Object.entries(social)) { %>
+                    <li><a href="<%= v %>" rel="me noopener noreferrer" target="_blank"><%= k %></a></li>
+                <% } %>
+            </ul>
+        </section>
+    </article>
+
+    <br><br>
+    <p>As an authorized Michelin Tire Care Dealer and Michelin Truck Service Center, we provide the quality parts and service you can expect from a Michelin Authorized Truck Repair and Service Center.</p>
+    <p class="copy">&copy; <%= new Date().getFullYear() %> Tacoma Truck Repair Center. Operated by <%= legalName %>. All rights reserved.</p>
+
+</footer>

@@ -1,0 +1,50 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/road-service-prices",
+        "title": "Road Service & Tow Truck Rates | TTRC",
+        "description": "Road service and tow truck rates from Tacoma Truck Repair Center, including after-hours, weekend and holiday rates.",
+        "h1": "Road Service | Tow Truck",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Rates", "path": "/rates"}, {"name": "Road Service | Tow Truck", "path": "/road-service-prices"}],
+        "css": "/Pages/road-service-prices.css",
+        "service": {"name": "Road Service | Tow Truck", "type": "Truck road service"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Road Service | Tow Truck</h1>
+        <p><%- tools.picture("/media/road-service-prices/truck31913newtopleft", {"alt": "Tow Truck", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
+        <p>At Tacoma Truck Repair Center, you not only can visit our shop to fix your truck or trailer, but you also can order Road Service.</p>
+        <p>Our cost of order Road Service:</p>
+        <p>$125.00/Hour*</p>
+        <ul>
+            <li>1.5x standard rates 6 PM – 10 PM weekdays;</li>
+            <li>2x standard rates 10 PM- 8 AM including weekends &amp; national holidays;</li>
+            <li>2-hr minimum charge;</li>
+            <li>Additional Premium for Hazardous Roadside Service may apply.</li>
+        </ul>
+        <p>Note: All prices and rates effective January 1, 2018 and are subject to change without notice in accordance with current market forces.</p>
+        <p>*rate is valid from 8AM to 6PM on weekdays</p>
+        <h2>5 Main reasons to order Road Service, instead driving truck to the shop.</h2>
+        <p>Having a truck problem on the road can be quite scaring and stressful. Before you step out of your house, it’s important to ensure that you have contacts of a reliable road service provider who can help you tow your truck when needed. Many problems can happen on the road such as shortage of gas, flat tire, or even light problems. When you find yourself in such situations, Tacoma Truck Repair Center can fix your truck or resolve the issue.</p>
+        <p>If you are a truck driver, here are 5 situations that might require you to use the services of a tow truck service provider.</p>
+        <ol>
+            <li>A Collision. Despite how a careful driver you are, you may get into a collision while driving due your mistake or other driver's mistake. When you’re involved in such a situation, you need to check the vehicle’s condition and assess if it’s drivable. It’s important to note that even if the truck may seem drivable to you, it might not actually be road-worthy according to your state and federal laws; therefore, it’s important to check with your local authorities to confirm if you might get into trouble for driving the damaged truck. If your state laws don’t allow or feel that you cannot drive the truck in its current condition, this is the time a tow truck service comes in handy. They will help you tow the vehicle to your garage or repair center.</li>
+            <li>Overheating engine. It is recommended that everyone should check their truck’s water levels every day before driving them. However, due to mechanical mishaps and accidents, the engine might overheat while on the road. If you do not get a mechanic on site, you can call a tow truck company to come on site and tow your vehicle to the nearest garage. If you had rented the truck, a road service company could also help you return the vehicle to the truck rental company.</li>
+            <li>Out of fuel. Running out of fuel while on the road may seem a stupid mistake, but it can actually happen to anyone however responsible driver they are. If you’re near your home, you may call a family member or friend to bring you the fuel. If you’re not in a position to get help, then calling a reliable road service company may be the only solution you have to help you move your truck to the nearest gas station. The tow truck service can also bring you the gas.</li>
+            <li>Inflated tire. This might seem absurd, but you should note that not every person can change an inflated tire. If you get an inflated tire and there’s no mechanic or someone to assist you in changing it, then you should call a road service provider to assist you in changing the flat tire on the road.</li>
+            <li>Any Other General Truck Problem. When your truck has a failure in any of its mechanisms such as a dead battery or when the engine just fails to start, our company can send a certified mechanic to the scene so that they can solve the issue effectively. We have general spare parts for trucks, and once we know what the problem is, we will be able to fix it with the right spare parts.</li>
+        </ol>
+        <p>When you experience any of the above problems on the road, don’t hesitate to give us a call and we will rush to help you.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

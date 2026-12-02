@@ -1,0 +1,46 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/def-dpf-maintenance",
+        "title": "Truck & Trailer Wash in Tacoma, WA | Tacoma Truck Repair Center",
+        "description": "Truck, trailer and bus wash plus cab detailing in Tacoma, WA. Prices from $80, service at your location available.",
+        "h1": "Truck & Trailer Wash and Detailing in Tacoma",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Truck & Trailer Wash and Detailing in Tacoma", "path": "/def-dpf-maintenance"}],
+        "css": "/Pages/def-dpf-maintenance.css",
+        "service": {"name": "Truck & Trailer Wash and Detailing in Tacoma", "type": "Truck and trailer wash"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Truck & Trailer Wash and Detailing in Tacoma</h1>
+        <p>Truck and cab detailing in Tacoma with professional equipment. We have been washing trucks for over 10 years around Tacoma.</p>
+        <h2>Why Tacoma Truck Wash?</h2>
+        <ol>
+            <li>Competitive prices</li>
+            <li>Reliable service</li>
+            <li>Environmentally friendly</li>
+            <li>Online appointments</li>
+        </ol>
+        <h2>Our wash services</h2>
+        <ul>
+            <li>Bobtail wash — $80</li>
+            <li>Box truck wash — $90</li>
+            <li>Bus wash — $120</li>
+            <li>Truck &amp; trailer wash — $190</li>
+            <li>Cab detailing — from $275</li>
+            <li>Service at your location — $125/hour</li>
+        </ul>
+        <p><small>* Prices are valid for usual equipment. For special manufacturers the price may vary.</small></p>
+        <p>Book a complete truck &amp; trailer wash on the <a href="/appointment">appointment page</a> or call <a href="tel:<%= tel(phone) %>"><%= phone %></a>.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

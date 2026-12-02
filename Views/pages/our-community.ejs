@@ -1,0 +1,103 @@
+<%
+    const page = {
+        "path": "/our-community",
+        "title": "Our Community | Tacoma Truck Repair Center",
+        "description": "Tacoma Truck Repair Center serves the Greater Seattle Area from Milton, WA. Follow us on Facebook and Instagram.",
+        "h1": "Our Community",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "About", "path": "/about"},
+            {"name": "Our Community", "path": "/our-community"}
+        ],
+        "css": "/pages/our-community.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Our <b>Community</b></h1>
+                    
+                    <p>Tacoma Truck Repair Center is <b>your trusted partner</b> for diesel truck and fleet repair services throughout the Greater Seattle area, based in Milton, WA.</p>
+
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/our-community", { alt: "", sizes: "(min-width: 768px) 720px, 100vw", eager: true, width: 500}) %>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3>Our <b>Reputation</b></h3>
+                <p>Our reputation for excellent service comes from our dedicated team of professionals, who take pride in providing every customer with reliable, high-quality service.</p>
+                <p>At Tacoma Truck Repair Center, we believe lasting customer relationships are built on honesty, trust, and quality workmanship. Our customers rely on our extensive experience and in-depth knowledge of truck and trailer repair. We understand how important it is to keep your equipment on the road, which is why we strive to deliver prompt, dependable, and courteous service every time.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h3>Our Commitment to <b>Quality</b></h3>
+                <p>We are committed to delivering exceptional service through skilled technicians, modern equipment, and efficient repair processes. We offer competitive labor rates, faster turnaround times, quality repairs, and personalized customer service that set us apart from major truck dealerships. Our goal is to get your equipment back on the road safely and efficiently, with every repair performed right the first time.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3><b>Stay connected</b> with us on social media</h3>
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Our Services Review",
+                    cards: [
+                        {
+                            href: "https://www.instagram.com/tacomatruck.repair",
+                            rel: "me noopener noreferrer",
+                            target: "_blank",
+                            svg: "/__header.svg#camera",
+                            title: "Explore us on",
+                            info: "Instagram"
+                        },{
+                            href: "https://www.facebook.com/TacomaTruck.Repair",
+                            rel: "me noopener noreferrer",
+                            target: "_blank",
+                            svg: "/__header.svg#heart",
+                            title: "Follow us on",
+                            info: "Facebook"
+                        },{
+                            href: "https://www.tiktok.com/@tacomatruck.repair",
+                            rel: "me noopener noreferrer",
+                            target: "_blank",
+                            svg: "/__header.svg#eighth-note",
+                            title: "Catch us on",
+                            info: "TikTok"
+                        }
+                    ]
+                }) %>
+
+            </div>
+        </section>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

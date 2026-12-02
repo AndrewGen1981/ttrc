@@ -1,0 +1,59 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/",
+        "title": "Truck & Trailer Repair in Tacoma, WA | Tacoma Truck Repair Center",
+        "description": "Full-service diesel truck and trailer repair in Milton/Tacoma, WA since 2008. ASE certified technicians, DPF/DEF service, reefer repair and 24-hour roadside assistance.",
+        "h1": "Diesel Truck & Trailer Repair in Tacoma, WA",
+        "schemaType": "WebPage",
+        "breadcrumbs": [],
+        "css": "__errors/errors.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en" view-transition>
+
+<%- include('../partials/head', { page }) %>
+
+<body class="entire-page">
+
+    <%
+        const {
+            error = {},
+            statusCode = 500,
+            statusMeaning = "Internal Server Error",
+            message = "Unknown error",
+            isProduction = false
+        } = locals
+
+        const { stack } = error
+
+        const { localDateTime } = locals.tools
+    %>
+
+    <%- include('../partials/header', { page }) %>
+
+    <main class="standard-template error">
+        
+        <h1 class="main-title"><%= message %></h1>
+        <h2><strong><%= statusCode %></strong>. <%= statusMeaning %> 🤦‍♂️</h2>
+        <h3>mode: <strong><%= isProduction ? "Production" : "Dev" %></strong>. Already working on it...</h3>
+        <h4><%- localDateTime(new Date, "html") %></h4>
+
+        <% if (stack) { %>
+            <details open>
+                <summary>Error stack</summary>
+                <pre><%= stack %></pre>
+            </details>
+        <% } %>
+        
+    </main>
+
+
+    <%- include('../partials/footer') %>
+
+    
+</body>
+</html>

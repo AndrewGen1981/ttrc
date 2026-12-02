@@ -1,0 +1,42 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/4-volvo-batteries--free-installation-",
+        "title": "4 VOLVO batteries + free Installation Special | TTRC",
+        "description": "4 VOLVO batteries + free Installation special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "4 VOLVO batteries + free Installation",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "4 VOLVO batteries + free Installation", "path": "/specials/4-volvo-batteries--free-installation-"}],
+        "css": "/Pages/specials-4-volvo-batteries--free-installation-.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>4 VOLVO batteries + free Installation</h1>
+        <p>Parts:</p>
+        <ul>
+            <li>VOLVO batteries 1140 CCA@32F;</li>
+            <li>1 year warranty;</li>
+            <li>4 batteries together.</li>
+        </ul>
+        <p>Labor:</p>
+        <ul>
+            <li>free installation of batteries in your truck.</li>
+        </ul>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$356.00</dd></div>
+        <div><dt>Regular price</dt><dd>$540.00</dd></div>
+        <div><dt>You save</dt><dd>$184</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/specials/antifreeze-replacement",
+        "title": "Antifreeze replacement Special | Tacoma Truck Repair Center",
+        "description": "Antifreeze replacement special offer for trucks at Tacoma Truck Repair Center.",
+        "h1": "Antifreeze replacement",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Antifreeze replacement", "path": "/specials/antifreeze-replacement"}],
+        "css": "/Pages/specials-antifreeze-replacement.css",
+        "noindex": true,
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../../partials/head', { page }) %>
+<body>
+    
+    <%- include('../../partials/header', { page }) %>
+    <%- include('../../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Antifreeze replacement</h1>
+        <p>1 gallon of Cat Antifreeze - $13.99;</p>
+        <p>Fixed Labor for Replacement - $20;</p>
+        <p>10 gallons of Cat Antifreeze $139 + Labor $20 = $159.99</p>
+        <dl class="price-list">
+        <div><dt>Special price</dt><dd>$159.90</dd></div>
+        <div><dt>Regular price</dt><dd>$288.00</dd></div>
+        <div><dt>You save</dt><dd>$128.1</dd></div>
+        </dl>
+    </main>
+    <%- include('../../partials/footer') %>
+</body>
+</html>

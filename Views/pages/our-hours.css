@@ -1,0 +1,9 @@
+.hero .hero-titles p b {
+    color: var(--accent-gold);
+}
+.buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}

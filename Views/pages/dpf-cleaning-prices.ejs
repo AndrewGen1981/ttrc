@@ -1,0 +1,35 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/dpf-cleaning-prices",
+        "title": "DPF Cleaning Prices in Tacoma | TTRC",
+        "description": "DPF cleaning in two stages: air-knife cleaning and thermal cleaning (baking) at Tacoma Truck Repair Center.",
+        "h1": "Our DPF Cleaning Prices",
+        "schemaType": "WebPage",
+        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Rates", "path": "/rates"}, {"name": "Our DPF Cleaning Prices", "path": "/dpf-cleaning-prices"}],
+        "css": "/Pages/dpf-cleaning-prices.css",
+        "service": {"name": "Our DPF Cleaning Prices", "type": "DPF cleaning"},
+    }
+%>
+<!DOCTYPE html>
+<html lang="en-US">
+<%- include('../partials/head', { page }) %>
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+    <main id="main">
+        <h1>Our DPF Cleaning Prices</h1>
+        <p>We propose our customers 2 stages of <a href="/dpf-filter-service-and-repair-in-tacoma">Diesel Particulate Filter Cleaning</a>.</p>
+        <p><%- tools.picture("/media/dpf-cleaning-prices/0-02-01-fcba579e39d99832dffd22aac865a1e6393053db7ab17f201d02960d6d66f8b3-full", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "width": 600}) %></p>
+        <p>Stage 1. Cleaning with pneumatic air gun ("Air-Knife" Technology).</p>
+        <p><%- tools.picture("/media/dpf-cleaning-prices/freedom-microsite-scroll-concept-05", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
+        <p>Stage 2. Thermal Cleaning (Baking DPF / Thermal Regeneration).</p>
+        <p>DPF is baked at 1100 F for 12 hours which oxidizes any soot trapped in the filter &amp; loosens ash deposits. This process is followed by Pneumatic Cleaning.</p>
+        <p><%- tools.picture("/media/dpf-cleaning-prices/230", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
+        <p>To order DPF Cleaning visit our <a href="/appointment">Book an Appointment</a> page, and fill it with your information.</p>
+    </main>
+    <%- include('../partials/footer') %>
+</body>
+</html>

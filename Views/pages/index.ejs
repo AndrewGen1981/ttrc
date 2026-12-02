@@ -1,0 +1,148 @@
+<%
+    const { phone, email, address } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const page = {
+        "path": "/",
+        "title": "Truck & Trailer Repair in Tacoma, WA | Tacoma Truck Repair Center",
+        "description": "Full-service diesel truck and trailer repair in Milton/Tacoma, WA since 2008. ASE certified technicians, DPF/DEF service, reefer repair and 24-hour roadside assistance.",
+        "h1": "Diesel Truck & Trailer Repair in Tacoma, WA",
+        "schemaType": "WebPage",
+        "breadcrumbs": [],
+        "css": "/pages/index.css",
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US" view-transition>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+
+    <%- include('../partials/header', { page }) %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Diesel Truck &amp; Trailer <br><b>Repair in Tacoma WA</b></h1>
+                    <p>Tacoma Truck Repair Center has been providing <b>comprehensive truck repair and preventive maintenance services</b> in <b>Milton, WA, since 2008</b>. Our reputation is built on the expertise and dedication of our experienced technicians, who are committed to delivering reliable, high-quality service. From routine maintenance and complex repairs to emergency roadside assistance, our team works hard to get your truck back on the road as quickly as possible. We help minimize downtime, avoid unnecessary towing expenses, and keep your business running smoothly.</p>
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/index", { eager: true }) %>
+            </div>
+        </section>
+
+        <h2>Highly Qualified <b>Technicians</b> & Advanced <b>Equipment</b></h2>
+
+        <article class="vehicles" aria-label="Trucks we can fix">
+
+            <section class="vehicle-info">
+                <h3>Trucks we <b>can fix</b></h3>
+                
+                <strong>We provide comprehensive repair and maintenance services for domestic and imported trucks, along with specialized repair solutions for a wide range of needs.</strong>
+                <p>Our team consists of factory-trained technicians who combine technical expertise with a genuine passion for trucks and the work they do.</p>
+
+                <div class="cta-buttons">
+                    <a href="/appointment" class="cta-button">Request a service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                    <a href="/medium-heavy-duty-trucks" class="cta-button -gray-400">See all services
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+            </section>
+
+            <ul class="vehicle-makes">
+                <li><img src="/media/vehicle_logos/Freightliner.png" alt="Freightliner logo" loading="lazy" /></li>
+                <li><img src="/media/vehicle_logos/Peterbilt.png" alt="Peterbilt logo" loading="lazy" /></li>
+                <li><img src="/media/vehicle_logos/Kenworth.png" alt="Kenworth logo" loading="lazy" /></li>
+                <li><img src="/media/vehicle_logos/International.png" alt="International logo" loading="lazy" /></li>
+                <li><img src="/media/vehicle_logos/Volvo.png" alt="Volvo logo" loading="lazy" /></li>
+                <li><img src="/media/vehicle_logos/Mack.png" alt="Mack logo" loading="lazy" /></li>
+            </ul>
+
+        </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h3>Expert Diesel Truck <b>Repair & Maintenance</b></h3>
+                <p>From routine preventive maintenance to complete engine and transmission overhauls, our ASE-certified technicians service all major truck makes, including Volvo, Peterbilt, Freightliner, Kenworth, International, and more. We also service flatbed trucks, trailers, and refrigerated units (reefers).</p>
+                <p>At Tacoma Truck Repair Center, we invest in ongoing technician training to keep our team up to date with the latest diesel technology, repair techniques, and industry advancements. Combined with professional-grade equipment and hands-on experience, this allows us to handle a wide range of diesel truck repair and maintenance needs.</p>
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Quick actions",
+                    cards: [
+                        {
+                            href: "/medium-heavy-duty-trucks",
+                            svg: "/__header.svg#truck",
+                            title: "Our Services",
+                            info: "Explore our truck repair and maintenance services."
+                        },{
+                            href: "/appointment",
+                            svg: "/__header.svg#calendar-check",
+                            title: "Request Service",
+                            info: "Schedule your truck service online."
+                        },{
+                            href: "/specials",
+                            svg: "/__header.svg#badge-percent",
+                            title: "Special Offers",
+                            info: "Explore our latest deals and discounts."
+                        },{
+                            href: "/24-hour-truck-service",
+                            svg: "/__header.svg#life-buoy",
+                            title: "24/7 Roadside Assistance",
+                            info: "Stranded on the road? Call us for help."
+                        }
+                    ]
+                }) %>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h3><b>DOT Inspections</b> & Fleet Safety</h3>
+                <p>We help keep your fleet safe and compliant with routine vehicle safety inspections and annual DOT inspections. We can schedule inspections at a time that works best for your operation, helping minimize downtime and disruptions to your business. Count on our team for thorough inspections and dependable service that meets applicable safety standards.</p>
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Quick actions",
+                    cards: [
+                        {
+                            href: "/autos-light-trucks",
+                            svg: "/__header.svg#clipboard-check",
+                            title: "Fleet Preventive Maintenance",
+                            info: "Keep your fleet road-ready with scheduled maintenance and routine inspections."
+                        },{
+                            href: "/medium-heavy-duty-trucks",
+                            svg: "/__header.svg#truck",
+                            title: "Heavy-Duty Truck Repair",
+                            info: "Get reliable repairs to keep your trucks safe, dependable, and operational."
+                        },{
+                            href: "/trailer-service-and-repair",
+                            svg: "/__header.svg#wrench",
+                            title: "Trailer Repair & Service",
+                            info: "Maintain trailer safety and reliability with professional repair services."
+                        },{
+                            href: "/refrigerated-trailer-and-reefer-repair-tacoma",
+                            svg: "/__header.svg#snowflake",
+                            title: "Refrigerated Trailer Repair",
+                            info: "Keep refrigerated trailers and their cooling systems operating reliably."
+                        }
+                    ]
+                }) %>
+            </div>
+        </section>
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>

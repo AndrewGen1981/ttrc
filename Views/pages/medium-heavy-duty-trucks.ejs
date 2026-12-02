@@ -1,0 +1,101 @@
+<%
+    const page = {
+        "path": "/medium-heavy-duty-trucks",
+        "title": "Heavy-Duty Truck Repair in Tacoma, WA | TTRC",
+        "description": "Heavy-duty, commercial and semi truck repair in Tacoma, WA by ASE certified technicians. Maintenance, engine and transmission service.",
+        "h1": "Truck Repair Tacoma",
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "What We Service", "path": "/what-we-service"},
+            {"name": "Truck Repair Tacoma", "path": "/medium-heavy-duty-trucks"}
+        ],
+        "css": "/pages/medium-heavy-duty-trucks.css",
+        "service": {"name": "Truck Repair Tacoma", "type": "Heavy-duty truck repair"},
+    }
+%>
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+
+<body>
+    
+    <%- include('../partials/header', { page }) %>
+    <%- include('../partials/breadcrumbs', { page }) %>
+
+    <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Truck Repair in<b>Tacoma</b></h1>
+                    <p>We provide comprehensive repair and maintenance services for heavy-duty trucks, commercial vehicles, and semi-trucks throughout the Greater Seattle area. From routine maintenance to complex mechanical repairs, our experienced technicians are equipped to handle jobs of all sizes. We also specialize in <a class="text-link" href="/trailer-service-and-repair" rel="noopener noreferrer">trailer repair and maintenance</a>.</p>
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__header.svg#wrench"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/medium-heavy-duty-trucks", { eager: true }) %>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <p>We service all major truck makes and models, including Volvo, Freightliner, Kenworth, International, Peterbilt, Mack, Western Star, and Isuzu. Our experience also covers transit buses, school buses, RVs, and all types of semi-trailers.</p>
+                <p>Our technicians work with a wide range of diesel engine manufacturers, including Caterpillar, Cummins, Detroit Diesel, Mercedes-Benz, MaxxForce, and many more.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2><b>Heavy-Duty Truck</b> Repair &amp; Maintenance</h2>
+                <p>We offer a comprehensive range of repair, maintenance, and inspection services to keep your trucks and trailers safe, reliable, and road-ready:</p>
+
+                <ul class="flex-box">
+                    <li>🔧 Engine overhauls</li>
+                    <li>⚙️ Diesel engine repair</li>
+                    <li>🔌 Electrical system diagnostics and repair</li>
+                    <li>🔥 Welding and fabrication</li>
+                    <li>🛢️ Oil changes and lubrication services</li>
+                    <li>⚙️ Engine overhead adjustments and tune-ups</li>
+                    <li>🌡️ Radiator service, coolant replacement, and cooling system flushes</li>
+                    <li>💨 Air filter inspection and replacement</li>
+                    <li>🛑 Brake inspections, repairs, and maintenance</li>
+                    <li>♻️ Exhaust and Diesel Particulate Filter (DPF) system repair and service</li>
+                    <li>📋 DOT inspections</li>
+                    <li>⚙️ Transmission service and repair</li>
+                    <li>🛠️ Preventive maintenance</li>
+                    <li>🚨 Emergency truck repairs</li>
+                    <li>🔩 Drive axle, U-joint, wheel seal, and suspension repair</li>
+                    <li>🔍 Check engine diagnostics and troubleshooting</li>
+                    <li>💧 Water pump and cooling system repair</li>
+                    <li>❄️ Air conditioning system repair and service</li>
+                    <li>⚙️ Differential repair and service</li>
+                    <li>⛽ Fuel system diagnostics, repair, and maintenance</li>
+                    <li>🛑 Tractor-trailer and medium-duty air brake repair and maintenance</li>
+                    <li>🔧 Clutch inspection and replacement</li>
+                    <li>🚛 Trailer repair and maintenance</li>
+                    <li>💻 Heavy-duty truck diagnostic software and computer diagnostics</li>
+                    <li>🚪 Trailer roll-up door repair and service</li>
+                </ul>
+            </div>
+        </section>
+
+
+        
+
+        
+
+
+
+    </main>
+
+    <%- include('../partials/footer') %>
+
+</body>
+</html>
