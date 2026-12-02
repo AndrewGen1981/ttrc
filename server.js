@@ -36,9 +36,10 @@ const app = express()
     .disable("x-powered-by")
     .set('trust proxy', 1)  // must-have на Heroku/подібних, інакше щоразу створюється нова сесія
     .set("view engine", "ejs")
+    .set("views", path.join(__dirname, "Views"))
     .use(express.static(path.join(__dirname, "Views")))
     .use(express.static(path.join(__dirname, "Public"), { maxAge: "7d" }))
-    .use(express.static(path.join(__dirname, "Config")))
+    // .use(express.static(path.join(__dirname, "Config")))
     .use(express.urlencoded({ extended: true }))
     .use(express.json({
         type: [
@@ -77,9 +78,13 @@ app.use(globalLimiter)
 
 // /about/ -> /about (одна канонічна форма URL)
 app.use((req, res, next) => {
-    if (req.path.length > 1 && req.path.endsWith("/")) {
+
+    if (/\.ejs$/i.test(req.path))
+        return res.status(404).end()
+
+    if (req.path.length > 1 && req.path.endsWith("/"))
         return res.redirect(301, req.path.replace(/\/+$/, "") + req.url.slice(req.path.length))
-    }
+
     next()
 })
 

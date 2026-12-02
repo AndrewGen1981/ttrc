@@ -11,7 +11,9 @@ const fs = require("fs")
 const path = require("path")
 const express = require("express")
 
-const PAGES_DIR = path.join(__dirname, "..", "Views", "pages")
+const VIEWS_DIR = path.join(__dirname, "..", "Views")
+const PAGES_DIR = path.join(VIEWS_DIR, "pages")
+
 const SKIP = new Set(["404", "500"])
 
 const walk = (dir) =>
@@ -28,7 +30,8 @@ function discoverRoutes(pagesDir = PAGES_DIR) {
             const src = fs.readFileSync(file, "utf8")
             return {
                 url,
-                view: "../Views/pages/" + rel,
+                // view: "../Views/pages/" + rel,
+                view: path.relative(VIEWS_DIR, file).split(path.sep).join("/").replace(/\.ejs$/, ""),
                 noindex: /"noindex"\s*:\s*true/.test(src),   // береться з `page` у самому шаблоні
                 lastmod: fs.statSync(file).mtime,
             }
