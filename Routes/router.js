@@ -101,7 +101,9 @@ function formHandler(path_) {
 
 function createRouter({ configs, posts = [], redirects = [] }) {
     const router = express.Router()
-    const routes = discoverRoutes()
+
+    const routes = discoverRoutes(); console.log(routes);
+    
     const sitemap = buildSitemap(routes, { siteUrl: configs.siteUrl, posts })
 
     redirects.forEach((r) => router.get(r.from, (req, res) => res.redirect(r.status || 301, r.to)))
