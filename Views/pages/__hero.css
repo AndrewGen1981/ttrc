@@ -59,6 +59,8 @@
     align-content: center;
     gap: 4rem;
 
+    translate: 0 calc(-0.25 * clamp(96px, 17vw, 232px));
+
     color: #cfcfcf;
     z-index: 1;
 }
@@ -66,6 +68,11 @@
 .hero .hero-titles h1 {
     font-size: 5rem;
     font-weight: 400;
+
+    & strong {
+        font-size: inherit;
+        color: var(--accent-rose);
+    }
 }
 
 .hero .hero-titles p {

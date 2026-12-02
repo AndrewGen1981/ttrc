@@ -1,90 +1,71 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/autos-light-trucks",
         "title": "Fleet Preventive Maintenance | Tacoma Truck Repair Center",
         "description": "All fleets need to maintain their vehicles and equipment in order to provide safe, efficient and reliable performance, as well as have their vehicles…",
         "h1": "Fleet Preventive Maintenance",
         "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "What We Service", "path": "/what-we-service"}, {"name": "Fleet Preventive Maintenance", "path": "/autos-light-trucks"}],
-        "css": "/Pages/autos-light-trucks.css",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "What We Service", "path": "/what-we-service"},
+            {"name": "Fleet Preventive Maintenance", "path": "/autos-light-trucks"}
+        ],
+        "css": "/pages/autos-light-trucks.css",
         "service": {"name": "Fleet Preventive Maintenance", "type": "Fleet preventive maintenance"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <!-- <link rel="stylesheet" href="/pages/__hero.css"> -->
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
-    <main id="main">
-        <h1>Fleet Preventive Maintenance</h1>
-        <p>All fleets need to maintain their vehicles and equipment in order to provide safe, efficient and reliable performance, as well as have their vehicles reach their maximum useful life. We are offering Preventive Maintenance for your Fleet in the Greater Seattle Area in WA. </p>
-        <p><%- tools.picture("/media/autos-light-trucks/preventive-maitenance", {"alt": "Preventive maitenance", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "width": 500}) %></p>
-        <p>Our Preventive Maintenance Program consist of the following main components:</p>
-        <ul>
-            <li>Electrical system components</li>
-        </ul>
-        <ul>
-            <li>Tires, wheels and rims</li>
-        </ul>
-        <ul>
-            <li>Fluid leaks</li>
-        </ul>
-        <ul>
-            <li>Exterior and interior lights</li>
-        </ul>
-        <ul>
-            <li>Exhaust system</li>
-        </ul>
-        <ul>
-            <li>Auxiliary systems</li>
-        </ul>
-        <ul>
-            <li>Driveshafts or CV joints</li>
-        </ul>
-        <ul>
-            <li>Engine and transmission mounts</li>
-        </ul>
-        <ul>
-            <li>Fuel system</li>
-        </ul>
-        <ul>
-            <li>Tune-ups</li>
-        </ul>
-        <ul>
-            <li>Engine oil and filter changes</li>
-        </ul>
-        <ul>
-            <li>Steering and suspension system</li>
-        </ul>
-        <ul>
-            <li>Body, glass and mirrors</li>
-        </ul>
-        <ul>
-            <li>Windshield wiper system</li>
-        </ul>
-        <ul>
-            <li>Undercarriage and frame</li>
-        </ul>
-        <ul>
-            <li>Horn, seatbelts and seat structures</li>
-        </ul>
-        <ul>
-            <li>Transmission fluid</li>
-        </ul>
-        <ul>
-            <li>Braking system</li>
-        </ul>
-        <ul>
-            <li>Cooling system</li>
-        </ul>
-        <ul>
-            <li>Belts and hoses</li>
-        </ul>
+
+    <main>
+
+        <article class="block">
+            <div class="inner-block">
+                <h1>Fleet <b>Preventive</b> Maintenance</h1>
+
+                <p>Every fleet needs regular preventive maintenance to ensure safe, efficient, and reliable operation while extending the service life of its vehicles and equipment. Tacoma Truck Repair Center offers comprehensive fleet preventive maintenance programs throughout the Greater Seattle area, helping you minimize unexpected breakdowns, reduce downtime, and keep your vehicles on the road.</p>
+                <p>Our Preventive Maintenance Program covers the following key components and systems:</p>
+
+                <ul class="flex-box">
+                    <li>🔌 Electrical systems and components</li>
+                    <li>🛞 Tires, wheels, and rims</li>
+                    <li>💧 Fluid leaks and inspections</li>
+                    <li>💡 Interior and exterior lighting</li>
+                    <li>💨 Exhaust system</li>
+                    <li>⚙️ Auxiliary systems and components</li>
+                    <li>🔩 Driveshafts and CV joints</li>
+                    <li>🛠️ Engine and transmission mounts</li>
+                    <li>⛽ Fuel system</li>
+                    <li>⚙️ Engine tune-ups</li>
+                    <li>🛢️ Engine oil and filter changes</li>
+                    <li>🚛 Steering and suspension systems</li>
+                    <li>🪞 Body, glass, and mirrors</li>
+                    <li>🌧️ Windshield wipers and washer systems</li>
+                    <li>🔧 Undercarriage and frame inspections</li>
+                    <li>🛡️ Horns, seatbelts, and seat structures</li>
+                    <li>⚙️ Transmission fluid inspection and service</li>
+                    <li>🛑 Braking system inspection and maintenance</li>
+                    <li>🌡️ Cooling system inspection and maintenance</li>
+                    <li>🔩 Belts and hoses inspection and replacement</li>
+                </ul>
+            </div>
+        </article>
+
     </main>
+
     <%- include('../partials/footer') %>
+    
 </body>
 </html>
