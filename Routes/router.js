@@ -28,7 +28,7 @@ function discoverRoutes(pagesDir = PAGES_DIR) {
             const src = fs.readFileSync(file, "utf8")
             return {
                 url,
-                view: "pages/" + rel,
+                view: "Pages/" + rel,
                 noindex: /"noindex"\s*:\s*true/.test(src),   // береться з `page` у самому шаблоні
                 lastmod: fs.statSync(file).mtime,
             }
