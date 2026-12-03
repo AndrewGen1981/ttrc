@@ -53,19 +53,6 @@ ul.cards li figure {
     
     background-color: hsla(from var(--col) h s l / 0.5);
     border-radius: 5px;
-
-    & svg {
-        width: 24px;
-        height: 24px;
-        aspect-ratio: 1;
-
-        fill: none;
-        stroke: currentColor;
-
-        stroke-width: 2px;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-    }
 }
 
 ul.cards li span {

@@ -39,3 +39,26 @@
     text-align: center;
     text-wrap: balance;
 }
+
+
+/* Main h1. Pages without hero image. */
+
+.block.-header h1 {
+    font-size: 6.5rem;
+    line-height: 1.23;
+    text-align: center;
+    text-wrap: balance;
+
+    margin-bottom: 3rem;
+}
+
+.block.-header p {
+    margin-inline: auto;
+    max-width: 115ch;
+}
+
+.block.-header :is(b, u) {
+    font-size: inherit;
+    font-weight: normal;
+    color: var(--accent-red);
+}

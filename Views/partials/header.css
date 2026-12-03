@@ -120,16 +120,8 @@ header .header-line dd :not(strong){
 }
 
 header .header-line svg {
-    width: 20px;
-    height: 20px;
-    aspect-ratio: 1;
-
-    fill: none;
+    --s: 20px;
     stroke: var(--accent-red);
-
-    stroke-width: 2px;
-    stroke-linecap: round;
-    stroke-linejoin: round;
 }
 
 header #lightDark {
@@ -273,16 +265,7 @@ header #primary-nav .cta,
     cursor: pointer;
 
     & svg {
-        width: 20px;
-        height: 20px;
-        aspect-ratio: 1;
-
-        fill: none;
-        stroke: currentColor;
-
-        stroke-width: 2px;
-        stroke-linecap: round;
-        stroke-linejoin: round;
+        --s: 20px;
     }
 }
 header #primary-nav .cta:is(:hover, :focus-visible),
@@ -297,18 +280,9 @@ nav.breadcrumbs {
 
     background-color: var(--header-color);
     
-
     & svg {
-        width: 20px;
-        height: 20px;
-        aspect-ratio: 1;
-
-        fill: none;
+        --s: 20px;        
         stroke: var(--accent-rose);
-
-        stroke-width: 2px;
-        stroke-linecap: round;
-        stroke-linejoin: round;
     }
 }
 
@@ -368,4 +342,22 @@ h3 {
 h3 b {
     font-weight: inherit;
     font-weight: 700;
+}
+
+svg:has(use) {
+    --s: 24px;
+    
+    width: var(--s);
+    min-width: var(--s);
+
+    height: var(--s);
+    min-height: var(--s);
+    
+    aspect-ratio: 1;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }

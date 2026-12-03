@@ -1,102 +1,336 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/def-system-service-and-repair-tacoma",
         "title": "DEF System Service & Repair in Tacoma | TTRC",
         "description": "DEF system service and repair for diesel trucks in Tacoma, WA, plus diesel exhaust filter cleaning.",
         "h1": "Service DEF system: diesel exhaust filter cleaning & repair in Tacoma",
         "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "What We Service", "path": "/what-we-service"}, {"name": "Service DEF system: diesel exhaust filter cleaning & repair in Tacoma", "path": "/def-system-service-and-repair-tacoma"}],
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "What We Service", "path": "/what-we-service"},
+            {"name": "Service DEF system: diesel exhaust filter cleaning & repair in Tacoma", "path": "/def-system-service-and-repair-tacoma"}
+        ],
         "css": "/pages/def-system-service-and-repair-tacoma.css",
         "service": {"name": "Service DEF system: diesel exhaust filter cleaning & repair in Tacoma", "type": "DEF system service and repair"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
-    <main id="main">
-        <h1>Service DEF system: diesel exhaust filter cleaning &amp; repair in Tacoma</h1>
-        <p><%- tools.picture("/media/def-system-service-and-repair-tacoma/service-def-system", {"alt": "Service DEF system, problems, cleaning", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %> </p>
-        <p>At Tacoma Truck Repair Center we are concerned about the amount of air pollution posed by diesel trucks. To help in reducing the amount of air pollution caused by heavy diesel trucks, we started diesel exhaust filter services. If you would like to reduce air pollution caused by your truck, then you may have heard about DEF. The system works in such a way it helps in reducing environmental pollution. Our highly experienced technicians can help you service DEF system to ensure it performs at its optimum. Remember even if you have the air cleaning system in place if it is not well serviced it will still pollute the environment.</p>
-        <h2>Why you need to hire us for diesel exhaust filter services</h2>
-        <h2>Highly dedicated DEF system repair Experts</h2>
-        <p>We will like to improve the condition of air. Air pollution leads to many health problems. The present generation should make efforts and conserve the environment for the future generations. As a company, we are more concerned about maintaining quality air so that human beings can enjoy life on earth. Each system we work on we ensures it is perfectly fitted so that it can perform well. We even go an extra mile to offer our customers necessary tips on how to use the DEF system so that we can contribute towards conserving the environment.</p>
-        <p><%- tools.picture("/media/def-system-service-and-repair-tacoma/diesel-exhaust-fluid-service", {"alt": "DEF system repair, problems", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
-        <h2>Experienced DEF – diesel exhaust fluid mechanics</h2>
-        <p>We know how the DEF system works. It works in such a way it reduces NOx concentration as the diesel engine burns the fuels. The DEF system works in such a way it reduces harmful emission from diesel engines. There are several companies out there which deal with the DEF systems as well. Most of them will try to convince you that they offer quality services. You should not be deceived because most of them are after making money. In our auto repair company, we are dedicated to making you realize value for your money. There is a big difference after you decide to work with our company in your DEF installation or repair. We also offer the best diesel exhaust filter cleaning services. We try our level best to make your diesel engine as environmentally friendly as possible.</p>
-        <h2>We install and instruct you on how to use the DEF system</h2>
-        <p>To avoid recurrent DEF system problems, we will install for you the system and instruct you on how to use it. You will have a system which works efficiently and your drivers will know how to apply it the right way when driving the truck. After using the system for a given period of time, you need to clean the diesel engine air filtration system so that it can continue serving you well. You do not have to worry because we also offer the air filtration system cleaning services. You can just return to our service centers and we will serve your truck very fast. There are no delays in our facility. We receive a lot of trucks each day, but we are fully equipped to ensure your truck is serviced within a short period so that you can continue with your transportation business.</p>
-        <h2>High-quality DEF for trucks services</h2>
-        <p>At Tacoma Truck Repair Center we service DEF system and carry out necessary adjustments to prevent freezing of the systems during cold weather. You can confidently drive your diesel truck in hot summers or cold winters but the system will work very well because we carry out all the necessary adjustments during the installation process. Your diesel truck will be environmental friendly as well as reliable in all weather.</p>
-        <h2>DEF filter replacement</h2>
-        <p><%- tools.picture("/media/def-system-service-and-repair-tacoma/tm-iotm-krueger-lrg", {"alt": "DEF filter replacement", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
-        <p>If you need DEF filter replacement, then you need to install systems which are stored well. We have a storage capacity where we have maintained the environment well so that we can store quality DEF systems. You can buy the systems from our facility and we will install them after which we will offer you a warranty. We are dedicated to making you achieve the best services.</p>
-        <h2>Affordable and efficient services</h2>
-        <h2>All our services are rated at reasonable prices, if you would like to access quality</h2>
-        <p>DEF services at reasonable rates, then we are the right company for you to visit. Our diesel exhaust filter experts are always ready to work on your trucks and ensure it is environmentally friendly. Visit us today for quality DEF services.</p>
-        <h2>DEF Service and Repair</h2>
-        <p>If you have a diesel truck, you need to know about a critical additive, called Diesel Exhaust Fluid (DEF). It is also called AUS 32 or aqueous urea solution 32% and includes 32.5% urea and 67.5% de-ionized water. DEF is used to devide NOx emissions into less impacting water and nitrogen.</p>
-        <p>In 2010 the Environmental Protection Agency mandated the use of selective catalytic reduction in diesel engines, so diesel truck drivers had a difficult moment to go through.</p>
-        <p>We recognize that DEF service is about more than just fixing the equipment. At "Tacoma Truck Repair Center", our specialists offer a superior customer experience for complete satisfaction. We are always ready to handle your DEF repair and DEF maintenance needs, for example, if you just fill the DEF tank but still getting the service DEF system error code on the dash.</p>
-        <p>From 2010, diesel trucks and equipment are required to have an additional diesel exhaust fluid tank. So, it helps heavy-duty diesel trucks operate within the federal emissions guidelines. At "Tacoma Truck Repair Center", our qualified technicians will monitor your tank to ensure you never run out of fuel, guide you on how and where to store it, fix applications on your vehicle.</p>
-        <h2>How To Understand If a DEF Fluid Is Bad</h2>
-        <p>The easiest way to determine a bad DEF for trucks is to examine it. The fluid is contaminated or aged if it looks cloudy or colored, as it is naturally bright. It will be easy to notice pollutants, including small particles, larger rocks, or dirt. Don't try to use the DEF, if it is not bright.</p>
-        <h2>How Often to Add DEF For Trucks</h2>
-        <ul>
-            <li>2.5 gallons of DEF is approximately for 800 miles</li>
-            <li>1 gallon of DEF is for about 300 to 500 miles</li>
-        </ul>
-        <p>But don’t allow DEF to go completely dry.</p>
-        <h2>If You Run Out of DEF For Trucks, What Happens?</h2>
-        <p>If you have a new vehicle that is equipped with gauges, they will alert you when DEF is low. If you don't replace DEF, and engine speed will be reduced to as little as five miles per hour, so you will notice an emergency light.</p>
-        <p>To be prepared for such situations - not to get on the shoulder of the highway, carry a bottle in your vehicle. Diesel exhaust fluid is nontoxic, so you can easily replace it, as needed.</p>
-        <h2>What Are The Common DEF System Problems</h2>
-        <p>Diesel Exhaust Fluid quality can be affected by:</p>
-        <ul>
-            <li>UREA Concentration - NOx neutralization effectiveness is reduced by diluted DEF.</li>
-            <li>Dirt / Metal Contamination - abrasion of the DEF pump can lead to contaminated DEF.</li>
-            <li>Crystallization occurs in such situations – over-dosing and hard water top ups. If you add too much DEF to the system – it can lead to crystalized deposits in the exhaust or injector nozzle. Over-dosing can result from a partially open DEF injector nozzle, plugged DEF lines or DEF pump issues. Adding water to the system can also result in scale or deposits forming.</li>
-            <li>Cold Weather - DEF may freeze in colder climates preventing engine operation. Don't use additives to thaw DEF because they can throw off the concentration of the fluid.</li>
-        </ul>
-        <h2>How To Avoid DEF System Problems in Tacoma</h2>
-        <ul>
-            <li>Keep temperatures between 40 and 80 degrees to store DEF containers for maximum shelf life. DEF can last for up to two years, if you store them properly.</li>
-            <li>Heat or cold can't damage your DEF system because if not to expose to excessive heat, DEF doesn't dissolve in heat or freeze in your vehicle.</li>
-            <li>Find a reputable source like at "Tacoma Truck Repair Center", because DEF has precise industry requirements. There are many unlicensed sellers who try to skirt regulations.</li>
-            <li>Try to buy DEF that is effective and safe; don’t be fooled by market-cutting low prices.</li>
-            <li>Take a gallon in your diesel truck, so you never get stuck.</li>
-        </ul>
-        <h2>How Often Do You Need DEF Filter Replacement?</h2>
-        <ul>
-            <li>DEF filter replacement in Tacoma – 500,000 to 550,000 miles</li>
-            <li>Pump filter DEF replacement – every 3 years or 500,000 miles whichever occurs first.</li>
-        </ul>
-        <h2>DEF System Repair By Our Qualified Specialists</h2>
-        <p>We understand that time is very important for our customers, so we offer such service that is about more than just fixing the equipment. At "Tacoma Truck Repair Center", we provide the best customer experience for complete satisfaction.</p>
-        <p>➢ Inventory  – we strive to give the best DEF products for your needs and provide DEF repair and DEF maintenance in time.</p>
-        <p>➢ Authorized service providers  – We have authorized service providers to handle your DEF maintenance needs.</p>
-        <p>➢ Technical support  - Our truck repair center offers full technical support. Our service will save you money and ensure that your DEF product is operating at the optimum level for many years.</p>
-        <h2>Benefits of Diesel Exhaust Filter Cleaning For Trucks</h2>
-        <p>DEF filter cleaning can ensure to get you and your cargo to the next destination. Some of the benefits of diesel exhaust filter cleaning include:</p>
-        <ul>
-            <li>Save money: Regular DEF filter cleaning makes it last longer and helps avoid a costly replacement.</li>
-            <li>Increase efficiency of your DEF filter: A clean filter protects your engine and ensures it's able to run smoothly in different situation.</li>
-            <li>Increase value: Regular truck maintenance, including DPF cleaning, can increase the vehicle's resale value.</li>
-            <li>Increase time between cleanings</li>
-            <li>Meet EPA requirements</li>
-        </ul>
-        <p>When you need DEF filter cleaning in Tacoma, we have you covered. As a trusted local company, "Tacoma Truck Repair Center" offers expertise and personalized service for each of our customers. Let us help keep your work running smoothly.</p>
-        <p>Tacoma Truck Repair Center Contact Details:</p>
-        <p>Main address: 405 B Porter Way 98354 Tacoma, WA</p>
-        <p>Tel:</p>
-        <p><%= phone %></p>
-        <p>Fax: 253-617-0626 </p>
+
+    <%
+        const examples = [
+            { image: "ex1", info: "sample 1" },
+            { image: "ex2", info: "sample 2" },
+            { image: "ex3", info: "sample 3" },
+            { image: "ex4", info: "sample 4" },
+        ]
+    %>
+
+    <main>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><b>DEF System</b> Service, Repair &amp; <b>DPF Cleaning</b> in Tacoma</h1>
+
+                <p>Modern diesel trucks are equipped with advanced emissions control systems designed to reduce harmful exhaust emissions and meet environmental standards. Two important components are the <b>Diesel Exhaust Fluid (DEF) system</b> and the <b>Diesel Particulate Filter (DPF)</b>. Both require proper maintenance to ensure reliable performance, efficient operation, and compliance with emissions requirements.</p>
+
+                <div class="def-schema">
+                    <img class="schema" src="/media/def-system-service-and-repair-tacoma/diesel-exhaust-fluid.png" alt="Diesel exhaust fluid schema" />
+                    <img class="shadow" src="/media/def-system-service-and-repair-tacoma/diesel-exhaust-fluid-shadow.png" alt="Diesel exhaust fluid schema shadow" loading="lazy" decoding="async" />
+                </div>
+
+                <p>At Tacoma Truck Repair Center, our experienced technicians provide professional DEF system <b>diagnostics, repair, maintenance</b>, and DPF cleaning services for heavy-duty diesel trucks and commercial vehicles. Whether you're dealing with a DEF <b>warning light, fluid quality issues, clogged filters, or emissions system faults</b>, we have the knowledge and equipment to help get your truck back on the road.</p>
+            </div>
+        </article>
+
+        <div class="examples-box">
+            <ul class="examples" aria-label="DEF/DPF samples">
+                <% for (const ex of examples) { %>
+                    <li>
+                        <picture>
+                            <source type="image/avif" srcset="/media/def-system-service-and-repair-tacoma/<%= ex.image %>.avif">
+                            <source type="image/webp" srcset="/media/def-system-service-and-repair-tacoma/<%= ex.image %>.webp">
+                            <img src="/media/def-system-service-and-repair-tacoma/<%= ex.image %>.webp"
+                                alt="<%= ex.info %>"
+                                width="407" height="272"
+                                loading="lazy" decoding="async">
+                        </picture>
+                        <h4><%= ex.info %></h4>
+                    </li>
+                <% } %>
+            </ul>
+        </div>
+
+        <section class="block -bold">
+            <div class="inner-block">
+
+                <h2>Why Choose Tacoma Truck Repair Center for <b>DEF System Service?</b></h2>
+        
+                <h3 class="neon">
+                    <svg><use href="/__header.svg#award"></use></svg>
+                    <span>Experienced DEF System Repair Specialists</span>
+                </h3>
+        
+                <p>Our technicians understand the operation of modern diesel emissions systems and have the experience to diagnose and repair a wide range of DEF-related problems. We focus on accurate diagnostics, proper installation, and dependable repairs to help your emissions system operate as intended.</p>
+                <p>We also provide guidance on proper DEF handling, storage, and system maintenance, helping you avoid preventable issues and keep your diesel equipment operating reliably.</p>
+                <p>🛠️</p>
+
+                <h3 class="neon">
+                    <svg><use href="/__header.svg#wrench"></use></svg>
+                    <span>Professional DEF System Installation &amp; Maintenance</span>
+                </h3>
+        
+                <p>Proper DEF system installation and maintenance are essential for reliable emissions control. Our technicians can assist with system installation, inspections, troubleshooting, and maintenance. We also help educate drivers on proper DEF usage and handling to reduce the risk of recurring problems.</p>
+                <p>Regular maintenance of your diesel emissions equipment helps prevent unnecessary downtime and costly repairs. If your truck displays a DEF warning or service message even after refilling the tank, our technicians can diagnose the issue and identify the underlying cause.</p>
+                <p>🛠️</p>
+
+                <h3 class="neon">
+                    <svg><use href="/__header.svg#sun-snow"></use></svg>
+                    <span>Reliable DEF System Performance in All Weather Conditions</span>
+                </h3>
+        
+                <p>DEF systems must operate properly in both hot and cold weather. Because Diesel Exhaust Fluid can freeze in extremely cold temperatures, modern systems are designed with heating components to help maintain proper operation. Our technicians inspect relevant components and address potential issues to help ensure dependable performance throughout the year.</p>
+                <p>🛠️</p>
+
+                <h3 class="neon">
+                    <svg><use href="/__header.svg#funnel"></use></svg>
+                    <span>DEF Filters, Replacement Parts &amp; Service</span>
+                </h3>
+        
+                <p>We provide DEF system filter replacement and related maintenance services to help maintain proper fluid delivery and system performance. We also assist with identifying suitable replacement components and installing quality parts for your diesel equipment.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>DEF System Service &amp; Repair</h2>
+                <p>Diesel Exhaust Fluid (DEF), also known as AUS 32, is a solution consisting of 32.5% high-purity urea and 67.5% deionized water. It is used in Selective Catalytic Reduction (SCR) systems to help reduce harmful nitrogen oxide (NOx) emissions from diesel engines by converting them into nitrogen and water.</p>
+                <p>Modern diesel trucks rely on properly functioning DEF and SCR systems to meet emissions requirements. At Tacoma Truck Repair Center, we understand that emissions system service involves more than simply clearing a warning light. Our technicians focus on identifying the actual problem and providing dependable DEF repair and preventive maintenance.</p>
+                <p>For example, if you refill your DEF tank but the dashboard continues to display a service warning, the problem may involve a sensor, pump, injector, fluid quality, or another system component. Our team can help diagnose the issue and recommend the appropriate repair.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>How to Recognize <b>Contaminated or Degraded DEF</b></h2>
+        
+                <p>DEF quality plays an important role in the proper operation of your diesel emissions system. Contaminated or degraded fluid can cause system malfunctions and potentially damage sensitive components.</p>
+                <p>Pay attention to the following warning signs:</p>
+        
+                <ul class="flex-box">
+                    <li>🔍 Cloudy or discolored DEF fluid</li>
+                    <li>⚠️ Visible dirt, debris, or foreign particles</li>
+                    <li>🧪 Signs of contamination or crystallized deposits</li>
+                    <li>🚨 DEF quality or emissions system warning messages</li>
+                    <li>🔧 Recurring DEF system faults after refilling the tank</li>
+                </ul>
+        
+                <p>If you suspect your DEF has been contaminated, do not use it. Have the fluid and system inspected before continuing operation.</p>                
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>How Often Should You Refill Your <b>DEF Tank?</b></h2>
+
+                <p>DEF consumption varies depending on the truck, engine, operating conditions, and fuel consumption. As a general guideline, many diesel trucks use approximately one gallon of DEF for every 300–500 miles, although actual consumption can differ significantly.</p>
+
+                <ul class="flex-box">
+                    <li>⛽ Monitor your DEF level regularly.</li>
+                    <li>📊 Pay attention to dashboard warnings and fluid level indicators.</li>
+                    <li>🛢️ Keep an appropriate supply of DEF available for your operation.</li>
+                    <li>⚠️ Never allow your DEF tank to run completely empty.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>What Happens If Your Truck <b>Runs Out of DEF?</b></h2>
+        
+                <p>Modern diesel trucks are equipped with warning systems that alert drivers when DEF levels become low. Ignoring these warnings can eventually cause the vehicle's emissions control system to limit engine performance or vehicle speed.</p>
+                <p>To avoid unexpected interruptions, monitor your DEF levels and refill the tank before it becomes empty. If your truck displays a DEF-related warning or enters a reduced-power mode, contact our technicians for assistance.</p>
+            </div>
+        </section>
+
+        <%
+            const problems = [
+                {
+                    label: "🧪 Incorrect Urea Concentration",
+                    text: "Diluted or improperly mixed DEF can reduce the effectiveness of the SCR system and trigger emissions-related faults."
+                },{
+                    label: "🛢️ Dirt and Contamination",
+                    text: "Foreign particles, debris, or other contaminants can interfere with DEF pumps, injectors, and fluid delivery components."
+                },{
+                    label: "❄️ DEF Crystallization",
+                    text: "Excessive deposits can develop around injectors and fluid lines, potentially restricting proper DEF flow. Damaged components or improper fluid handling can contribute to recurring problems."
+                },{
+                    label: "🥶 Cold Weather Issues",
+                    text: "DEF freezes at approximately 12°F (-11°C). A properly functioning heating system is essential for reliable operation in freezing temperatures. Never add unauthorized additives to thaw or modify DEF."
+                },{
+                    label: "🔌 Electrical and Sensor Faults",
+                    text: "Damaged wiring, faulty sensors, and electrical connection problems can cause warning lights and emissions system malfunctions."
+                }
+            ]
+        %>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Common <b>DEF System Problems</b></h2>
+        
+                <p>DEF systems can experience several issues that affect emissions control and overall vehicle performance. Some of the most common causes include:</p>
+                <p>🛠️</p>
+        
+                <% for (const pr of problems) { %>
+                    <figure>
+                        <ul class="flex-box"><li><%= pr.label %></li></ul>
+                        <figcaption><%- pr.text %></figcaption>
+                    </figure>
+                <% } %>
+            </div>
+        </section>
+
+        <%
+            const methods = [
+                {
+                    label: "🌡️ Store DEF Properly",
+                    text: "Keep DEF containers sealed and protected from direct sunlight and excessive heat. Follow the manufacturer's recommended storage temperature and shelf-life guidelines."
+                },{
+                    label: "🧴 Use Quality DEF",
+                    text: "Always purchase fluid that meets the ISO 22241 quality standard from reputable suppliers."
+                },{
+                    label: "🚫 Avoid Contamination",
+                    text: "Keep DEF containers, funnels, and filling equipment clean. Never mix DEF with fuel, water, or other fluids."
+                },{
+                    label: "❄️ Prepare for Cold Weather",
+                    text: "Make sure the DEF tank heating system and related components are operating correctly."
+                },{
+                    label: "📋 Follow Maintenance Recommendations",
+                    text: "Inspect your DEF system and replace filters according to the manufacturer's service schedule."
+                },{
+                    label: "🔧 Address Warning Messages Promptly",
+                    text: "Have recurring DEF and emissions system warnings diagnosed before they lead to more serious problems."
+                }
+            ]
+        %>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>How to Prevent <b>DEF System Problems</b></h2>
+
+                <p>Proper DEF handling and regular maintenance can help prevent contamination, reduce system problems, and extend the service life of emissions control components.</p>
+                <p>🚨</p>
+
+                <% for (const m of methods) { %>
+                    <figure>
+                        <ul class="flex-box"><li><%= m.label %></li></ul>
+                        <figcaption><%- m.text %></figcaption>
+                    </figure>
+                <% } %>
+
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>DEF Filter &amp; Pump Filter Replacement</h2>
+
+                <p>DEF filters help protect sensitive components from contaminants and maintain proper fluid flow throughout the system. Over time, filters can become restricted and require replacement as part of routine maintenance.</p>
+                <p>Our technicians can inspect DEF filters, evaluate pump performance, and replace components according to the manufacturer's maintenance recommendations. Regular service helps maintain proper DEF delivery and reduces the risk of unnecessary system failures.</p>
+            </div>
+        </section>
+
+        <%
+            const adv = [
+                {
+                    label: "📦 Quality Parts",
+                    text: "We help identify and supply suitable DEF system components and replacement parts for your equipment."
+                },{
+                    label: "🔧 Experienced Technicians",
+                    text: "Our team has the technical knowledge to diagnose and service diesel emissions systems."
+                },{
+                    label: "💻 Technical Diagnostics",
+                    text: "We use diagnostic equipment to identify system faults and help determine the appropriate repairs."
+                },{
+                    label: "🛠️ Preventive Maintenance",
+                    text: "We provide routine DEF system inspections and maintenance to help prevent unexpected breakdowns."
+                }
+            ]
+        %>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Professional <b>DEF System Repair by Qualified Technicians</b></h2>
+
+                <p>At Tacoma Truck Repair Center, we understand that vehicle downtime affects your schedules, fleet productivity, and operating costs. That's why we focus on efficient diagnostics, dependable repairs, and customer-focused service.</p>
+                <p>👨‍🔧</p>
+
+                <% for (const a of adv) { %>
+                    <figure>
+                        <ul class="flex-box"><li><%= a.label %></li></ul>
+                        <figcaption><%- a.text %></figcaption>
+                    </figure>
+                <% } %>
+            </div>
+        </section>
+
+        <%
+            const cln = [
+                {
+                    label: "💰 Reduce Repair Costs",
+                    text: "Professional cleaning can help extend filter service life and avoid unnecessary replacement expenses."
+                },{
+                    label: "⚙️ Maintain Engine Performance",
+                    text: "Proper DPF flow helps the exhaust aftertreatment system operate as designed."
+                },{
+                    label: "🚛 Reduce Vehicle Downtime",
+                    text: "Timely filter maintenance helps prevent avoidable interruptions to your fleet operations."
+                },{
+                    label: "♻️ Support Emissions Compliance",
+                    text: "A properly maintained DPF helps control diesel particulate emissions."
+                },{
+                    label: "📈 Protect Equipment Value",
+                    text: "Regular emissions system maintenance contributes to the overall condition and service life of your truck."
+                }
+            ]
+        %>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Professional <b>DPF Cleaning for Heavy-Duty Trucks</b></h2>
+
+                <p>The Diesel Particulate Filter (DPF) captures soot and particulate matter from diesel engine exhaust. Over time, accumulated soot and ash can restrict exhaust flow and affect engine performance. Regular DPF maintenance and professional cleaning help maintain proper exhaust flow and reliable vehicle operation.</p>
+                <p>Our technicians provide diesel particulate filter cleaning services to help restore filter performance and reduce the need for premature replacement. Regular DPF maintenance can offer several benefits:</p>
+                <p>🧹</p>
+
+                <% for (const a of cln) { %>
+                    <figure>
+                        <ul class="flex-box"><li><%= a.label %></li></ul>
+                        <figcaption><%- a.text %></figcaption>
+                    </figure>
+                <% } %>
+
+                <p>🧼</p>
+                <p>Whether you need DEF system diagnostics, filter replacement, emissions system repairs, or professional DPF cleaning in Tacoma, Tacoma Truck Repair Center is ready to help. Our experienced team provides dependable service and practical solutions to keep your diesel trucks operating efficiently throughout the Greater Seattle area.</p>
+
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

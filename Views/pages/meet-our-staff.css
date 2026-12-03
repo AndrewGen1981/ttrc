@@ -79,14 +79,7 @@ ul.staff-list li .info h4 {
     font-size: 3rem;
 }
 ul.staff-list li .info h4 svg {
-    width: 24px;
-    height: 24px;
-    aspect-ratio: 1;
-    fill: none;
     stroke: var(--accent-red);
-    stroke-width: 2px;
-    stroke-linecap: round;
-    stroke-linejoin: round;
 }
 ul.staff-list li .info h5 {
     font-size: 1.6rem;
