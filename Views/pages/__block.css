@@ -10,6 +10,8 @@
     --hover-color: var(--accent-gold);
 
     color: #aaa;
+    color: light-dark(#777, #aaa);
+
     background-color: var(--bold-color);
 }
 
