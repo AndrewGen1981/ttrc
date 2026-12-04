@@ -91,12 +91,12 @@
             },
             {
                 "label": "Towing Services",
-                "href": "/fleet-service",
+                "href": "/heavy-duty-towing",
                 "icon": "fishing-hook"
             },
             {
                 "label": "Truck & Trailer Wash",
-                "href": "/def-dpf-maintenance",
+                "href": "/truck-trailer-wash",
                 "icon": "droplets"
             }
         ]

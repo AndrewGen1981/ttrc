@@ -334,9 +334,9 @@
       "external": false
     },
     {
-      "page": "/fleet-service",
+      "page": "/heavy-duty-towing",
       "old": "https://tacomatruck.repair/uploads/tiny/images/truck-tires-michelin.jpg",
-      "new": "/media/fleet-service/truck-tires-michelin",
+      "new": "/media/heavy-duty-towing/truck-tires-michelin",
       "alt": "michelin truck tires Tacoma, truck tires Seattle",
       "width": null,
       "align": null,
