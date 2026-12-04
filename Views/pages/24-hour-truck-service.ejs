@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/24-hour-truck-service",
         "title": "24-Hour Truck Roadside Assistance in Tacoma | TTRC",
@@ -12,44 +10,169 @@
         "service": {"name": "24 hour truck roadside assistance Tacoma", "type": "24-hour truck roadside assistance"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>24 hour truck roadside assistance Tacoma</h1>
-        <p>Truck breakdown happens all the time, and it matters not whether you believe your truck is reliable or not. Road breakdowns happen for many reasons. It might be because of damaged tires, fuel problems or alternator faults among other causes. Truck breakdowns cause a major inconvenience in the transport sector. Among these are delays, the risk of accidents, theft, and damage to perishable goods. In case of a breakdown, you can get back on the road fast with a 24 hour truck roadside assistance. "Tacoma Truck Repair Center" offers the best roadside repairs for trailers, heavy duty trucks, commercial trucks and semi-trucks in Tacoma.</p>
-        <p>What you get with us</p>
-        <ul>
-            <li>Affordable rates; we do not charge extortionist prices;</li>
-            <li>Your truck is repaired faster and expertly so you can get back to the road without qualms;</li>
-            <li>You have access to our 24 hour truck tire roadside assistance in Tacoma and Seattle;</li>
-            <li>It does not matter your truck’s model or engine type; we have all round specialists;</li>
-            <li>We will come where you are within the shortest time possible.</li>
-        </ul>
-        <p><%- tools.picture("/media/24-hour-truck-service/02", {"alt": "24 hour truck service near me", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "width": 500}) %></p>
-        <p>Here are some main reasons why you probably may use our 24 hour roadside assistance.</p>
-        <h2>Tires service and repair</h2>
-        <p>You have got a flat, a tire that’s blown out, a hole or tear in the sidewall, or any other roadside assistance emergency requiring a tire change? Our professionals will change your tire and get you back on the road quickly. Let us make a quick tire change service and install your spare tire for you, so you don't have to worry or struggle with how to change flat tires!</p>
-        <h2>Coolant leak</h2>
-        <p>If I noticed some coolant problems with my truck, I would immediately contact a 24 hour road service near me. Why is that? A coolant leak can cause severe damage to the engine and result in higher repair costs if not handled immediately and properly. The leak can occur on the radiator, at the coolant reservoir and hoses or the cylinder head gasket. It causes a reduction in engine power, increased emissions and engine breakdown if the coolant mixes with oil. We have the best engine inspectors who will find the leak and seal it with quality products.</p>
-        <h2>Brake repair</h2>
-        <p>A faulty braking system is not only an inconvenience but also a major safety issue. You will know that your truck has a faulty brake system if you get squealing sounds whenever you engage them. Also, your vehicle might pull to one side when braking, or you will get a warning indicator light on the dashboard. When all these signs show, it is likely that your brakes are worn. "Tacoma Truck Repair Center" offers the best truck repair services in Tacoma, handling brake shoes, brake rotors, calipers, brake pads, and other parts.</p>
-        <h2>Engine pulley, tensioners and belt repair</h2>
-        <p>The air conditioning, power steering, and alternator in your vehicle are given power through the drive belt. The belt is attached to both the crankshaft and these systems, and transfers power from the engine to drive each of these components. The drive belt tensioner is responsible for keeping the tension in the drive belt, which allows it to continue moving and transferring power. When the drive belt tensioner fails, the tension in the drive belt will begin to diminish, and the vehicle will not operate as well. That is why when you faced such problem, our 24 hour road service in Tacoma is ready to help you.</p>
-        <h2>Suspension repair</h2>
-        <p>Your truck’s suspension maintains balance and stability on the road. The suspension system keeps the truck’s wheels in firm contact with the road and cushioning bumps and uneven terrains. If I see signs like the truck swaying from side to side while driving and the steering wheel vibrating, I will know that I have suspension problems. Suspension problems are a huge safety concern, and so I would immediately contact a 24 hour truck repair to inspect and repair the vehicle before proceeding with the journey.</p>
-        <h2>Fuel system repair</h2>
-        <p>When you have fuel system problems, you will witness difficulty starting the truck, poor accelerations and sputter at high speed. These problems can be due to a clogged fuel filter, a faulty fuel pump and blocked fuel line. At Tacoma Truck Repair Center, we will rectify the situation with our fuel injection inspection and repairs, carburetor system inspection and repair and fuel filter cleaning. After the service, you will have a fuel-efficient vehicle, reduced emissions and restored horsepower.</p>
-        <h2>Computer troubleshoot for derate engine mode</h2>
-        <p>Sometimes you can get in situation when your truck goes into derate mode. This means that either the power is cut back or the speed, sometimes both. When you see that your power goes down be confident to call our 24 hour roadside service.</p>
-        <h2>Jump Start</h2>
-        <p>Your battery is dead and you need a jump start, but there is no people with jumper cables around you? It's not a problem!!! You may call our 24 hour roadside assistance and our staff will come to you in a single moment. Don't be shy and call us, and we will put you back on road as soon as possible.</p>
-        <p>Apart from the above listed, we offer a horde of many other truck repair services. Our mechanics have a broad range of skills that will return your tractor trailer to the best shape for safety and high performance. Contact us today for the best 24 hour truck tire roadside assistance. </p>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>24-Hour Truck Roadside Assistance in Tacoma</h1>
+
+                    <p>Truck breakdowns can happen anytime, even when your vehicle is regularly maintained and considered reliable. Flat tires, fuel system problems, electrical failures, and engine issues are just some of the reasons a truck may become stranded on the road. Breakdowns can disrupt deliveries, delay schedules, put drivers at risk, and even lead to cargo damage.</p>
+                    
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/24-hour-truck-service", { eager: true }) %>
+
+            </div>
+        </article>
+
+        <section class="block">
+            <div class="inner-block">
+                <p>When an unexpected breakdown occurs, you need dependable roadside assistance to help get your vehicle moving again. Tacoma Truck Repair Center provides 24-hour roadside repair services for heavy-duty trucks, commercial vehicles, semi-trucks, and trailers in Tacoma and the surrounding areas.</p>
+        
+                <h2>What you can expect from <b>our roadside assistance</b> service:</h2>
+        
+                <ul class="flex-box">
+                    <li>
+                        <b>💰 Competitive Rates</b>
+                        <small>We offer fair, straightforward pricing for our roadside repair services.</small>
+                    </li>
+                    <li>
+                        <b>🔧 Experienced Technicians</b>
+                        <small>Our mechanics work efficiently and professionally to help get your truck back on the road.</small>
+                    </li>
+                    <li>
+                        <b>⚙️ 24-Hour Tire Assistance</b>
+                        <small>We provide roadside tire service for commercial trucks in Tacoma and Seattle.</small>
+                    </li>
+                    <li>
+                        <b>🚛 Service for Different Makes and Models</b>
+                        <small>Our technicians work with a wide range of heavy-duty trucks, engines, and trailers.</small>
+                    </li>
+                    <li>
+                        <b>📍 On-Site Assistance</b>
+                        <small>We come to your location to assess the problem and provide roadside repairs when possible.</small>
+                    </li>
+                </ul>
+        
+                <p>Below are some of the most <u>common problems</u> that may require emergency truck roadside assistance.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Truck <b>Tire Service</b> &amp; Repair</h2>
+                <p>A flat tire, blowout, puncture, or damaged sidewall can leave your truck stranded and disrupt your delivery schedule. If you need roadside tire assistance, our technicians can come to your location, inspect the problem, and help with a tire change or spare tire installation when appropriate.</p>
+                <p>Instead of struggling with a roadside tire change yourself, contact Tacoma Truck Repair Center for professional assistance and help getting back on the road.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2><b>Coolant Leak</b> Repair</h2>
+                <p>A coolant leak can quickly become a serious problem for a diesel engine. Low coolant levels may cause overheating, reduced engine performance, and potentially severe engine damage if the issue is ignored.</p>
+                <p>Leaks can develop in several areas, including the radiator, coolant reservoir, hoses, water pump, or head gasket. Our technicians can inspect the cooling system, identify the source of the leak, and determine the appropriate repair. If you notice rising engine temperatures, a coolant warning, or visible fluid leaking beneath your truck, stop in a safe location and contact us for assistance.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Truck <b>Brake</b> Repair</h2>
+
+                <p>A properly functioning braking system is essential for the safety of truck drivers and everyone else on the road. Warning signs of brake problems may include unusual noises, reduced braking performance, uneven braking, or dashboard warning indicators.</p>
+                <p>Tacoma Truck Repair Center provides truck brake inspection and repair services, including work on:</p>
+
+                <ul class="flex-box">
+                    <li>🛑 Brake shoes and brake pads</li>
+                    <li>⚙️ Brake rotors and drums</li>
+                    <li>🔧 Brake calipers</li>
+                    <li>🔩 Related brake system components</li>
+                </ul>
+
+                <p>If you suspect a brake problem, do not continue driving until the vehicle has been inspected and is safe to operate. Contact us to discuss roadside assistance or repair options.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Engine <b>Pulleys</b>, Belt <b>Tensioners</b> &amp; Drive <b>Belt</b> Repair</h2>
+                <p>Drive belts transfer power from the engine to important components such as the alternator, water pump, and other engine accessories. The belt tensioner maintains proper belt tension, allowing the system to operate correctly.</p>
+                <p>A worn or damaged belt, faulty tensioner, or failing pulley can cause unusual noises, charging problems, overheating, or the loss of other engine functions. If you notice belt squealing, visible damage, or a sudden warning light, our roadside technicians can inspect the affected components and help determine the necessary repairs.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Truck <b>Suspension</b> Repair</h2>
+                <p>Your truck's suspension system helps maintain stability, handling, and proper tire contact with the road. Damaged suspension components can affect vehicle control, tire wear, and overall driving safety.</p>
+                <p>Common warning signs include excessive bouncing, unusual vibrations, uneven tire wear, and abnormal movement while cornering or driving over uneven surfaces. If you suspect a suspension problem, contact Tacoma Truck Repair Center for an inspection before continuing your trip.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Fuel System Repair</h2>
+
+                <p>Fuel system problems can make it difficult to start your truck, cause poor acceleration, or lead to engine hesitation and reduced performance. Common causes include clogged fuel filters, fuel pump problems, restricted fuel lines, and fuel injection issues.</p>
+                <p>Our technicians can inspect and diagnose fuel system problems, including:</p>
+
+                <ul class="flex-box">
+                    <li>⛽ Fuel pump and fuel delivery issues</li>
+                    <li>🔍 Fuel injector inspection and diagnostics</li>
+                    <li>🛢️ Fuel filter inspection and replacement</li>
+                    <li>🔧 Fuel line and related component repairs</li>
+                </ul>
+
+                <p>Proper fuel system maintenance helps support reliable engine operation, efficient fuel delivery, and consistent performance.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Computer <b>Diagnostics</b> &amp; Engine <b>Derate</b> Troubleshooting</h2>
+                <p>Modern diesel trucks use electronic control systems to monitor engine operation and emissions equipment. When the system detects certain faults, it may activate an engine derate, reducing available engine power or limiting vehicle speed.</p>
+                <p>An engine derate can be triggered by various problems, including emissions system faults, sensor failures, or engine-related issues. Our technicians use diagnostic equipment to help identify fault codes and determine the cause of the problem. If your truck enters derate mode while traveling through Tacoma, contact our 24-hour roadside assistance team for help.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Truck <b>Battery Jump-Start</b> Service</h2>
+                <p>A dead or discharged battery can leave your truck unable to start, especially when you're away from your terminal or service facility. If you need a jump-start and don't have access to suitable equipment, contact Tacoma Truck Repair Center.</p>
+                <p>Our roadside team can assist with battery-related starting problems and help determine whether the issue is caused by a discharged battery, charging system fault, or another electrical problem.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>24-Hour <b>Emergency</b> Truck Roadside <b>Assistance</b> in Tacoma</h2>
+                <p>In addition to the services listed above, Tacoma Truck Repair Center provides a range of heavy-duty truck and trailer repair solutions. Our experienced technicians can help diagnose roadside problems and determine the most appropriate repair options for your equipment.</p>
+                <p>Whether you need emergency tire service, brake repairs, engine troubleshooting, fuel system diagnostics, or a battery jump-start, contact Tacoma Truck Repair Center for 24-hour truck roadside assistance in Tacoma and the Greater Seattle area.</p>
+                <p>Call our team when you need roadside help. We'll discuss your situation, arrange available assistance, and help you get your truck back on the road as safely and efficiently as possible.</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

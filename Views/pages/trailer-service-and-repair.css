@@ -1,0 +1,28 @@
+#reasons ul.flex-box li small {
+    max-width: 68ch;
+}
+
+#trailers figure {
+    display: grid;
+    grid-template-columns: 45rem 1fr;
+    place-items: center;
+    gap: 3rem;
+}
+#trailers figure:nth-child(even) {
+    grid-template-columns: 1fr 45rem;
+}
+
+#trailers figure h3 {
+    margin-bottom: 5px;
+}
+
+#trailers figure img {
+    max-width: 100%;
+    height: auto;
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, .28),
+        0 2px 5px rgba(0, 0, 0, .18);
+}

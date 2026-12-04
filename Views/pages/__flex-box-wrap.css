@@ -55,4 +55,6 @@ ul.flex-box li small {
     max-width: 47ch;
     font-size: 1.15rem;
     opacity: 0.8;
+
+    margin-bottom: 7px;
 }

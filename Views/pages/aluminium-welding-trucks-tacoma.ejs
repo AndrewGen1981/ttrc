@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/aluminium-welding-trucks-tacoma",
         "title": "Aluminum & Steel Truck Welding in Tacoma | TTRC",
@@ -12,52 +10,120 @@
         "service": {"name": "Aluminum/Steel welding trucks Tacoma", "type": "Aluminum and steel welding for trucks"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Aluminum/Steel welding trucks Tacoma</h1>
-        <p>Tacoma Truck Repair Center offers better prices, faster turnaround time, higher quality repairs, and far superior customer service than the dealerships. Our highly trained and ASE–certified technicians are dedicated and friendly, and Tacoma Truck Repair Center will always greet you with a smile.</p>
-        <p>If your car has some problems with its body, our company can provide you such service as welding trucks in Tacoma.</p>
-        <p>Our goal is to be the best aluminum welding in the state of WA. To operate at the highest possible peak efficiency, and to provide the best customer service available, with the best quality repairs possible. To do this, we provide an honest, organized, and efficient work environment with people who are dedicated to excellence and integrity.</p>
-        <p><%- tools.picture("/media/aluminium-welding-trucks-tacoma/utah-metalwork-shop-57374680-ml-1030x687", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-        <h2>Welding Trucks in Tacoma</h2>
-        <p>Tacoma Truck Repair Center offers better prices, faster turnaround time, higher quality repairs, and far superior customer service than the dealerships. Our highly trained and ASE–certified technicians are dedicated and friendly, and Tacoma Truck Repair Center will always greet you with a smile.</p>
-        <p>Probably you don't need such service as welding trucks regularly. Still, when the need arises, you want to be sure that truck welding is done correctly. With our high-quality truck body repair services, you can rest assured that your truck is in good hands.</p>
-        <h2>The Best Metal Welding Service in Tacoma</h2>
-        <p>Tacoma Truck Repair Center has been providing heavy-duty mechanic services for years. We provide truck repair, equipment repair, fleet repair, and diesel repair and machinery/vehicle diagnostics.</p>
-        <p>Truck body welding is among our Tacoma shop’s core services. Our welding service in Tacoma includes:</p>
-        <p>Cracked transmission repairs</p>
-        <p>Diesel engine repairs</p>
-        <p>Gas tank repairs</p>
-        <p>Truck frame modifications and repairs</p>
-        <p>Chassis repairs</p>
-        <p>Radiator repairs</p>
-        <p>Bumper repairs</p>
-        <p>Suspension mount repairs and more</p>
-        <p>If there’s a crack or a break in the components of your truck, our ASE–certified mechanics will repair it through our welding services. Welding is a fabrication process that joins such materials as thermoplastics or metals by melting them together to form a permanent bond through coalescence.</p>
-        <p>Such molten juncture produces a naturally stronger bond than other similar services because these original materials can be melted back together again. Also, sometimes welding repairs need various materials such as welding rods, wires, and others to be fillers and catalysts for bonding the metals.</p>
-        <h2>Main Reasons For Truck Welding</h2>
-        <p>Sometimes trucks can have certain problems that require custom solutions like extra parts, joint ends, extensions, or new components.</p>
-        <p>Here you can find possible reasons for receiving a welding service for your diesel vehicles.</p>
-        <h3>➢ Fenders Repair</h3>
-        <p>As we know, fenders can go through a lot of wear and tear over time especially for trucks that carry tons of cargo over huge distances. To strengthen the overall structural integrity, trucks require some welding solutions that can help the fenders last a longer time.</p>
-        <h3>➢ Problems Induced By Snow</h3>
-        <p>Snow can promote rusting and overcooling of vehicle parts. In addition, the lack of visibility induced by snow can lead to other problems like hitting obstacles, hidden debris, cars, trenches, etc. If you have experienced any such problems, your truck will need welding service.</p>
-        <h3>➢ Rust Problems</h3>
-        <p>The rust can infect the vital structure of the vehicle. Sometimes it is difficult to prevent spreading it too far. So, if the previous components were rusted beyond recovery, you will need to add some parts.</p>
-        <h3>➢ Temporary Fixes</h3>
-        <p>If parts of your truck need to be replaced entirely, you can visit a welding shop for a custom-made solution. Welding can help fix the problem at hand temporarily before the new parts are installed.</p>
-        <h3>➢ Trailer Attachments</h3>
-        <p>A truck needs necessary hitches and attachments to haul a trailer. A regular diesel truck will probably require a makeshift latching mechanism, with help from some experienced welding techniques.</p>
-        <h2>The Accurate Standard Of Welding Trucks Service</h2>
-        <p>Our certified repair, inspections and maintenance services are the best in quality, especially when a truck will require a custom-made part or operation. That is where our ASE–certified technicians use services like aluminum welding.</p>
-        <p>Our skilled professionals undertake welding tasks with extreme accuracy and efficiency. If you’re looking for truck welding in Tacoma, we’re just a call away. We provide customized welding solutions to ensure your business is always running without any interruptions.</p>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Aluminum &amp; Steel Welding for Trucks in Tacoma</h1>
+
+                    <p>Tacoma Truck Repair Center provides professional aluminum and steel welding services for heavy-duty trucks, trailers, and commercial vehicles. We offer competitive pricing, efficient turnaround times, quality workmanship, and personalized customer service. Our experienced, ASE-certified technicians are committed to delivering dependable repairs and treating every customer with care.</p>
+                    
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/aluminium-welding-trucks-tacoma", { eager: true }) %>
+
+            </div>
+        </article>
+
+        <section class="block">
+            <div class="inner-block">
+                <p>Whether your truck has a cracked component, damaged frame, or metal parts that need reinforcement, our team can help. We provide reliable truck welding and metal fabrication services in Tacoma, using the appropriate techniques and materials for each repair.</p>
+                <p>Our goal is to deliver high-quality welding solutions while maintaining an efficient, organized, and honest work environment. We take pride in our workmanship and are dedicated to helping keep your trucks and equipment in service.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Professional <b>Truck Welding Services in Tacoma</b></h2>
+                <p>Welding may not be a service your truck needs regularly, but when a metal component cracks or breaks, proper repairs are essential. At Tacoma Truck Repair Center, we understand the importance of strong, reliable welds and carefully performed repairs. Our technicians assess each job and determine an appropriate solution based on the damaged component and its intended use.</p>
+                <p>We provide heavy-duty truck repair, equipment repair, fleet maintenance, diesel repair, and vehicle diagnostics. Welding and metal fabrication are important parts of our service capabilities, allowing us to address a variety of truck and trailer repair needs.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Heavy-Duty <b>Metal Welding &amp; Repair</b></h2>
+        
+                <p>Our truck welding services in Tacoma cover a range of metal repair and fabrication needs, including:</p>
+        
+                <ul class="flex-box">
+                    <li>⚙️ Transmission component repairs</li>
+                    <li>🔧 Diesel engine component repairs</li>
+                    <li>⛽ Fuel tank repairs, where appropriate</li>
+                    <li>🚛 Truck frame modifications and repairs</li>
+                    <li>🔩 Chassis repairs</li>
+                    <li>🌡️ Radiator repairs</li>
+                    <li>🛠️ Bumper repairs</li>
+                    <li>🔧 Suspension mount repairs</li>
+                    <li>🔗 Trailer and equipment component repairs</li>
+                </ul>
+        
+                <p>If a metal component on your truck is cracked, damaged, or broken, our technicians can inspect it and determine whether welding is a suitable repair option. Welding joins metal components by applying heat, pressure, or both to create a strong, permanent connection. Depending on the material and application, the process may involve filler rods, wires, or other suitable materials.</p>
+                <p>We work with both aluminum and steel, selecting the appropriate welding approach for the component being repaired. Our priority is to provide dependable workmanship and repairs suited to the demands of heavy-duty vehicles.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block" id="reasons">
+                <h2>Common Reasons Your Truck May Need <b>Welding</b></h2>
+        
+                <p>Heavy-duty trucks operate under demanding conditions. Long distances, heavy loads, road debris, weather exposure, and everyday wear can damage metal components over time. In some situations, welding or custom metal fabrication may be needed to repair existing parts, reinforce structures, or create replacement components.</p>
+        
+                <h3>🔧 <b>Fender</b> Repairs</h3>
+                <p>Truck fenders are exposed to road debris, vibration, weather, and everyday wear. Over time, metal fenders and their mounting points can crack or become damaged. Depending on the extent of the damage, welding may help repair the affected areas and restore proper attachment.</p>
+        
+                <h3>❄️ Damage Caused by <b>Winter Conditions</b></h3>
+                <p>Snow, ice, road salt, and reduced visibility can create challenging conditions for commercial vehicles. Contact with hidden obstacles or road debris can damage metal body components, brackets, and other parts. Winter exposure can also contribute to corrosion. Our technicians can inspect damaged areas and determine whether welding repairs are appropriate.</p>
+        
+                <h3>🛡️ <b>Rust and Corrosion</b> Repairs</h3>
+                <p>Rust can gradually weaken metal components and affect the structural integrity of your truck. When corrosion becomes extensive, damaged sections may need to be removed and replaced with suitable metal parts. Our team can evaluate the affected area and recommend an appropriate repair or fabrication solution.</p>
+        
+                <h3>🛠️ <b>Custom Fabrication</b> and Component Repairs</h3>
+                <p>Some truck repairs require more than replacing a standard part. Custom brackets, supports, extensions, and other metal components may need to be fabricated to meet specific equipment requirements. Welding can also be used as part of a temporary repair when appropriate, while a permanent replacement is arranged. The repair method depends on the component, its condition, and safety requirements.</p>
+        
+                <h3>🔗 <b>Trailer Attachments</b> and Mounting Components</h3>
+                <p>Trucks and trailers rely on properly installed mounting points, brackets, and attachment components. When these parts become damaged, custom metalwork or welding may be required. Our technicians can inspect the affected components and help determine the appropriate repair solution.</p>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Professional <b>Aluminum &amp; Steel Welding</b></h2>
+                <p>Aluminum and steel require different welding techniques, equipment, and preparation methods. Choosing the right process is essential for achieving a reliable repair and protecting the surrounding material.</p>
+                <p>Our experienced technicians perform welding and fabrication work with attention to detail and the specific requirements of each job. Whether you need aluminum welding, steel repairs, or a custom metal component, Tacoma Truck Repair Center is ready to help.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2><b>Reliable</b> Truck Welding Service in Tacoma</h2>
+                <p>When your truck or trailer needs welding, you want a repair team that understands heavy-duty equipment and the demands of commercial transportation. Tacoma Truck Repair Center combines technical experience, practical repair knowledge, and customer-focused service to provide dependable welding solutions.</p>
+                <p>We work with a variety of truck and equipment types and aim to complete repairs efficiently without compromising workmanship. If you're looking for aluminum or steel welding services in Tacoma, contact our team today. We'll be glad to discuss your repair needs and help keep your equipment ready for the road.</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>
