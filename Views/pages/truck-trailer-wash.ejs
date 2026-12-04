@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/truck-trailer-wash",
         "title": "Truck & Trailer Wash in Tacoma, WA | Tacoma Truck Repair Center",
@@ -12,35 +10,129 @@
         "service": {"name": "Truck & Trailer Wash and Detailing in Tacoma", "type": "Truck and trailer wash"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Truck & Trailer Wash and Detailing in Tacoma</h1>
-        <p>Truck and cab detailing in Tacoma with professional equipment. We have been washing trucks for over 10 years around Tacoma.</p>
-        <h2>Why Tacoma Truck Wash?</h2>
-        <ol>
-            <li>Competitive prices</li>
-            <li>Reliable service</li>
-            <li>Environmentally friendly</li>
-            <li>Online appointments</li>
-        </ol>
-        <h2>Our wash services</h2>
-        <ul>
-            <li>Bobtail wash — $80</li>
-            <li>Box truck wash — $90</li>
-            <li>Bus wash — $120</li>
-            <li>Truck &amp; trailer wash — $190</li>
-            <li>Cab detailing — from $275</li>
-            <li>Service at your location — $125/hour</li>
-        </ul>
-        <p><small>* Prices are valid for usual equipment. For special manufacturers the price may vary.</small></p>
-        <p>Book a complete truck &amp; trailer wash on the <a href="/appointment">appointment page</a> or call <a href="tel:<%= tel(phone) %>"><%= phone %></a>.</p>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Professional Truck & Trailer Wash & Detailing in Tacoma</h1>
+
+                    <p>Truck and cab detailing in Tacoma with professional equipment. We have been washing trucks for over 10 years around Tacoma.</p>
+                    
+                    <div class="buttons">
+                        <a href="/appointment" class="cta-button">Request Service
+                            <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                        </a>
+                        <a href="https://tacomamobiletruckwash.com" target="_blank" class="cta-button -gray-400">More about our Wash Services
+                            <svg><use href="/__header.svg#droplets"></use></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <%- tools.picture("/media/truck-trailer-wash", {
+                    widths: [ 640, 960, 1280, 1376 ],
+                    eager: true
+                }) %>
+
+            </div>
+        </article>
+
+        <div class="link-box">
+            <a href="https://tacomamobiletruckwash.com" target="_blank" class="cta-button">
+                Professional Truck & Trailer Wash
+                <svg><use href="/__assets.svg#chevron-right"></use></svg>
+            </a>
+        </div>
+
+        <section class="block">
+            <div class="inner-block">
+                <p>Keeping your truck and trailer clean is about more than appearance. A clean, well-maintained vehicle reflects professionalism, helps protect your equipment, and can play an important role in securing your next load.</p>
+                <p>Many freight brokers and shippers expect carriers to arrive with clean trucks and trailers. In some cases, cleanliness is a specific requirement of the load or transportation contract. This is especially important when hauling food products, beverages, and other cargo that must be protected from contamination. A dirty trailer may not meet the shipper's requirements, potentially resulting in a rejected load, delays, or lost business.</p>
+                <p>At Tacoma Truck Repair Center, we help truck drivers and fleet operators keep their equipment clean, presentable, and ready for work. Whether you need a quick exterior wash before your next pickup or more detailed cab cleaning, our team is here to help.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Why Choose Tacoma Truck Wash?</h2>
+        
+                <ul class="flex-box">
+                    <li>
+                        <b>💲 Competitive Prices</b>
+                        <small>Straightforward pricing for a variety of commercial vehicles and washing services.</small>
+                    </li>
+                    <li>
+                        <b>🚛 Reliable Service</b>
+                        <small>Professional truck and trailer washing to help keep your equipment ready for the road.</small>
+                    </li>
+                    <li>
+                        <b>🌱 Environmentally Conscious Practices</b>
+                        <small>We recognize the importance of responsible washing practices and environmental care.</small>
+                    </li>
+                    <li>
+                        <b>📅 Online Appointments</b>
+                        <small>Convenient scheduling to help you plan around your driving and delivery schedule.</small>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Our Truck &amp; Trailer Wash Services</h2>
+        
+                <p>We offer washing and detailing services for a range of commercial vehicles. Choose the service that best fits your equipment and cleaning needs:</p>
+        
+                <ul class="flex-box">
+                    <li>🚚 Bobtail Wash - $80</li>
+                    <li>📦 Box Truck Wash - $90</li>
+                    <li>🚌 Bus Wash - $120</li>
+                    <li>🚛 Truck &amp; Trailer Wash - $190</li>
+                    <li>✨ Cab Detailing - Starting at $275</li>
+                    <li>📍 On-Site Service - $125/hour</li>
+                </ul>
+        
+                <p><small>* Listed prices apply to standard equipment. Pricing may vary depending on vehicle type, manufacturer, size, and cleaning requirements. Please contact us for a quote on specialized equipment.</small></p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Keep Your Truck Clean and Your Business Moving</h2>
+        
+                <p>For professional drivers and trucking companies, a clean vehicle is part of maintaining a strong reputation and meeting customer expectations. Regular washing helps remove road grime, dirt, and buildup while keeping your truck and trailer looking professional.</p>
+                <p>More importantly, arriving with clean equipment can help you meet shipper and broker requirements, avoid preventable issues at pickup, and stay prepared for your next assignment. When a load requires a clean trailer, washing is not simply an optional service — it can be an essential step in getting the job done.</p>
+                <p>Whether you're an owner-operator or manage an entire fleet, Tacoma Truck Repair Center is ready to help you keep your trucks and trailers clean, professional, and road-ready. Contact us or schedule your next wash today.</p>
+            </div>
+        </section>
+
+        <div class="link-box -invert">
+            <h2>Truck &amp; Trailer Wash in Tacoma</h2>
+            <a href="https://tacomamobiletruckwash.com" target="_blank" class="cta-button">
+                Checkout Details
+                <svg><use href="/__assets.svg#chevron-right"></use></svg>
+            </a>
+        </div>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

@@ -1,0 +1,29 @@
+.hero-titles h1 {
+    max-width: 25ch;
+    line-height: 1;
+}
+
+.link-box a.cta-button {
+    margin: 3px auto;
+    padding: 2rem 3.5rem;
+
+    font-size: 1.8rem;
+
+    text-transform: uppercase;
+
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.link-box.-invert {
+    padding-block: 3rem 4rem;
+    background-color: var(--accent-rose);
+}
+.link-box.-invert a.cta-button {
+    --cta-color: var(--header-color);
+}
+
+.link-box a.cta-button:is(:hover, :focus-visible) svg {
+    transition: translate 0.25s;
+    translate: 3px 0;
+}
