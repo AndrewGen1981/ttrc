@@ -47,3 +47,16 @@
         opacity: 0.25;
     }
 }
+
+/* Inspection */
+#inspection .neon {
+    width: 100%;
+    max-width: 33rem;
+}
+
+#inspection .neon + p {
+    margin-inline: auto;
+    max-width: 85ch;
+
+    text-wrap: pretty;
+}

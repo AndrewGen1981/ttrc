@@ -50,3 +50,9 @@ ul.flex-box li ol {
     flex-wrap: wrap;
     gap: 7px;
 }
+
+ul.flex-box li small {
+    max-width: 47ch;
+    font-size: 1.15rem;
+    opacity: 0.8;
+}
