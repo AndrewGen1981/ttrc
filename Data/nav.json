@@ -49,7 +49,8 @@
             {
                 "label": "Refrigeration Unit Repair",
                 "href": "/carrier-refrigeration-service",
-                "icon": "snowflake"
+                "icon": "snowflake",
+                "inactive": true
             },
             {
                 "label": "DEF System Service & Repair",
@@ -74,12 +75,14 @@
             {
                 "label": "Refrigerated Trailer Repair",
                 "href": "/refrigerated-trailer-and-reefer-repair-tacoma",
-                "icon": "snowflake"
+                "icon": "snowflake",
+                "inactive": true
             },
             {
                 "label": "Thermo King Unit Repair",
                 "href": "/thermo-king-refrigeration-service-tacoma",
-                "icon": "thermometer-snowflake"
+                "icon": "thermometer-snowflake",
+                "inactive": true
             },
             {
                 "label": "24/7 Roadside Assistance",

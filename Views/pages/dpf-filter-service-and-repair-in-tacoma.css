@@ -1,0 +1,49 @@
+.hero .hero-titles h1 {
+    max-width: 23ch;
+    line-height: 1;
+    & b {
+        font-weight: normal;
+        color: var(--accent-red);
+    }
+}
+
+.hero [for="see_image"] {
+    padding: 1.2rem;
+
+    position: absolute;
+    bottom: 0; left: 50%;
+    translate: -50% -75%;
+
+    color: #fff;
+    background-color: #000;
+
+    border-radius: 5px;
+    border: 2px solid var(--accent-red);
+
+    cursor: pointer;
+    z-index: 2;
+
+    & svg {
+        --s: 3rem;
+        transition: stroke 0.25s;
+    }
+    &:is(:hover, :focus) {
+        border-radius: 1rem;
+        & svg {
+            stroke: var(--accent-rose);
+        }
+    }    
+}
+
+.hero:has(input#see_image:checked) {
+    & .image-box::after,
+    & .hero-titles {
+        transition: opacity 0.5s;
+        opacity: 0;
+
+        pointer-events: none;
+    }
+    &::after {
+        opacity: 0.25;
+    }
+}

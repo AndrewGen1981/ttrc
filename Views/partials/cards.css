@@ -30,13 +30,17 @@ ul.cards li a {
     text-decoration: none;
 
     background-color: var(--card-color);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, .28),
+        0 2px 5px rgba(0, 0, 0, .18);
+
     border: 2px solid var(--bold-color);
     border-radius: 1rem;
 
     &:is(:hover, :focus-visible) {
         color: var(--hover-color);
         border-color: var(--hover-color);
-        box-shadow: var(--hover-color) 0 0 7px 1px;
     }
 }
 

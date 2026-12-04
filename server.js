@@ -16,7 +16,16 @@ const isProduction = NODE_ENV === "production"
 if (!isProduction) require("dotenv").config()
 
 
-const nav = require("./Data/nav.json")
+const nav = []
+const allNavs = require("./Data/nav.json")
+
+for (const { children, ...rest } of allNavs) {
+    const item = rest
+    if (children) item.children = children.filter(el => !el.inactive)
+    nav.push(item)
+}
+
+
 const posts = require("./Data/posts.json")
 const configs = require("./Config/configs.js")
 const redirects = require("./redirects.json")

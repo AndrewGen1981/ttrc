@@ -1,4 +1,6 @@
 .block ul.cards li a {
+    width: 36rem;
+
     position: relative;
     overflow: clip;
 }
