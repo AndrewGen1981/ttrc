@@ -1,4 +1,7 @@
 <%
+    const { phone } = locals.configs || {}
+    const tel = (v) => String(v || "").replace(/\D/g, "")
+
     const page = {
         "path": "/heavy-duty-towing",
         "title": "Heavy-Duty Towing in Tacoma, WA | TTRC",
@@ -55,6 +58,22 @@
                 <svg><use href="/__assets.svg#chevron-right"></use></svg>
             </a>
         </div>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <a href="tel:<%= tel(phone) %>" class="cta-button"><%= phone %>
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/heavy-duty-towing/road-towing", {
+                    widths: [ 1376, 1280, 960, 640 ],
+                    eager: false
+                }) %>
+
+            </div>
+        </article>
 
         <section class="block">
             <div class="inner-block">
