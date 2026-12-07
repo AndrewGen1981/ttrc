@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/shop-repair",
         "title": "Shop Labor Rate & Services | TTRC",
@@ -12,51 +10,51 @@
         "service": {"name": "Shop Repair Rates", "type": "Truck shop repair"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Shop Repair Rates</h1>
-        <p>At Tacoma Truck Repair Center, our Certified Technicians can perform almost any kind of service needed to keep your vehicles and fleet operations running smoothly and effectively.</p>
-        <p>Our Standard Shop Labor Rate - $129.00/Hour</p>
-        <p><%- tools.picture("/media/shop-repair/untitled-1", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "className": "media-right"}) %></p>
-        <p>Below are some of the services offered by Tacoma Truck Repair Center: </p>
-        <ul>
-            <li>PM and Repair Trucks and Trailers</li>
-        </ul>
-        <ul>
-            <li>Tire Sales and Repair</li>
-        </ul>
-        <ul>
-            <li>AC Service and Repair</li>
-        </ul>
-        <ul>
-            <li>D.O.T. Inspections</li>
-        </ul>
-        <ul>
-            <li>Computer Diagnostics</li>
-        </ul>
-        <ul>
-            <li>DEF, DPF Repair and Service</li>
-        </ul>
-        <ul>
-            <li>Aluminum and Steel Welding</li>
-        </ul>
-        <ul>
-            <li>Engine and Transmission Overhauls</li>
-        </ul>
-        <ul>
-            <li>Reefer Units Repair and Service</li>
-        </ul>
-        <ul>
-            <li>Instant Shop Access</li>
-        </ul>
-        <p>All prices and rates effective January 1, 2018 and are subject to change without notice in accordance with current market forces.</p>
+
+        <section class="block -header">
+            <div class="inner-block">
+                <h1>Truck &amp; Trailer <b>Repair Rates</b></h1>
+                <p>At Tacoma Truck Repair Center, our experienced technicians provide a wide range of maintenance and repair services to help keep your trucks, trailers, and fleet operations running safely and efficiently.</p>
+                
+                <h2>Standard Shop Labor Rate <b>$129.00 per hour</b></h2>
+                <p>Our services include:</p>
+        
+                <ul class="flex-box">
+                    <li>🔧 Preventive Maintenance (PM) and Truck &amp; Trailer Repairs</li>
+                    <li>⭕ Commercial Tire Sales, Repair, and Replacement</li>
+                    <li>❄️ Air Conditioning (A/C) Service and Repair</li>
+                    <li>📋 D.O.T. Inspections</li>
+                    <li>💻 Computer Diagnostics and Troubleshooting</li>
+                    <li>🛠️ DEF and DPF System Service and Repair</li>
+                    <li>⚙️ Aluminum and Steel Welding</li>
+                    <li>🚛 Engine and Transmission Overhauls</li>
+                    <li>🌡️ Reefer Unit Service and Repair</li>
+                    <li>🏁 Convenient Shop Service and Repair Access</li>
+                </ul>
+        
+                <p><small>* The standard shop labor rate is subject to change without notice. Additional charges may apply depending on the type of service, parts required, and complexity of the repair. Please contact us for current rates and service estimates.</small></p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

@@ -27,6 +27,8 @@ for (const { children, ...rest } of allNavs) {
 
 
 const posts = require("./Data/posts.json")
+const specials = require("./Data/specials.json")
+
 const configs = require("./Config/configs.js")
 const redirects = require("./redirects.json")
 
@@ -60,7 +62,10 @@ const app = express()
 
 
 // *** Глобальні locals для всіх шаблонів
-Object.assign(app.locals, { configs, tools, nav, posts, isProduction, CAPTCHA_SITE_KEY: process.env.CAPTCHA_SITE_KEY })
+Object.assign(app.locals, {
+    configs, tools, nav, posts, specials,
+    isProduction, CAPTCHA_SITE_KEY: process.env.CAPTCHA_SITE_KEY
+})
 
 
 // *** CONFIG: в global конфігурації для server-side

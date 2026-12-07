@@ -1,0 +1,24 @@
+#specials ul.cards li h4 {
+    min-height: 2lh;
+    font-weight: normal;
+    text-transform: capitalize;
+    text-wrap: balance;
+    text-align: center;
+    color: #4ea99f;
+}
+
+#specials ul.cards li span {
+    align-self: center;
+
+    font-size: 4rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+#specials ul.cards li s {
+    font-size: 2.5rem;
+    font-weight: lighter;
+    text-align: right;
+    opacity: 0.2;
+}

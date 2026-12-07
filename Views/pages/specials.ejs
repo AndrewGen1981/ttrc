@@ -1,6 +1,8 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const { specials = [] } = locals
+
+    const { money = () => {} } = locals.tools
+
     const page = {
         "path": "/specials",
         "title": "Truck Repair Specials & Coupons | Tacoma Truck Repair Center",
@@ -11,128 +13,66 @@
         "css": "/pages/specials.css",
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <!-- <link rel="stylesheet" href="/pages/__flex-box-wrap.css"> -->
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Truck Repair Specials</h1>
-        <ul class="specials-list">
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/air-filter-replacement">Air Filter Replacement</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$15.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$30.00</dd></div>
-                    <div><dt>You save</dt><dd>$15</dd></div>
-                    </dl>
-                    <p><a href="/specials/air-filter-replacement">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/brake-shoes-replacement">Brake Shoes Replacement</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$179.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$200.00</dd></div>
-                    <div><dt>You save</dt><dd>$21</dd></div>
-                    </dl>
-                    <p><a href="/specials/brake-shoes-replacement">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/holiday-oil-change-discount">Holiday Oil Change Discount</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$250.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$340.00</dd></div>
-                    <div><dt>You save</dt><dd>$90</dd></div>
-                    </dl>
-                    <p><a href="/specials/holiday-oil-change-discount">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/free-computer-scan-of-your-truck">Free computer scan of your truck!</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$0.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$60.00</dd></div>
-                    <div><dt>You save</dt><dd>$60</dd></div>
-                    </dl>
-                    <p><a href="/specials/free-computer-scan-of-your-truck">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/4-volvo-batteries--free-installation-">4  VOLVO batteries +  free Installation</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$356.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$540.00</dd></div>
-                    <div><dt>You save</dt><dd>$184</dd></div>
-                    </dl>
-                    <p><a href="/specials/4-volvo-batteries--free-installation-">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/">FREE brake adjustment</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$0.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$30.00</dd></div>
-                    <div><dt>You save</dt><dd>$30</dd></div>
-                    </dl>
-                    <p><a href="/specials/">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/antifreeze-replacement">Antifreeze replacement</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$159.90</dd></div>
-                    <div><dt>Regular price</dt><dd>$288.00</dd></div>
-                    <div><dt>You save</dt><dd>$128.1</dd></div>
-                    </dl>
-                    <p><a href="/specials/antifreeze-replacement">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/dot-inspection">D.O.T. Inspection</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$30.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$50.00</dd></div>
-                    <div><dt>You save</dt><dd>$20</dd></div>
-                    </dl>
-                    <p><a href="/specials/dot-inspection">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/oil-change">Oil Change</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$260.00</dd></div>
-                    <div><dt>Regular price</dt><dd>$288.88</dd></div>
-                    <div><dt>You save</dt><dd>$28.88</dd></div>
-                    </dl>
-                    <p><a href="/specials/oil-change">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-            <li>
-                <article class="special">
-                    <h2><a href="/specials/clutch-adjusment">Clutch adjusment</a></h2>
-                    <dl class="price-list">
-                    <div><dt>Special price</dt><dd>$9.99</dd></div>
-                    <div><dt>Regular price</dt><dd>$39.99</dd></div>
-                    <div><dt>You save</dt><dd>$30</dd></div>
-                    </dl>
-                    <p><a href="/specials/clutch-adjusment">Full details &amp; printable coupon</a></p>
-                </article>
-            </li>
-        </ul>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Truck Repair Specials</h1>
+                    <p>At Tacoma Truck Repair Center, we believe quality truck service should come at a fair and competitive price. While our services are available at standard shop rates, we regularly offer special discounts and promotional pricing on selected repairs and maintenance services.</p>
+                    
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/specials", {
+                    widths: [ 1376, 1280, 960, 640 ],
+                    eager: true
+                }) %>
+
+            </div>
+        </article>
+
+        <section class="block">
+            <div class="inner-block">
+                <p>Our specials include discounts on common truck repairs, preventive maintenance, parts, and other services. We also offer seasonal promotions throughout the year, giving owner-operators and fleet managers an opportunity to save on essential maintenance and keep their vehicles in good working condition.</p>
+                <p>Check out our current truck repair specials below and take advantage of these limited-time offers. Whether you need a routine oil change, brake service, new batteries, or a diagnostic scan, you may find a deal that helps reduce your maintenance costs without compromising on professional service.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block" id="specials">
+
+                <%- include('../partials/cards.ejs', {
+                    label: "Specials",
+                    cards: specials.map(s => Object.assign(s, {
+                        info: s.special === "0" ? "free" : money(s.special || "NA"),
+                        html: `<s>${ money(s.price || "NA") }</s>`
+                    }))
+                }) %>
+
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

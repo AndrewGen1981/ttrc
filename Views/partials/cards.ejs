@@ -11,9 +11,12 @@
                     <% if (c.rel) { %>rel="<%= c.rel %>"<% } %>
                     <% if (c.target) { %>target="<%= c.target %>"<% } %>
                 >
-                    <figure>
-                        <svg><use href="<%= c.svg %>"></use></svg>
-                    </figure>
+                    <% if (c.svg) { %>
+                        <figure>
+                            <svg><use href="<%= c.svg %>"></use></svg>
+                        </figure>
+                    <% } %>
+
                     <h4><%= c.title %></h4>
                     <span><%= c.info %></span>
 

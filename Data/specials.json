@@ -1,0 +1,53 @@
+[
+    {
+        "title": "Air Filter Replacement",
+        "price": "30",
+        "special": "15",
+        "href": "/specials/air-filter-replacement"
+    },{
+        "title": "Brake Shoe Replacement",
+        "price": "200",
+        "special": "179",
+        "href": "/specials/brake-shoes-replacement"
+    },{
+        "title": "Holiday Oil Change Special",
+        "price": "340",
+        "special": "250",
+        "href": "/specials/holiday-oil-change-discount"
+    },{
+        "title": "Truck Computer Diagnostic Scan",
+        "price": "60",
+        "special": "0",
+        "href": "/specials/free-computer-scan-of-your-truck"
+    },{
+        "title": "4 Volvo Batteries + Free Installation",
+        "price": "540",
+        "special": "356",
+        "href": "/specials/4-volvo-batteries--free-installation-"
+    },{
+        "title": "Brake Adjustment",
+        "price": "30",
+        "special": "0",
+        "href": "/specials/"
+    },{
+        "title": "Antifreeze Replacement",
+        "price": "288",
+        "special": "159.90",
+        "href": "/specials/antifreeze-replacement"
+    },{
+        "title": "DOT Inspection",
+        "price": "50",
+        "special": "30",
+        "href": "/specials/dot-inspection"
+    },{
+        "title": "Truck Oil Change",
+        "price": "288.88",
+        "special": "260",
+        "href": "/specials/oil-change"
+    },{
+        "title": "Clutch Adjustment",
+        "price": "39.99",
+        "special": "9.99",
+        "href": "/specials/clutch-adjusment"
+    }
+]

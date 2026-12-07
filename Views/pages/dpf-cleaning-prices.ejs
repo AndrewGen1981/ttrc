@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/dpf-cleaning-prices",
         "title": "DPF Cleaning Prices in Tacoma | TTRC",
@@ -12,24 +10,65 @@
         "service": {"name": "Our DPF Cleaning Prices", "type": "DPF cleaning"},
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Our DPF Cleaning Prices</h1>
-        <p>We propose our customers 2 stages of <a href="/dpf-filter-service-and-repair-in-tacoma">Diesel Particulate Filter Cleaning</a>.</p>
-        <p><%- tools.picture("/media/dpf-cleaning-prices/0-02-01-fcba579e39d99832dffd22aac865a1e6393053db7ab17f201d02960d6d66f8b3-full", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "width": 600}) %></p>
-        <p>Stage 1. Cleaning with pneumatic air gun ("Air-Knife" Technology).</p>
-        <p><%- tools.picture("/media/dpf-cleaning-prices/freedom-microsite-scroll-concept-05", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
-        <p>Stage 2. Thermal Cleaning (Baking DPF / Thermal Regeneration).</p>
-        <p>DPF is baked at 1100 F for 12 hours which oxidizes any soot trapped in the filter &amp; loosens ash deposits. This process is followed by Pneumatic Cleaning.</p>
-        <p><%- tools.picture("/media/dpf-cleaning-prices/230", {"alt": "DPF Service Prices", "sizes": "(min-width: 768px) 720px, 100vw"}) %></p>
-        <p>To order DPF Cleaning visit our <a href="/appointment">Book an Appointment</a> page, and fill it with your information.</p>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>DPF Cleaning Process &amp; Pricing</h1>
+                    <p>At Tacoma Truck Repair Center, we use a two-stage process for <b>Diesel Particulate Filter (DPF) cleaning</b>. Combining pneumatic and thermal cleaning helps remove accumulated soot and ash deposits from the filter.</p>
+
+                    <div class="buttons">
+                        <a href="/appointment" class="cta-button">Request Service
+                            <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                        </a>
+                        <a href="dpf-filter-service-and-repair-in-tacoma" class="cta-button -gray-400">More about DPF Cleaning
+                            <svg><use href="/__header.svg#funnel"></use></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <%- tools.picture("/media/dpf-cleaning-prices", {
+                    widths: [ 1408, 1280, 960, 640 ],
+                    eager: true
+                }) %>
+
+            </div>
+        </article>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Our <b>Two-Stage</b> DPF Cleaning Process</h2>
+
+                <ul class="flex-box"><li>🛠️ Stage 1: Pneumatic Cleaning</li></ul>
+                <p>We begin with specialized pneumatic cleaning using Air-Knife technology. A controlled stream of compressed air helps dislodge and remove loose soot and ash deposits from the DPF.</p>
+        
+                <ul class="flex-box"><li>🔥 Stage 2: Thermal Cleaning (DPF Baking)</li></ul>
+                <p>The DPF is placed in a specialized thermal cleaning oven at approximately 1,100°F for up to 12 hours. The heating process oxidizes accumulated soot and helps loosen ash deposits inside the filter. After thermal treatment, the filter undergoes another round of pneumatic cleaning to remove the loosened material.</p>
+                
+                <h2>Schedule Your <b>DPF Cleaning Service</b></h2>        
+                <p>Need professional DPF cleaning in Tacoma? Schedule an appointment with Tacoma Truck Repair Center. Visit our <a href="/appointment">Book an Appointment</a> page and submit your contact and vehicle information. Our team will help you arrange the service.</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>
