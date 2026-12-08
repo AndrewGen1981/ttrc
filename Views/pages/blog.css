@@ -1,0 +1,56 @@
+#articles ul.cards li a {
+    width: 42rem;
+
+    grid-template-areas: 
+    "picture"
+    "header"
+    "info";
+
+    overflow: clip;
+}
+
+#articles ul.cards li a h4 {
+    grid-area: header;
+
+    text-align: center;
+    text-wrap: balance;
+}
+
+#articles ul.cards li a span {
+    grid-area: info;
+
+    font-size: 1.25rem;
+    text-align: center;
+    text-wrap: balance;
+
+    opacity: 0.5;
+}
+
+#articles ul.cards li a .slug-box {
+    --m: 3.5rem;
+    grid-area: picture;
+
+    margin: calc(-1 * var(--m));
+
+    & time {
+        padding-inline: var(--m);
+        margin-bottom: 1rem;
+        display: block;
+
+        font-size: 1rem;
+        text-align: right;
+    }
+}
+
+#articles ul.cards li a img {
+    width: 100%;
+    max-width: 100%;
+
+    height: auto;
+
+    transition: scale 0.25s;
+}
+
+#articles ul.cards li a:is(:hover, :focus-visible) img {
+    scale: 1.02;
+}

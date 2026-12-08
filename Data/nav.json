@@ -30,8 +30,7 @@
                 "icon": "clock"
             }
         ]
-    },
-    {
+    }, {
         "label": "Services",
         "href": "/what-we-service",
         "icon": "wrench",
@@ -100,8 +99,7 @@
                 "icon": "droplets"
             }
         ]
-    },
-    {
+    }, {
         "label": "Rates & Pricing",
         "href": "/rates",
         "icon": "circle-dollar-sign",
@@ -127,8 +125,7 @@
                 "icon": "badge-percent"
             }
         ]
-    },
-    {
+    }, {
         "label": "Careers",
         "href": "/employment",
         "icon": "briefcase-business",
@@ -144,18 +141,15 @@
                 "icon": "wrench"
             }
         ]
-    },
-    {
+    }, {
         "label": "Blog",
         "href": "/blog",
         "icon": "newspaper"
-    },
-    {
+    }, {
         "label": "Contact Us",
         "href": "/contact",
         "icon": "phone"
-    },
-    {
+    }, {
         "label": "Schedule an Appointment",
         "href": "/appointment",
         "icon": "calendar-check",

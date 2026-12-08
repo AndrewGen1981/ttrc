@@ -1,27 +1,70 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
+    const cards = []
+
+    for (const navs of locals.nav || []) {
+        if (navs.href !== "/employment") continue;
+
+        for (const { label, href, icon } of navs.children || []) {
+            cards.push({
+                svg: `/__header.svg#${ icon }`,
+                title: label,
+                info: "Details...",
+                href
+            })
+        }
+
+        break
+    }
+
     const page = {
         "path": "/employment",
         "title": "Careers & Employment | Tacoma Truck Repair Center",
         "description": "Job openings at Tacoma Truck Repair Center, an Equal Opportunity Employer.",
         "h1": "Employment",
         "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Employment", "path": "/employment"}],
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Employment", "path": "/employment"}
+        ],
         "css": "/pages/employment.css",
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Employment</h1>
-        <p><strong> Tacoma Truck Repair Center</strong> is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, genetic information, disability or protected veteran status. If you’d like more information about your EEO rights as an applicant under the law, please <a href="https://www.dol.gov/ofccp/regs/compliance/posters/pdf/eeopost.pdf" rel="noopener noreferrer">EEO rights as an applicant (U.S. Department of Labor)</a>.</p>
+        
+        <section class="block -header">
+            <div class="inner-block">
+                <h1>Employment <b>Opportunities</b></h1>
+                <p>Interested in joining the team at Tacoma Truck Repair Center? We're always interested in connecting with skilled, motivated, and dependable people who take pride in their work. Whether you're an experienced diesel technician or looking to grow your career in the truck repair industry, we'd be glad to hear from you.</p>
+                <p><b>Tacoma Truck Repair Center</b> is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, genetic information, disability, or protected veteran status.</p>
+                <p>To learn more about your workplace rights and protections against employment discrimination, please visit the <a href="https://www.govinfo.gov/content/pkg/GOVPUB-L-PURL-gpo222666/pdf/GOVPUB-L-PURL-gpo222666.pdf" target="_blank" rel="noopener noreferrer">U.S. Department of Labor's Know Your Rights resource</a>.</p>
+                <p>If you're interested in becoming part of our team, please contact us to ask about current opportunities.</p>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block" id="rates">
+
+                <%- include('../partials/cards.ejs', { label: "Employment", cards }) %>
+
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

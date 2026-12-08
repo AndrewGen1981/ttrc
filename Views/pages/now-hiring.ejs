@@ -1,27 +1,100 @@
 <%
-    const { phone, email, address } = locals.configs || {}
+    const { phone } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
+
     const page = {
         "path": "/now-hiring",
         "title": "Heavy-Duty Repair Shop Manager Job | TTRC",
         "description": "Tacoma Truck Repair Center is hiring a manager for its heavy-duty truck repair shop in Tacoma, WA.",
         "h1": "Heavy-Duty Truck Repair Shop Manager",
         "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Employment", "path": "/employment"}, {"name": "Heavy-Duty Truck Repair Shop Manager", "path": "/now-hiring"}],
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Employment", "path": "/employment"},
+            {"name": "Heavy-Duty Truck Repair Shop Manager", "path": "/now-hiring"}
+        ],
         "css": "/pages/now-hiring.css",
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__hero.css">
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Heavy-Duty Truck Repair Shop Manager</h1>
-        <p>Tacoma Truck Repair Center is a full-service preventative maintenance and truck repair center located in Tacoma, WA since 2008. The company has a reputation for providing the very best customer service and support in the industry. <br/><br/> Tacoma Truck Repair Center offers challenging and rewarding careers with a full benefits package for highly motivated individuals. We are currently seeking top candidate to become a manager of our heavy duty shop in Tacoma.<br/><br/> Key duties include, but are not limited to: <br/> * Responsible for shop's sales results, profitability, customer experience, and team morale<br/> * Effectively manage all employees, including hiring, training, coaching, and celebrating awesomeness<br/> * Manage all operational processes including: ordering, inventory management, financial reporting, repairs and maintenance, scheduling, and strategic planning<br/> * Innovate, problem solve and use good judgment to surpass store and team goals<br/> * Actively participate in business analysis and make course corrections as needed<br/><br/><br/> Minimum Qualifications, Licenses or Specialized Training<br/> * Speak Russian/Ukrainian. Big advantage, but not required.<br/> * Experience in Heavy-Duty Semi Truck Repair at least 3 years. <br/> * Have retail or client/customer service management experience that includes team leadership for team of 5 or more<br/> * Have great communication skills and a professional, friendly attitude.<br/> * Great knowledge for preventive/regular service repair in the semi trucks<br/> * Basic knowledge for Specific engine computer trouble-shooting program ( CAT, Cummins, Detroit)<br/> * Commercial Driver's License preferred, but not required<br/> * DOT Certification preferred. <br/> * Forklift certification preferred but not necessary at time of hire<br/><br/> To apply for this position contact Michael at 253-670-6188. </p>
+
+        <article class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Heavy-Duty Truck Repair Shop Manager</h1>
+
+                    <p>Tacoma Truck Repair Center is a full-service heavy-duty truck repair and preventive maintenance facility located in Tacoma, WA. Since 2008, we have built our reputation on reliable service, technical expertise, and outstanding customer support.</p>
+                    <p>We offer challenging and rewarding career opportunities, along with a comprehensive benefits package. We are currently looking for an experienced and motivated Shop Manager to lead our heavy-duty truck repair operations in Tacoma.</p>
+                    
+                    <a href="tel:<%= tel(phone) %>" class="cta-button">Call Now
+                        <svg><use href="/__header.svg#phone"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/now-hiring", {
+                    widths: [ 1344, 1280, 960, 640 ],
+                    eager: true
+                }) %>
+
+            </div>
+        </article>
+
+        
+        <section class="block">
+            <div class="inner-block">
+                <h2>Key <b>Responsibilities</b></h2>
+        
+                <p>The Shop Manager's responsibilities include, but are not limited to:</p>
+        
+                <ul class="flex-box">
+                    <li>Overseeing shop sales, profitability, customer satisfaction, and team performance.</li>
+                    <li>Managing employees, including hiring, training, coaching, and supporting professional development.</li>
+                    <li>Coordinating daily shop operations, including parts ordering, inventory management, financial reporting, repair and maintenance workflows, scheduling, and strategic planning.</li>
+                    <li>Identifying opportunities for improvement, solving problems, and making sound decisions to achieve business and team goals.</li>
+                    <li>Monitoring business performance, analyzing results, and implementing adjustments when needed.</li>
+                    <li>Maintaining a productive, professional, and positive work environment.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2><b>Minimum Qualifications</b> &amp; Preferred Skills</h2>
+        
+                <ul class="flex-box">
+                    <li>At least 3 years of experience in heavy-duty truck or semi-truck repair.</li>
+                    <li>Experience in shop management, retail management, or customer service leadership, including supervising a team of 5 or more employees.</li>
+                    <li>Strong communication and interpersonal skills, with a professional and friendly attitude.</li>
+                    <li>Good knowledge of preventive maintenance, routine servicing, and heavy-duty truck repair.</li>
+                    <li>Basic familiarity with engine diagnostic software and troubleshooting tools for CAT, Cummins, and Detroit Diesel engines.</li>
+                    <li>Russian or Ukrainian language skills are a significant advantage, but not required.</li>
+                    <li>Commercial Driver's License (CDL) preferred, but not required.</li>
+                    <li>DOT certification preferred.</li>
+                    <li>Forklift certification preferred, but not required at the time of hire.</li>
+                </ul>
+        
+                <p>If you have the technical knowledge, leadership skills, and motivation to help manage a busy heavy-duty truck repair shop, we'd like to hear from you. Join Tacoma Truck Repair Center and become part of a team committed to quality service and customer satisfaction.</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

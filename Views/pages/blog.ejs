@@ -1,40 +1,76 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const posts = locals.posts || []
     const page = {
         "path": "/blog",
         "title": "Truck Repair & Maintenance Blog | Tacoma Truck Repair Center",
         "description": "Maintenance advice, repair guides and trucking tips from the team at Tacoma Truck Repair Center.",
         "h1": "Blog",
         "schemaType": "CollectionPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}],
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Blog", "path": "/blog"}
+        ],
         "css": "/pages/blog.css",
     }
-    const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+
+
+    const fmt = (d) => new Date(d + "T00:00:00Z")
+        .toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+
+
+    const cards = []
+
+    for (const [ i, post ] of (locals.posts || []).entries()) {
+        const { path, slug, date, excerpt, ...rest } = post || {}
+
+        cards.push({
+            ...rest,
+
+            href: path,
+            info: excerpt,
+
+            html: `<div class="slug-box">${
+                tools.picture(`/media/blog/${ slug }`, {
+                    widths: [640], fallback: 640, sizes: "(min-width: 768px) 320px, 100vw",
+                    width: 640, height: 480, alt: slug?.replace(/-/g, " "),
+                    eager: i === 0, className: "post-thumb"
+                })
+            }<time datetime=${ date }>${ fmt(date) }</time></div>`
+        })
+    }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <!-- <link rel="stylesheet" href="/pages/__flex-box-wrap.css"> -->
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Blog</h1>
-        <ul class="post-list">
-            <% posts.forEach((post, i) => { %>
-            <li>
-                <article>
-                    <%- tools.picture("/media/blog/" + post.slug, { alt: "", sizes: "(min-width: 768px) 320px, 100vw", eager: i === 0, className: "post-thumb" }) %>
-                    <h2><a href="<%= post.path %>"><%= post.title %></a></h2>
-                    <p><time datetime="<%= post.date %>"><%= fmt(post.date) %></time></p>
-                    <p><%= post.excerpt %></p>
-                </article>
-            </li>
-            <% }) %>
-        </ul>
+        
+        <section class="block -header">
+            <div class="inner-block">
+                <h1>Our <b>Blog</b></h1>
+            </div>
+        </section>
+
+        <section class="block -bold">
+            <div class="inner-block" id="articles">
+                <%- include('../partials/cards.ejs', { label: "Articles", cards }) %>
+            </div>
+        </section>
+
         <%# TODO: пагінація (?page=N): self-canonical на кожну сторінку, <a rel="next"> не потрібен для Google, але корисний для UX %>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>

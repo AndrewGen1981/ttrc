@@ -1,42 +1,79 @@
 <%
-    const { phone, email, address } = locals.configs || {}
+    const { phone, email } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
+
     const page = {
         "path": "/why-work-here",
         "title": "Heavy-Duty Diesel Mechanic Job in Tacoma | TTRC",
         "description": "Family-owned heavy-duty diesel truck and trailer repair shop is hiring an experienced semi-truck mechanic in Tacoma, WA.",
         "h1": "Heavy-Duty Diesel Truck Mechanic Needed",
         "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Employment", "path": "/employment"}, {"name": "Heavy-Duty Diesel Truck Mechanic Needed", "path": "/why-work-here"}],
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Employment", "path": "/employment"},
+            {"name": "Heavy-Duty Diesel Truck Mechanic Needed", "path": "/why-work-here"}
+        ],
         "css": "/pages/why-work-here.css",
     }
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../partials/head', { page }) %>
+
+    <%- include('../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../partials/header', { page }) %>
     <%- include('../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Heavy-Duty Diesel Truck Mechanic Needed</h1>
-        <section>
-            Family owned independent, Full Service Heavy-Duty Diesel Truck and Trailer Repair Facility is looking for an experienced, self motivated mechanic for semi trucks. We specialize on Volvo, Freightliner, Kenworth, Peterbilt semi trucks.
-            Our dream mechanic will have
-            - 3-5 years experience as a mechanic
-            - Shown the ability to be teachable, to learn new skills and to diagnose problems
-            - Diesel engines (Cat, Cummins, Detroit) maintenance, troubleshooting, repair & and rebuild
-            - Transmission maintenance, troubleshooting, repair & rebuild
-            - Hydraulic troubleshooting & repair on cylinders, pumps & motors
-            - Electrical troubleshooting & Computer diagnostics & repair
-            - Brake & clutch troubleshooting & repair
-            - Welding & Fabrication
+
+        <section class="block -header">
+            <div class="inner-block">
+                <h1>Heavy-Duty Diesel Truck <b>Mechanic Wanted</b></h1>
+
+                <p>We are a family-owned, independent, full-service heavy-duty diesel truck and trailer repair facility looking for an experienced, self-motivated Diesel Mechanic to join our team.</p>
+                <p>We specialize in servicing and repairing Volvo, Freightliner, Kenworth, and Peterbilt trucks. The ideal candidate has hands-on experience with heavy-duty diesel equipment, strong diagnostic skills, and a willingness to learn and take on new challenges.</p>
+
+                <a href="tel:<%= tel(phone) %>" class="cta-button">Interested?
+                    <svg><use href="/__header.svg#phone"></use></svg>
+                </a>
+            </div>
         </section>
-        <section>
-            This is a wrench turning position with management opportunities.
-            Please send your cover letter and resume detailing your experience.
+
+        <article class="block -bold">
+            <div class="inner-block">
+                <h2>What We're <b>Looking For</b></h2>
+
+                <ul class="flex-box">
+                    <li>3-5 years of experience as a diesel or heavy-duty truck mechanic.</li>
+                    <li>A willingness to learn, develop new skills, and diagnose and solve mechanical problems.</li>
+                    <li>Diesel engine maintenance, troubleshooting, repair, and rebuilding (CAT, Cummins, and Detroit).</li>
+                    <li>Transmission maintenance, troubleshooting, repair, and rebuilding.</li>
+                    <li>Hydraulic system troubleshooting and repair, including cylinders, pumps, and motors.</li>
+                    <li>Electrical troubleshooting, computer diagnostics, and electrical system repair.</li>
+                    <li>Brake and clutch troubleshooting and repair.</li>
+                    <li>Welding and metal fabrication skills.</li>
+                </ul>
+            </div>
+        </article>
+
+        <section class="block">
+            <div class="inner-block">
+                <h2>Position &amp; <b>Career Opportunities</b></h2>
+        
+                <p>This is a hands-on, shop-floor mechanic position for someone who enjoys working with heavy-duty trucks and solving challenging mechanical problems. For the right candidate, there may also be opportunities to grow into a management role as the company continues to develop.</p>
+                <p>Interested? Please <a href="mailto:<%= email %>">send us your resume</a> and a cover letter outlining your experience, technical skills, and qualifications. We'd be glad to hear from you!</p>
+            </div>
         </section>
+
     </main>
+
     <%- include('../partials/footer') %>
+
 </body>
 </html>
