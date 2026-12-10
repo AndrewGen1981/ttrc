@@ -29,6 +29,8 @@
 */
 
 
+const { AppError } = require("../Utils/AppError.js")
+
 
 // Імпортуємо лімітер (throttling, rate limiting) і функцію-хелпер для IPv6
 const { rateLimit, ipKeyGenerator } = require('express-rate-limit')
@@ -85,7 +87,12 @@ exports.specLimiter = ({
     
     keyGenerator,   // Динамічний вибір ключа
 
-    message: { status: 429, error },
+    // message: { status: 429, error },
+    handler: (req, res) => {
+        // console.warn(`Rate limit exceeded for user: ${ user } from IP: ${ req.ip }`)
+        // res.status(429).json({ issue: "Requests limit exceeded. Try please later." })
+        throw new AppError(error, 429)
+    },
 
     standardHeaders: true, // Повертає Info у заголовках RateLimit-*
     legacyHeaders: false,  // Вимикає застарілі заголовки X-RateLimit-*

@@ -1,54 +1,71 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers",
-        "title": "Ensuring Your Truck is Ready for the Road: Vital Inspections for All Truckers",
-        "description": "When you're out on the highway, your semi-truck isn't just a mode of transport; it's your livelihood.",
-        "h1": "Ensuring Your Truck is Ready for the Road: Vital Inspections for All Truckers",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Ensuring Your Truck is Ready for the Road: Vital Inspections for All Truckers", "path": "/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers"}],
-        "css": "/pages/blog-ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers.css",
-        "article": {"datePublished": "2023-09-18", "image": "/media/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers/1280.webp"},
-        "ogImage": "/media/blog/ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers",
+        description: "When you're out on the highway, your semi-truck isn't just a mode of transport; it's your livelihood."
+    })
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <!-- <link rel="stylesheet" href="/pages/__flex-box-wrap.css"> -->
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Ensuring Your Truck is Ready for the Road: Vital Inspections for All Truckers</h1>
-                <p><time datetime="2023-09-18">September 18, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-ensuring-your-truck-is-ready-for-the-road-vital-inspections-for-all-truckers/63517ad4d923a70dc0da1ac4-4-20tips-20for-20driving-20a-20semi-truck-20in-20winter", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>When you're out on the highway, your semi-truck isn't just a mode of transport; it's your livelihood. Maintaining it in peak condition is essential for your safety, efficiency, and profitability. In Tacoma, Washington, you have a trusted partner in this journey - Tacoma Truck Repair Center. In this article, we'll guide you through the crucial inspections every trucker should perform to keep their rig road-ready. Should you ever require professional assistance, remember that you can reach out to us at +1 253-210-5500 for top-tier truck repair services. </p>
-            <h2>Thorough Pre-Trip Inspection: Your First Line of Defense</h2>
-            <p>Before embarking on your journey, it's crucial to conduct a comprehensive pre-trip inspection. Take a close look at your tires, brakes, lights, and fluid levels. Be vigilant for any signs of wear or damage, and address them without delay. Remember, spotting and dealing with a minor issue during your pre-trip inspection can save you from a major breakdown later. </p>
-            <h2>Tire and Brake Maintenance: Ensuring Safe Stops</h2>
-            <p>Proper maintenance of your tires and brakes is paramount for your safety. Ensure your tires are correctly inflated, rotate them at regular intervals, and keep an eye out for any signs of tread wear. Regarding brakes, listen for unusual noises and have them inspected if anything seems off. If you find yourself in need of expert assistance in the Tacoma area, our dedicated team at Tacoma Truck Repair Center is just a phone call away. </p>
-            <h2>Engine Health and Oil Changes: Keeping It Lubricated</h2>
-            <p>Regular oil changes are the lifeblood of your engine. Adhere to the manufacturer's recommendations for oil change intervals and use the appropriate type of oil. Clean oil is not only beneficial for your engine's efficiency but also extends its lifespan and can even lead to improved fuel economy. </p>
-            <h2>Cooling System: Avoiding Overheating</h2>
-            <p>Overheating can lead to expensive repairs and significant downtime. Regularly check your coolant levels and inspect your radiator for any signs of leaks or damage. Preventing overheating is vital to maintaining your engine's peak performance. </p>
-            <h2>Transmission and Clutch Maintenance: Seamless Shifting</h2>
-            <p>A well-maintained transmission and clutch system ensures smooth gear shifting on the road. Keep an eye on transmission fluid levels and adjust the clutch as needed. In case you encounter transmission-related issues, don't hesitate to contact our seasoned professionals at Tacoma Truck Repair Center to diagnose and resolve the problem. </p>
-            <h2>Electrical System: Staying Powered Up</h2>
-            <p>Your truck's electrical system powers a wide range of functions, from lighting to starter motors. Routinely inspect your battery, alternator, and starter to ensure they're operating correctly. If you encounter any electrical hiccups during your travels, rest assured that we're here to help. </p>
-            <h2>Emergency Preparedness: Ready for Anything</h2>
-            <p>Your truck's electrical system powers a wide range of functions, from lighting to starter motors. Routinely inspect your battery, alternator, and starter to ensure they're operating correctly. If you encounter any electrical hiccups during your travels, rest assured that we're here to help. </p>
-            <h2>Conclusion: Vital Inspections for All Truckers</h2>
-            <p>The responsibility of keeping your semi-truck road-ready is one that every trucker should take seriously. Regular maintenance checks can prevent breakdowns, enhance safety, and extend the life of your valuable rig. If you're ever in Tacoma, Washington, and require professional assistance with your semi-truck, remember that Tacoma Truck Repair Center is your trusted partner for expert repair and maintenance services. Reach out to us at +1 253-210-5500 for all your truck repair needs. Wishing you safe and smooth travels on the open road! </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>When you're out on the highway, your semi-truck is more than just a vehicle—it's your livelihood. Keeping it in good condition is essential for your safety, reliability, and profitability. If you're driving through Tacoma, Washington, Tacoma Truck Repair Center is here to help keep your truck road-ready. In this article, we'll cover essential inspections every truck driver should perform to identify potential problems before they lead to breakdowns. If you need professional truck repair or maintenance, contact us at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>.</p>
+            </div>
         </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Thorough Pre-Trip Inspection: Your First Line of Defense</h2>
+                <p>Before every trip, perform a thorough pre-trip inspection to make sure your truck and trailer are safe to operate. Check your tires, brakes, lights, mirrors, windshield, wipers, and fluid levels. Inspect for visible damage, leaks, loose components, and anything that may affect safe operation. Pay attention to anything unusual and address potential problems before getting on the road. Catching a minor issue early can help prevent a costly breakdown or an unsafe situation later.</p>
+                
+                <h2>Tire and Brake Maintenance: Ensuring Safe Stops</h2>
+                <p>Your tires and brakes are critical to safe truck operation. Check tire pressure, tread depth, and overall condition, looking for uneven wear, cuts, bulges, or other damage. Make sure your tires are properly inflated according to the manufacturer's recommendations and inspect them regularly for signs of developing problems.</p>
+                <p>Also check your braking system for visible damage, air leaks, warning indicators, and unusual noises or changes in braking performance. If you notice pulling, reduced braking power, or other concerns, have the system inspected by a qualified technician. Tacoma Truck Repair Center provides truck and trailer tire and brake services to help keep your equipment in dependable operating condition.</p>
+                
+                <h2>Engine Health and Oil Changes: Keeping It Lubricated</h2>
+                <p>Regular engine oil and filter changes help protect your engine from premature wear. Follow the manufacturer's recommended service intervals and use the specified oil grade and filter for your truck. During routine inspections, check the oil level and look for signs of leaks or unusual oil condition. Proper lubrication supports engine performance and can help extend the service life of critical components.</p>
+                
+                <h2>Cooling System: Preventing Engine Overheating</h2>
+                <p>Engine overheating can cause serious damage and lead to expensive repairs and unexpected downtime. Check the coolant level when the engine is cool, and inspect the radiator, hoses, clamps, and connections for leaks, cracks, or other signs of damage. Keep an eye on the temperature gauge while driving and never ignore an overheating warning. If you notice coolant loss or signs of a cooling system problem, have it inspected promptly.</p>
+                
+                <h2>Transmission and Clutch Maintenance: Smooth and Reliable Shifting</h2>
+                <p>A properly maintained transmission and clutch help ensure reliable power delivery and smooth gear changes. Follow the manufacturer's recommendations for transmission fluid checks and service intervals. Pay attention to unusual noises, slipping gears, delayed engagement, or difficulty shifting. For trucks with manual transmissions, also watch for changes in clutch pedal feel or signs of clutch slippage. If you notice any of these symptoms, have the system inspected before the problem gets worse.</p>
+                
+                <h2>Electrical System: Keeping Essential Components Powered</h2>
+                <p>Your truck's electrical system supports essential functions, including starting, lighting, instrumentation, and electronic controls. Check battery connections for corrosion or looseness, inspect wiring for visible damage, and make sure all exterior lights are working properly. Pay attention to warning lights, starting difficulties, or other electrical irregularities. Problems with the battery, alternator, starter, or wiring can affect your truck's reliability, so don't ignore early warning signs.</p>
+                
+                <h2>Emergency Preparedness: Be Ready for the Unexpected</h2>
+                <p>Even with regular inspections and preventive maintenance, unexpected problems can happen on the road. Keep an emergency kit in your truck with items such as reflective warning triangles, a flashlight, a first-aid kit, a properly rated fire extinguisher, and basic supplies appropriate for your routes and operating conditions. Make sure you know how to contact roadside assistance and keep important emergency contact information accessible.</p>
+                <p>Before each trip, also check that your required safety equipment is present and in good condition. Being prepared can help you respond more safely and effectively if a breakdown or roadside emergency occurs.</p>
+                
+                <h2>Conclusion: Essential Inspections for Every Truck Driver</h2>
+                <p>Keeping your semi-truck road-ready requires consistent inspections and preventive maintenance. Checking your tires, brakes, engine, cooling system, transmission, and electrical components can help you identify problems early, reduce unexpected downtime, and support safer operation.</p>
+                <p>If you're in the Tacoma, Washington area and need professional truck or trailer repair, Tacoma Truck Repair Center is ready to help. Contact our team at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a> to schedule service or discuss your repair needs. We wish you safe and smooth travels!</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

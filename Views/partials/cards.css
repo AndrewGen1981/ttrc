@@ -7,6 +7,7 @@ ul.cards {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
+    flex-wrap: balance;
     gap: 3.5rem;
 }
 

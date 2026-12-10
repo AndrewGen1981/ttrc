@@ -1,35 +1,43 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/antifreeze-replacement",
-        "title": "Antifreeze replacement Special | Tacoma Truck Repair Center",
-        "description": "Antifreeze replacement special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "Antifreeze replacement",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Antifreeze replacement", "path": "/specials/antifreeze-replacement"}],
-        "css": "/pages/specials-antifreeze-replacement.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "Antifreeze replacement special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Antifreeze replacement</h1>
-        <p>1 gallon of Cat Antifreeze - $13.99;</p>
-        <p>Fixed Labor for Replacement - $20;</p>
-        <p>10 gallons of Cat Antifreeze $139 + Labor $20 = $159.99</p>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$159.90</dd></div>
-        <div><dt>Regular price</dt><dd>$288.00</dd></div>
-        <div><dt>You save</dt><dd>$128.1</dd></div>
-        </dl>
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+
+                <p>CAT Antifreeze (1 Gallon): $13.99</p>
+                <p>Antifreeze Replacement Labor: $20.00 (Fixed Rate)</p>
+                <p><b>Special Offer:</b> 10 Gallons of CAT Antifreeze ($139.90) + $20.00 Labor = <b>$159.90 Total</b></p>
+
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+            </div>
+        </article>
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

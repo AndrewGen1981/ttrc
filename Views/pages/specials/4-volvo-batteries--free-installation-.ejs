@@ -1,42 +1,65 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/4-volvo-batteries--free-installation-",
-        "title": "4 VOLVO batteries + free Installation Special | TTRC",
-        "description": "4 VOLVO batteries + free Installation special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "4 VOLVO batteries + free Installation",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "4 VOLVO batteries + free Installation", "path": "/specials/4-volvo-batteries--free-installation-"}],
-        "css": "/pages/specials-4-volvo-batteries--free-installation-.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "4 VOLVO batteries + free Installation special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>4 VOLVO batteries + free Installation</h1>
-        <p>Parts:</p>
-        <ul>
-            <li>VOLVO batteries 1140 CCA@32F;</li>
-            <li>1 year warranty;</li>
-            <li>4 batteries together.</li>
-        </ul>
-        <p>Labor:</p>
-        <ul>
-            <li>free installation of batteries in your truck.</li>
-        </ul>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$356.00</dd></div>
-        <div><dt>Regular price</dt><dd>$540.00</dd></div>
-        <div><dt>You save</dt><dd>$184</dd></div>
-        </dl>
+        
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+            </div>
+        </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>This <b>coupon includes</b> parts & installation.</h2>
+                <ul class="flex-box -big">
+                    <li>
+                        <b>🔋 Four Volvo Batteries</b>
+                        <small>Four batteries rated at 1,140 CCA at 32°F.</small>
+                    </li>
+                    <li>
+                        <b>🛡️ One-Year Warranty</b>
+                        <small>One-year warranty on the batteries.</small>
+                    </li>
+                    <li>
+                        <b>🔧 Free Installation</b>
+                        <small>Professional installation of all four batteries in your truck at no additional labor charge.</small>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="inner-block">
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

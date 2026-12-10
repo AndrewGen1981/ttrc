@@ -1,0 +1,29 @@
+.block.-header ul.flex-box li,
+ul.flex-box.-big li {
+    padding-block: 2rem 1rem;
+    padding-inline: 3rem;
+
+    min-height: 4.7lh;
+}
+
+ul.flex-box#specials li {
+    min-width: 25rem;
+
+    font-size: 2.2rem;
+    text-transform: uppercase;
+
+    gap: 5px;
+
+    & :is(b, s, strong) {
+        font-size: 4rem;
+        font-weight: normal;
+    }
+    & s {
+        color: #7f7f7f;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent-red);
+    }
+    & strong {
+        color: var(--accent-green);
+    }
+}

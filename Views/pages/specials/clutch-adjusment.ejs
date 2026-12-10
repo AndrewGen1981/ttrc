@@ -1,37 +1,53 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/clutch-adjusment",
-        "title": "Clutch adjustment Special | Tacoma Truck Repair Center",
-        "description": "Clutch adjustment special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "Clutch adjustment",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Clutch adjustment", "path": "/specials/clutch-adjusment"}],
-        "css": "/pages/specials-clutch-adjusment.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "Clutch adjustment special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Clutch adjustment</h1>
-        <ul>
-            <li>Clutch adjustment</li>
-            <li>Free all around inspection</li>
-        </ul>
-        <p>New customers Only.</p>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$9.99</dd></div>
-        <div><dt>Regular price</dt><dd>$39.99</dd></div>
-        <div><dt>You save</dt><dd>$30</dd></div>
-        </dl>
+        
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>⚙️ Clutch Adjustment</b>
+                        <small>Clutch adjustment service.</small>
+                    </li>
+                    <li>
+                        <b>🔍 Complimentary Inspection</b>
+                        <small>A general inspection of your truck.</small>
+                    </li>
+                </ul>
+                <p>Offer valid for new customers only.</p>
+
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

@@ -1,68 +1,147 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/seasonal-changes-and-your-truck-important-maintenance-advice",
-        "title": "Seasonal Changes and Your Truck: Important Maintenance Advice",
-        "description": "Truck owners and drivers must modify their maintenance schedules when the seasons change to keep their vehicles in top working order.",
-        "h1": "Seasonal Changes and Your Truck: Important Maintenance Advice",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Seasonal Changes and Your Truck: Important Maintenance Advice", "path": "/blog/seasonal-changes-and-your-truck-important-maintenance-advice"}],
-        "css": "/pages/blog-seasonal-changes-and-your-truck-important-maintenance-advice.css",
-        "article": {"datePublished": "2023-06-26", "image": "/media/blog/seasonal-changes-and-your-truck-important-maintenance-advice/1280.webp"},
-        "ogImage": "/media/blog/seasonal-changes-and-your-truck-important-maintenance-advice/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "seasonal-changes-and-your-truck-important-maintenance-advice",
+        description: "Truck owners and drivers must modify their maintenance schedules when the seasons change to keep their vehicles in top working order."
+    })
 %>
+
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Seasonal Changes and Your Truck: Important Maintenance Advice</h1>
-                <p><time datetime="2023-06-26">June 26, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-seasonal-changes-and-your-truck-important-maintenance-advice/15-tips-for-truck-driving-in-winter-weather-2", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>Truck owners and drivers must modify their maintenance schedules when the seasons change to keep their vehicles in top working order. Extreme temperature ranges and shifting road conditions are just a few of the difficulties that come with each season. You can proactively prepare your truck for seasonal changes and prevent potential failures by adhering to key maintenance advice. </p>
-            <h2>Spring Maintenance</h2>
-            <ul>
-                <li>To maintain clear sight during spring showers, inspect and replace any worn-out wiper blades.</li>
-                <li>Check the radiator hoses and belts, and if necessary, flush the radiator as part of the cooling system inspection.</li>
-                <li>To keep you cool throughout the warmer months, check the air conditioning system and replenish it as necessary.</li>
-                <li>After thoroughly inspecting the tires for wear or corrosion, check the tire pressure.</li>
-            </ul>
-            <h2>Summer Maintenance</h2>
-            <ul>
-                <li>Check and clean the battery terminals on the truck to avoid corrosion brought on by high temperatures.</li>
-                <li>To avoid overheating, inspect the engine's cooling system and confirm the correct coolant levels.</li>
-                <li>To keep the truck's engine operating at its best, clean or replace the air filters.</li>
-                <li>Check the tires' tread wear and optimum pressure levels frequently.</li>
-            </ul>
-            <h2>Fall Maintenance</h2>
-            <ul>
-                <li>To get ready for bad weather, inspect and replace your windshield wipers.</li>
-                <li>Make sure the truck's heating system is ready for winter weather by inspecting and testing it.</li>
-                <li>To guarantee dependable starting during colder weather, check the truck's battery and charging system.</li>
-                <li>Check the truck's lighting system for proper operation, paying particular attention to the turn signals, taillights, and headlights.</li>
-            </ul>
-            <h2>Winter Maintenance</h2>
-            <ul>
-                <li>Verify the truck's battery's capacity for cold weather starting by testing it.</li>
-                <li>For improved traction on snowy roads, check the truck's tires and think about using winter tires or tire chains.</li>
-                <li>For better vision in the winter, inspect and replace the truck's windshield wiper blades.</li>
-                <li>To avoid gasoline line freeze-up in cold weather, keep the truck's fuel tank at least halfway filled.</li>
-            </ul>
-            <h2>Conclusion</h2>
-            <p>For your truck to be reliable and last a long time, you must adjust your maintenance schedule to the seasons. You may proactively address potential concerns and prevent expensive breakdowns by adhering to these critical maintenance suggestions for each season. Call the Tacoma Truck Repair Center at (253) 210-5500 if you need expert truck repair services. For the best repair and upkeep work to keep your truck running smoothly all year long, contact our qualified specialists now. In any season, keep yourself well-prepared, safe, and satisfied with your truck's performance. </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>As the seasons change, truck owners and drivers need to adjust their maintenance routines to keep their vehicles safe, reliable, and ready for the road. Temperature extremes, changing weather, and different road conditions can put additional stress on critical truck components. Seasonal inspections and preventive maintenance help identify potential problems early, reduce unexpected downtime, and keep your truck operating efficiently throughout the year. Here are some essential maintenance tips for every season.</p>
+            </div>
         </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+
+                <h2>Spring Truck Maintenance</h2>
+                <p>Spring is a good time to inspect your truck after winter and prepare it for warmer temperatures and frequent rain. Pay special attention to components that may have been affected by cold weather, road salt, and moisture.</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>🌧️ Windshield Wipers</b>
+                        <small>Inspect your wiper blades for cracks, wear, or reduced performance. Replace damaged blades to maintain clear visibility during spring rain.</small>
+                    </li>
+                    <li>
+                        <b>🔧 Cooling System</b>
+                        <small>Inspect radiator hoses, belts, clamps, and connections for wear or leaks. Check coolant levels and condition, and follow the manufacturer's recommendations for cooling system service.</small>
+                    </li>
+                    <li>
+                        <b>❄️ Air Conditioning</b>
+                        <small>Test the air conditioning system before temperatures rise. If cooling performance is poor, have the system inspected for leaks or other issues and serviced as needed.</small>
+                    </li>
+                    <li>
+                        <b>⭕ Tires and Wheels</b>
+                        <small>Check tire pressure, tread depth, and overall condition. Look for uneven wear, cracks, corrosion, or damage to wheels and rims.</small>
+                    </li>
+                </ul>
+
+                <h2>Summer Truck Maintenance</h2>
+                <p>High temperatures and heavy workloads can put additional strain on your truck's engine, cooling system, tires, and batteries. Regular inspections during summer can help prevent overheating and heat-related failures.</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>🔋 Battery Connections</b>
+                        <small>Inspect battery terminals and connections for corrosion, looseness, or damage. Clean and secure connections as needed, and have the battery and charging system tested if you notice starting problems.</small>
+                    </li>
+                    <li>
+                        <b>🌡️ Engine Cooling</b>
+                        <small>Check coolant levels and inspect the radiator, hoses, water pump, and cooling fan. Watch the engine temperature gauge and address any signs of overheating promptly.</small>
+                    </li>
+                    <li>
+                        <b>💨 Air Filters</b>
+                        <small>Inspect engine air filters for dirt and restrictions, especially when driving in dusty conditions. Clean or replace filters according to the manufacturer's maintenance schedule.</small>
+                    </li>
+                    <li>
+                        <b>⭕ Tire Condition and Pressure</b>
+                        <small>Check tire pressure regularly, taking into account temperature changes and manufacturer recommendations. Inspect tread wear and look for cuts, bulges, or other damage that could lead to tire failure.</small>
+                    </li>
+                </ul>
+
+                <h2>Fall Truck Maintenance</h2>
+                <p>Fall is the ideal time to prepare your truck for colder temperatures, rain, and potentially icy roads. Make sure your heating, electrical, and visibility systems are ready for changing weather conditions.</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>🌧️ Wiper Blades and Visibility</b>
+                        <small>Inspect windshield wipers and replace worn blades. Check the windshield washer system and make sure it contains fluid suitable for the temperatures you expect to encounter.</small>
+                    </li>
+                    <li>
+                        <b>🔥 Heating System</b>
+                        <small>Test the cab heating and defrosting systems before winter arrives. Make sure the heater and windshield defroster work properly to maintain comfort and visibility.</small>
+                    </li>
+                    <li>
+                        <b>🔋 Battery and Charging System</b>
+                        <small>Have the battery tested and inspect the alternator, starter, and electrical connections. A weak battery may become more noticeable when temperatures drop.</small>
+                    </li>
+                    <li>
+                        <b>💡 Lighting System</b>
+                        <small>Check headlights, taillights, brake lights, turn signals, marker lights, and trailer lighting. Properly functioning lights are especially important as daylight hours become shorter.</small>
+                    </li>
+                </ul>
+
+                <h2>Winter Truck Maintenance</h2>
+                <p>Winter brings some of the toughest operating conditions for commercial trucks. Freezing temperatures, snow, ice, and road salt can affect starting performance, traction, braking, and overall reliability. Preparing your truck before severe weather arrives can help reduce winter-related problems.</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>🔋 Cold-Weather Battery Testing</b>
+                        <small>Test battery condition and charging performance before temperatures drop. Inspect terminals and connections, and replace weak batteries when necessary to reduce the risk of starting problems.</small>
+                    </li>
+                    <li>
+                        <b>❄️ Winter Traction</b>
+                        <small>Inspect tires for adequate tread depth and make sure they are suitable for your routes and expected weather conditions. Use approved winter tires or tire chains where appropriate and permitted by local regulations.</small>
+                    </li>
+                    <li>
+                        <b>🌨️ Winter Visibility</b>
+                        <small>Check windshield wipers, washer fluid, headlights, and defrosters. Use winter-rated washer fluid and replace worn wiper blades to maintain visibility in snow, ice, and freezing rain.</small>
+                    </li>
+                    <li>
+                        <b>⛽ Fuel and Cold-Weather Protection</b>
+                        <small>Follow the engine manufacturer's recommendations for winter-grade diesel fuel and fuel additives where applicable. Keep an eye on fuel levels and make sure your truck's fuel filters and water separators are properly maintained.</small>
+                    </li>
+                    <li>
+                        <b>🧊 Coolant and Freeze Protection</b>
+                        <small>Check coolant concentration and condition to ensure adequate freeze protection for the temperatures along your routes. Use only coolant that meets your engine manufacturer's specifications.</small>
+                    </li>
+                    <li>
+                        <b>🧰 Emergency Supplies</b>
+                        <small>Keep appropriate winter emergency supplies in your truck, including warm clothing, a flashlight, a first-aid kit, and other equipment suitable for your routes and operating conditions.</small>
+                    </li>
+                </ul>
+
+                <h2>Conclusion: Keep Your Truck Ready for Every Season</h2>
+                <p>Adjusting your truck maintenance schedule to seasonal conditions is an important part of preventing breakdowns and maintaining reliable performance. From checking tires and cooling systems in warmer months to testing batteries and preparing for freezing temperatures in winter, regular inspections help protect your equipment throughout the year.</p>
+                <p>At Tacoma Truck Repair Center, we provide professional truck and trailer repair and maintenance services to help keep your equipment road-ready in every season. If your truck needs an inspection, preventive maintenance, or repair, contact our team at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>. Let us help you reduce unexpected downtime and keep your truck running reliably all year long.</p>
+
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

@@ -19,7 +19,7 @@
     const renderNav = (items) => items.map((it) => {
         const kids = it.children || []
         const cls = [ kids.length ? "has-sub" : "", it.cta ? "cta" : "", isActive(it) ? "is-active" : "" ].filter(Boolean).join(" ")
-        const link = `<a href="${ e(it.href) }"${ it.href === current ? ' aria-current="page"' : "" }><svg><use href="__header.svg#${ it.icon }"></use></svg>${ e(it.label) }</a>`
+        const link = `<a href="${ e(it.href) }"${ it.href === current ? ' aria-current="page"' : "" }><svg><use href="/__header.svg#${ it.icon }"></use></svg>${ e(it.label) }</a>`
         if (!kids.length) return `<li${cls ? ` class="${cls}"` : ""}>${link}</li>`
         const id = "sub-" + it.href.replace(/\W+/g, "-")
         return `<li class="${cls}">${link}<button type="button" class="sub-toggle" aria-expanded="false" aria-controls="${id}"><span class="visually-hidden">Toggle ${e(it.label)} submenu</span></button><ul id="${id}" class="sub-items">${renderNav(kids)}</ul></li>`

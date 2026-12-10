@@ -1,37 +1,43 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/dot-inspection",
-        "title": "D.O.T. Inspection Special | Tacoma Truck Repair Center",
-        "description": "D.O.T. Inspection special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "D.O.T. Inspection",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "D.O.T. Inspection", "path": "/specials/dot-inspection"}],
-        "css": "/pages/specials-dot-inspection.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "DOT Inspection special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>D.O.T. Inspection</h1>
-        <p>All 6 levels of D.O.T. Inspection:</p>
-        <ul>
-            <li>$30 - TRUCK;</li>
-            <li>$15 - TRAILER.</li>
-        </ul>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$30.00</dd></div>
-        <div><dt>Regular price</dt><dd>$50.00</dd></div>
-        <div><dt>You save</dt><dd>$20</dd></div>
-        </dl>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+
+                <p>All 6 levels of D.O.T. Inspection of your <b>truck and trailer</b>.</p>
+                
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

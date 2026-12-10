@@ -1,54 +1,95 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/managing-truck-engine-overheating",
-        "title": "Managing Truck Engine Overheating | Tacoma Truck Repair Center",
-        "description": "Overheating in truck engines is a frequent issue that can result in expensive repairs and unanticipated downtime.",
-        "h1": "Managing Truck Engine Overheating",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Managing Truck Engine Overheating", "path": "/blog/managing-truck-engine-overheating"}],
-        "css": "/pages/blog-managing-truck-engine-overheating.css",
-        "article": {"datePublished": "2023-07-01", "image": "/media/blog/managing-truck-engine-overheating/1280.webp"},
-        "ogImage": "/media/blog/managing-truck-engine-overheating/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "managing-truck-engine-overheating",
+        description: "Overheating in truck engines is a frequent issue that can result in expensive repairs and unanticipated downtime."
+    })
 %>
+
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Managing Truck Engine Overheating</h1>
-                <p><time datetime="2023-07-01">July 1, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-managing-truck-engine-overheating/overheating-coolant-5ee8cfe03440b-60dc8d42bd411", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>Overheating in truck engines is a frequent issue that can result in expensive repairs and unanticipated downtime. Understanding the root reasons and putting the right fixes in place is crucial if you're a truck owner or operator who wants to keep your vehicle performing well and lasting a long time. In this post, we'll examine the typical reasons truck engines overheat and offer sensible strategies to handle the problem. </p>
-            <h2>Lack of Coolant Level</h2>
-            <p>A lack of coolant is one of the main reasons why engines overheat. Check the coolant reservoir on your truck frequently, and top it off as necessary. Make sure the coolant combination meets the requirements of your truck. </p>
-            <h2>Leaky Cooling Systems</h2>
-            <p>Overheating can result from cooling system leaks, such as a radiator that is damaged or a malfunctioning hose. Regularly check the cooling system, and deal with any leaks right away. To repair or replace broken components, seek professional assistance. </p>
-            <h2>Ineffective Thermostat</h2>
-            <p>A broken thermostat can obstruct coolant flow, which overheats the engine. Unusual temperature readings on your truck's gauge could be an indication of a broken thermostat. Have it checked out and replaced if required. </p>
-            <h2>Clogged Radiator</h2>
-            <p>Engine overheating happens as a result of improper airflow and cooling caused by a clogged radiator. Clean the radiator frequently, and look for accumulations of debris or sediment. To ensure peak performance, take into account hiring a professional radiator flushing service. </p>
-            <h2>Faulty Water Pump</h2>
-            <p>To control temperature, the water pump moves coolant through the engine. Overheating might result from a malfunctioning water pump, which obstructs cooling. Have your water pump checked out regularly, and replace it if it starts to malfunction. </p>
-            <h2>Issues with Fans or Fan Belts</h2>
-            <p>Insufficient cooling can be caused by a broken fan or a fan belt that is worn out. Make sure the fan belt is correctly tensioned and in good condition and inspect the fan blades for damage. Replace any broken parts right away. </p>
-            <h2>Insufficient Lubrication</h2>
-            <p>Engine overheating can result from inadequate or poor lubrication which increases engine friction and heat. Use the specified lubricants for your truck and adhere to the manufacturer's recommendations for oil change intervals. </p>
-            <h2>Conclusion</h2>
-            <p>Proactive maintenance and quick response to possible problems is necessary for controlling truck engine overheating. Engine overheating can be avoided by routinely checking your truck's cooling system, keeping an eye on coolant levels, and taking care of any malfunctioning symptoms. Call the Tacoma Truck Repair Center at (253) 210-5500 if you require expert truck repair services. Our experts have the knowledge to identify and fix engine overheating issues, ensuring your truck runs effectively and dependably. Count on us to keep your truck on the road and prevent expensive engine overheating repairs. </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>Engine overheating is a serious problem for truck owners and operators. It can lead to unexpected breakdowns, costly engine damage, and significant downtime. Understanding the common causes of overheating and knowing how to respond can help protect your engine and keep your truck operating reliably. In this article, we'll look at common cooling system problems that cause truck engines to overheat and explain what you can do to prevent them.</p>
+            </div>
         </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+
+                <h2>Low Coolant Level</h2>
+                <p>Insufficient coolant is one of the most common reasons a truck engine overheats. Coolant absorbs heat from the engine and carries it to the radiator, where it is released. A low coolant level may indicate a leak or another cooling system problem. Check the coolant level according to the manufacturer's instructions and use the specified coolant type and mixture. Never remove the pressure cap while the engine is hot.</p>
+
+                <h2>Cooling System Leaks</h2>
+                <p>Leaks can cause coolant levels to drop and reduce the cooling system's ability to regulate engine temperature. Common sources include damaged radiator cores, worn hoses, loose clamps, leaking connections, and faulty seals. Look for visible coolant leaks, wet spots, or dried coolant residue around cooling system components. Have any suspected leaks diagnosed and repaired promptly.</p>
+
+                <h2>Faulty Thermostat</h2>
+                <p>The thermostat regulates coolant flow through the engine as it warms up. If it becomes stuck closed or does not operate correctly, coolant circulation may be restricted, causing the engine to overheat. Unusual temperature fluctuations or an engine that consistently runs too hot may indicate a thermostat problem. A qualified technician can test the thermostat and replace it if necessary.</p>
+
+                <h2>Restricted or Clogged Radiator</h2>
+                <p>A radiator that is clogged internally or obstructed externally may not transfer heat effectively. Dirt, road debris, insects, and other buildup can restrict airflow through the radiator fins, while internal deposits can interfere with coolant circulation. Inspect the radiator for visible damage and debris buildup. Cleaning or professional radiator service may be necessary to restore proper cooling performance.</p>
+
+                <h2>Faulty Water Pump</h2>
+                <p>The water pump circulates coolant throughout the engine and cooling system. A worn or damaged pump may not provide sufficient coolant flow, which can cause engine temperatures to rise. Warning signs may include coolant leaks near the pump, unusual noises, or overheating. Have the pump and its related components inspected if you notice these symptoms.</p>
+
+                <h2>Cooling Fan or Fan Drive Problems</h2>
+                <p>The cooling fan helps move air through the radiator, particularly when the truck is moving slowly or operating under heavy loads. A damaged fan, faulty fan clutch, malfunctioning fan drive, or belt problem can reduce airflow and contribute to overheating. Inspect accessible components for visible damage and unusual noise. Any fan drive or belt issues should be diagnosed and repaired according to the manufacturer's specifications.</p>
+
+                <h2>Insufficient Engine Lubrication</h2>
+                <p>Engine oil does more than lubricate moving parts—it also helps carry heat away from critical engine components. Low oil levels, degraded oil, or an incorrect oil specification can increase friction and contribute to excessive engine temperatures. Check the oil level regularly and follow the manufacturer's recommendations for oil type and service intervals. If oil pressure or temperature warnings appear, have the engine inspected promptly.</p>
+
+                <h2>What to Do If Your Truck Engine Overheats</h2>
+                <p>If you notice the engine temperature rising above its normal operating range or receive an overheating warning, take the situation seriously. Continuing to drive an overheating truck can cause severe engine damage.</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>Pull Over Safely</b>
+                        <small>Find a safe place to stop as soon as possible, following your company's roadside safety procedures and applicable traffic regulations.</small>
+                    </li>
+                    <li>
+                        <b>Shut Down the Engine When Appropriate</b>
+                        <small>Follow the truck manufacturer's instructions for an overheating condition. If the temperature continues to rise or a warning indicates a serious problem, shut the engine down safely.</small>
+                    </li>
+                    <li>
+                        <b>Allow the Engine to Cool</b>
+                        <small>Never open a radiator or pressurized coolant reservoir cap while the engine is hot. Hot coolant and steam can cause severe burns.</small>
+                    </li>
+                    <li>
+                        <b>Arrange a Professional Inspection</b>
+                        <small>If the cause of overheating is unclear or the problem persists, have the cooling system inspected before returning the truck to service.</small>
+                    </li>
+                </ul>
+
+                <h2>Conclusion: Prevent Truck Engine Overheating with Proper Maintenance</h2>
+                <p>Preventing engine overheating starts with regular inspections and timely maintenance. Low coolant, leaks, thermostat problems, radiator restrictions, water pump failures, cooling fan issues, and insufficient lubrication can all contribute to excessive engine temperatures. Recognizing warning signs early and addressing problems promptly can help prevent major repairs and reduce unexpected downtime.</p>
+
+                <p>If your truck is overheating or showing signs of a cooling system problem, contact Tacoma Truck Repair Center at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>. Our technicians can inspect your truck, diagnose the cause, and recommend the appropriate repairs to help get your equipment back on the road safely and reliably.</p>
+
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

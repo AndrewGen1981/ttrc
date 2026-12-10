@@ -30,4 +30,92 @@ const picture = (path, { alt = "", sizes = "100vw", width, height, eager = false
         `<img ${img}></picture>`
 }
 
-module.exports = { WIDTHS, getSrcset, picture }
+
+
+const posts = require("../Data/posts.json")
+
+
+// Blog article header
+const blogArticleHeader = ({ slug = "", description } = {}) => {
+
+    const post = (posts || []).find(p => p.slug === slug)
+
+    const { path, title, date, excerpt } = post
+    if (!path?.trim()) return {}
+
+    const thumb = `${ path }/640.webp`
+
+    const page = {
+        path,
+        title,
+        h1: title,
+        description: description || excerpt,
+        
+        "schemaType": "WebPage",
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Blog", "path": "/blog"},
+            {"name": title, path}
+        ],
+
+        "css": "/pages/blog/articles.css",
+        "article": {"datePublished": date, "image": thumb},
+        "ogImage": thumb,
+    }
+
+    return { page, title, date, post }
+}
+
+
+
+const specials = require("../Data/specials.json")
+const { money } = require("./tools.js")
+
+
+// Special price article header
+const specialsHeader = ({ path = "", description } = {}) => {
+
+    const spec = specials.find(s => s.href === path)
+    
+    const { href, title } = spec
+    const desc = description?.trim() || title
+
+    const page = {
+        path: href,
+        
+        "title": `${ title } | Tacoma Truck Repair Center`,
+        "description": desc, "h1": title, "schemaType": "WebPage",
+
+        "breadcrumbs": [
+            {"name": "Home", "path": "/"},
+            {"name": "Specials", "path": "/specials"},
+            {"name": title, "path": href}
+        ],
+
+        "css": "/pages/specials/specials.css",
+        "noindex": true,
+    }
+
+    const price = parseFloat(spec.price)
+    const special = parseFloat(spec.special)
+    const discount = price - special
+
+    return {
+        page, spec,
+
+        $price: money(price),
+        $special: special ? money(special) : "FREE",
+        $discount: money(discount),
+    }
+}
+
+
+module.exports = {
+    WIDTHS,
+
+    getSrcset,
+    picture,
+
+    blogArticleHeader,
+    specialsHeader
+}

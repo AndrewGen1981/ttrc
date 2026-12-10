@@ -242,7 +242,7 @@ header #primary-nav .cta,
 .cta-button {
     --cta-color: var(--accent-red);
 
-    padding: 1rem 1.25rem;
+    padding: 0;    
 
     width: fit-content;
     min-width: 23ch;
@@ -258,11 +258,17 @@ header #primary-nav .cta,
 
     background-color: var(--cta-color);
 
+    border: unset;
     border-radius: 3px;
     transition: box-shadow 0.25s;
 
     user-select: none;
     cursor: pointer;
+
+    &:is(a, button),
+    & :is(a) {
+        padding: 1rem 1.25rem;
+    }
 
     & svg {
         --s: 20px;

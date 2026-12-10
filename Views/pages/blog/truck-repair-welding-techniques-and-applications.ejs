@@ -1,59 +1,107 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/truck-repair-welding-techniques-and-applications",
-        "title": "Truck Repair Welding Techniques and Applications | TTRC",
-        "description": "In the world of truck maintenance, welding is an essential art form that involves much more than merely putting two pieces of metal together.",
-        "h1": "Truck Repair Welding Techniques and Applications",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Truck Repair Welding Techniques and Applications", "path": "/blog/truck-repair-welding-techniques-and-applications"}],
-        "css": "/pages/blog-truck-repair-welding-techniques-and-applications.css",
-        "article": {"datePublished": "2023-08-07", "image": "/media/blog/truck-repair-welding-techniques-and-applications/1280.webp"},
-        "ogImage": "/media/blog/truck-repair-welding-techniques-and-applications/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "truck-repair-welding-techniques-and-applications",
+        description: "In the world of truck maintenance, welding is an essential art form that involves much more than merely putting two pieces of metal together."
+    })
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Truck Repair Welding Techniques and Applications</h1>
-                <p><time datetime="2023-08-07">August 7, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-truck-repair-welding-techniques-and-applications/img", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>In the world of truck maintenance, welding is an essential art form that involves much more than merely putting two pieces of metal together. Wear and tear are inevitable as vehicles traverse highways, landscapes, and payload. To repair, reinforce, and restore the structural integrity of these strong vehicles, truck repair specialists use the sophisticated technique of welding. In this essay, we explore the art of welding in truck repairs, looking at different methods, uses, and how it contributes to the reliability of a fleet. </p>
-            <h2>Developing Your Welding Skills</h2>
-            <p>To establish a solid and long-lasting bond, metal parts are melted together during the welding process. Several welding processes are frequently employed in vehicle repairs: </p>
-            <ol>
-                <li><strong>Shielded Metal Arc Welding (SMAW):</strong> Also known as stick welding, SMAW is a versatile technique suitable for various metals and thicknesses. It's a preferred choice for field repairs due to its portability.</li>
-                <li><strong>Gas Metal Arc Welding (GMAW):</strong> Also known as MIG (Metal Inert Gas) welding, GMAW uses a continuous wire electrode and a shielding gas. It's ideal for fast and efficient repairs.</li>
-                <li><strong>Gas Tungsten Arc Welding (GTAW):</strong> Also known as TIG (Tungsten Inert Gas) welding, GTAW is highly precise and produces clean welds. It's commonly used for delicate or specialized repairs.</li>
-                <li><strong>Flux-Cored Arc Welding (FCAW):</strong> FCAW combines aspects of both SMAW and GMAW. It's well-suited for thick metals and is often used in heavy-duty truck repairs.</li>
-            </ol>
-            <p>Applications in Truck Repairs: Welding is essential for several truck repair processes, such as: </p>
-            <ol>
-                <li><strong>Frame and Chassis Repairs:</strong> Welding is essential for reinforcing and repairing damaged frames and chassis, ensuring the structural integrity of the truck.</li>
-                <li><strong>Body and Panel Restoration:</strong> In collision repairs, welding is used to restore body panels and components, ensuring a seamless appearance and function.</li>
-                <li><strong>Exhaust System Repairs:</strong> Welding is used to fix exhaust components, preventing leaks and ensuring optimal engine performance.</li>
-                <li><strong>Suspension Components:</strong> Welding is employed to repair or fabricate suspension components, enhancing stability and ride comfort.</li>
-                <li><strong>Custom Modifications:</strong> Welding allows for custom modifications, such as installing racks, mounts, or specialized equipment tailored to a truck's purpose.</li>
-                <li><strong>Trailer Repairs:</strong> Welding is crucial for trailer repairs, from patching up structural issues to fixing hitches and couplings.</li>
-            </ol>
-            <h2>Expertise and Accuracy</h2>
-            <p>In addition to technical proficiency, welding in truck repairs necessitates a thorough understanding of metallurgy, heat distribution, and the unique requirements of each repair. Professional truck repair shops use certified welders who follow safety regulations and industry requirements. </p>
-            <h2>Conclusion: Welding in Truck Repairs</h2>
-            <p>The ability to repair and improve the trucks that drive industries and economies is made possible by the art of welding, which is a foundational skill in truck maintenance. Welding is a flexible technology that is essential for preserving the dependability and safety of trucks on the road, from frame repairs to specific alterations. At Tacoma Truck Repair Center, our talented welders combine knowledge with accuracy to make sure that each repair is a showcase for welding artistry. Call us at +1 253-210-5500 to enjoy our superior welding services and thorough vehicle repairs and travel with assurance. </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>Welding plays an important role in heavy-duty truck and trailer repair. Constant use, heavy loads, road conditions, and everyday wear can damage metal components and weaken structural connections. Professional welding helps repair, reinforce, and restore eligible components, keeping trucks and trailers in reliable working condition. At Tacoma Truck Repair Center, we provide aluminum and steel welding services for a variety of truck and trailer repair needs. In this article, we'll explore common welding methods, their applications, and why professional welding matters in the trucking industry.</p>
+            </div>
         </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+
+                <h2>Common Welding Methods Used in Truck Repairs</h2>
+                <p>Welding joins metal components by applying heat, pressure, or both, depending on the process. Different welding methods are suited to different materials, thicknesses, and repair requirements. Common processes used in metal fabrication and heavy-duty vehicle repairs include:</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>Shielded Metal Arc Welding (SMAW)</b>
+                        <small>Also known as stick welding, SMAW uses a flux-coated consumable electrode to create a weld. Its relatively simple equipment makes it useful for certain heavy-duty repairs and field applications.</small>
+                    </li>
+                    <li>
+                        <b>Gas Metal Arc Welding (GMAW)</b>
+                        <small>Commonly known as MIG welding, GMAW uses a continuously fed wire electrode and shielding gas. It is widely used for fabrication and repairs involving steel and, with the appropriate equipment and technique, aluminum.</small>
+                    </li>
+                    <li>
+                        <b>Gas Tungsten Arc Welding (GTAW)</b>
+                        <small>Also known as TIG welding, GTAW uses a non-consumable tungsten electrode to produce precise, controlled welds. It is particularly useful for thinner materials and specialized aluminum or steel applications.</small>
+                    </li>
+                    <li>
+                        <b>Flux-Cored Arc Welding (FCAW)</b>
+                        <small>FCAW uses a tubular flux-cored wire and may or may not require external shielding gas, depending on the process. It is commonly used for structural fabrication and heavier steel applications.</small>
+                    </li>
+                </ul>
+
+                <h2>Common Applications of Welding in Truck and Trailer Repairs</h2>
+                <p>Welding can be used in many types of truck and trailer repairs, fabrication projects, and equipment modifications. Common applications include:</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <b>Frame and Chassis Repairs</b>
+                        <small>Damaged frame and chassis components require careful inspection and repair planning. Welding may be appropriate for certain repairs, but structural work must follow the vehicle manufacturer's specifications and applicable safety requirements.</small>
+                    </li>
+                    <li>
+                        <b>Body and Panel Repairs</b>
+                        <small>Welding can help repair or replace damaged metal panels, brackets, and body components, depending on the material and extent of the damage.</small>
+                    </li>
+                    <li>
+                        <b>Exhaust System Repairs</b>
+                        <small>Welding may be used to repair certain exhaust pipes, brackets, and connections when the affected components are suitable for repair.</small>
+                    </li>
+                    <li>
+                        <b>Metal Brackets and Mounts</b>
+                        <small>Damaged or worn brackets, supports, and equipment mounts may require welding or custom fabrication to restore their intended function.</small>
+                    </li>
+                    <li>
+                        <b>Custom Metal Fabrication</b>
+                        <small>Welding makes it possible to fabricate or modify racks, supports, mounts, and other metal components to meet specific equipment requirements.</small>
+                    </li>
+                    <li>
+                        <b>Trailer Repairs</b>
+                        <small>Welding is used in many trailer repair and fabrication applications, including selected repairs to metal flooring, panels, supports, brackets, and other components.</small>
+                    </li>
+                </ul>
+
+                <h2>Why Welding Expertise and Precision Matter</h2>
+                <p>Successful welding requires more than the ability to join two pieces of metal. A proper repair depends on selecting the right welding process, understanding the material, controlling heat input, and preparing the surfaces correctly. Aluminum and steel, for example, have different properties and require appropriate equipment and techniques.</p>
+                <p>Safety is especially important when working on heavy-duty trucks and trailers. Not every damaged component can or should be repaired by welding. Structural parts, suspension components, and other safety-critical equipment must be evaluated carefully to determine whether repair or replacement is appropriate. Professional technicians should follow applicable manufacturer specifications and industry requirements when performing this work.</p>
+
+                <h2>Conclusion: The Importance of Professional Welding in Truck Repairs</h2>
+                <p>Welding is an essential part of heavy-duty truck and trailer maintenance, supporting a wide range of metal repairs and fabrication projects. From selected body and trailer repairs to custom brackets and equipment mounts, the right welding process and careful workmanship can help restore the function and durability of suitable components.</p>
+                <p>At Tacoma Truck Repair Center, we provide aluminum and steel welding services for truck and trailer repair needs in the Tacoma area. If your equipment needs professional welding, metal fabrication, or other repair services, contact our team at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>. We'll help assess the work required and determine the appropriate repair solution.</p>
+
+            </div>
+        </section>
+
+        
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

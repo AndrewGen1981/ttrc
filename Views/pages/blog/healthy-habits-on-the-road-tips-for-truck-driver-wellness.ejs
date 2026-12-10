@@ -1,56 +1,70 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness",
-        "title": "Healthy Habits on the Road: Tips for Truck Driver Wellness",
-        "description": "Life on the open road brings with it a unique set of challenges, and for truck drivers, maintaining personal wellness can often take a backseat to long…",
-        "h1": "Healthy Habits on the Road: Tips for Truck Driver Wellness",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Healthy Habits on the Road: Tips for Truck Driver Wellness", "path": "/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness"}],
-        "css": "/pages/blog-healthy-habits-on-the-road-tips-for-truck-driver-wellness.css",
-        "article": {"datePublished": "2023-12-28", "image": "/media/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness/1280.webp"},
-        "ogImage": "/media/blog/healthy-habits-on-the-road-tips-for-truck-driver-wellness/1280.webp",
-    }
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "healthy-habits-on-the-road-tips-for-truck-driver-wellness",
+        description: "Life on the open road brings with it a unique set of challenges, and for truck drivers, maintaining personal wellness can often take a backseat to long…"
+    })
 %>
+
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Healthy Habits on the Road: Tips for Truck Driver Wellness</h1>
-                <p><time datetime="2023-12-28">December 28, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-healthy-habits-on-the-road-tips-for-truck-driver-wellness/istock-478065667-large-1024x779", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>Life on the open road brings with it a unique set of challenges, and for truck drivers, maintaining personal wellness can often take a backseat to long hours and demanding schedules. However, prioritizing health is essential for longevity and overall job satisfaction. In this article, we'll explore practical and achievable tips for truck driver wellness, ensuring that those miles traveled are not at the expense of well-being. </p>
-            <h2>Stay Hydrated, Stay Healthy</h2>
-            <p>Life on the road can be dehydrating, with long hours spent in the driver's seat. Make a conscious effort to stay hydrated by keeping a reusable water bottle in the cab. Aim to drink water regularly throughout the day to combat fatigue and promote overall health. </p>
-            <h2>Plan Nutritious Meals</h2>
-            <p>Fast food and convenience store snacks might be tempting, but planning nutritious meals ahead of time can make a significant difference. Invest in a cooler to store fresh fruits, vegetables, and healthy snacks. Preparing meals in advance helps avoid relying on less healthy options on the road. </p>
-            <h2>Incorporate Physical Activity</h2>
-            <p>While the trucking lifestyle is sedentary by nature, finding ways to incorporate physical activity is crucial for maintaining good health. Schedule short breaks during your route to stretch, take a brisk walk, or perform simple exercises. Many truck stops also offer fitness facilities for drivers. </p>
-            <h2>Prioritize Mental Health</h2>
-            <p>The solitude of the road can sometimes take a toll on mental health. Stay connected with loved ones through regular phone calls or video chats. Consider carrying a journal to jot down thoughts and feelings. If stress or anxiety becomes overwhelming, reaching out to a mental health professional can provide valuable support. </p>
-            <h2>Get Quality Sleep</h2>
-            <p>Adequate sleep is paramount for alertness and overall well-being. Create a comfortable sleep environment in your cab by investing in blackout curtains, a comfortable mattress, and noise-canceling tools. Stick to a consistent sleep schedule, even on weekends, to regulate your body's internal clock. </p>
-            <h2>Regular Health Check-ups</h2>
-            <p>Just as you maintain your truck with regular check-ups, prioritize your health with routine check-ups. Schedule regular visits to healthcare providers for screenings, vaccinations, and general health assessments. Early detection of health issues can prevent more significant problems down the road. </p>
-            <h2>Ergonomic Cab Setup</h2>
-            <p>Your cab is your workspace and living space on the road. Make it ergonomic by investing in a supportive seat cushion, adjusting your seat for optimal posture, and arranging your cab for comfort. A comfortable and well-organized space contributes to both physical and mental well-being. </p>
-            <h2>Combat Loneliness</h2>
-            <p>Loneliness is a common challenge for truck drivers. Stay connected with fellow drivers through trucking forums, social media groups, or CB radio chats. Building a sense of community can help combat the isolation that sometimes accompanies life on the road. </p>
-            <h2>Tacoma Truck Repair Center: Your Partner in Wellness</h2>
-            <p>At Tacoma Truck Repair Center, we understand the unique demands placed on truck drivers. Our commitment extends beyond providing top-notch repair services to also promoting the well-being of those who keep our roads moving. If you need expert truck repairs or maintenance, our doors at <%= address.street %> in Milton, WA 98354 are always open. Give us a call at +1 <%= phone %> for any inquiries or to schedule a service. Your journey is our priority, and we're here to support your wellness both on and off the road. Safe travels! </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>Life on the open road brings with it a unique set of challenges, and for truck drivers, maintaining personal wellness can often take a backseat to long hours and demanding schedules. However, prioritizing health is essential for longevity and overall job satisfaction. In this article, we'll explore practical and achievable tips for truck driver wellness, ensuring that those miles traveled are not at the expense of well-being. </p>
+            </div>
         </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+
+                <h2>Stay Hydrated, Stay Healthy</h2>
+                <p>Long hours behind the wheel can make it easy to forget to drink enough water. Keep a reusable water bottle in your cab and make hydration part of your daily routine. Drinking water regularly helps maintain energy, supports concentration, and contributes to your overall well-being. Try to limit sugary drinks and avoid relying on excessive caffeine to get through long driving hours.</p>
+
+                <h2>Plan Nutritious Meals</h2>
+                <p>Fast food and convenience store snacks are easy options when you're on a tight schedule, but they shouldn't be your everyday diet. Planning meals ahead of time can help you make healthier choices and avoid unnecessary stops. Consider keeping a cooler in your cab stocked with fresh fruit, vegetables, yogurt, and other nutritious snacks. Preparing meals in advance can also save money while helping you maintain a more balanced diet on the road.</p>
+
+                <h2>Make Time for Physical Activity</h2>
+                <p>Truck driving often involves long periods of sitting, which can take a toll on your body over time. Whenever your schedule allows, use breaks to stretch, take a short walk, or do some simple exercises. Even a few minutes of movement throughout the day can help reduce stiffness and improve circulation. Some truck stops also offer fitness facilities or designated areas where drivers can exercise.</p>
+
+                <h2>Take Care of Your Mental Health</h2>
+                <p>Life on the road can be demanding, and long stretches away from home may contribute to stress, anxiety, or emotional exhaustion. Make time for activities that help you relax and recharge. Listening to music, reading, enjoying a hobby, or simply taking a quiet break can make a difference. If stress becomes difficult to manage, don't hesitate to talk with someone you trust or seek support from a mental health professional.</p>
+
+                <h2>Get Enough Quality Sleep</h2>
+                <p>Getting adequate sleep is essential for staying alert, focused, and safe behind the wheel. Whenever possible, maintain a consistent sleep schedule and create a comfortable resting environment in your cab. Blackout curtains, a supportive mattress, and earplugs or other noise-reducing solutions may help improve sleep quality. Most importantly, never ignore signs of fatigue. If you're too tired to drive safely, find a safe place to stop and rest.</p>
+
+                <h2>Schedule Regular Health Checkups</h2>
+                <p>Just as your truck needs routine inspections and preventive maintenance, your health deserves regular attention. Schedule routine visits with your healthcare provider and stay up to date on recommended screenings and vaccinations. Regular checkups can help identify potential health concerns early and give you an opportunity to discuss any issues related to your work and lifestyle.</p>
+
+                <h2>Create an Ergonomic and Comfortable Cab</h2>
+                <p>Your truck cab is more than just a place to work — it's where you spend a significant part of your day. Make it as comfortable and functional as possible. Adjust your seat, steering wheel, and mirrors to support a comfortable driving position. Keep frequently used items within easy reach and organize your workspace to reduce unnecessary strain. A well-arranged cab can make long hours on the road more comfortable.</p>
+
+                <h2>Stay Connected and Build a Support Network</h2>
+                <p>Spending days or weeks away from family and friends can make truck driving feel isolating. Stay connected with loved ones through regular phone calls and video chats whenever you're safely off the road. You can also connect with other drivers through trucking communities, online forums, and social groups. Sharing experiences and advice with people who understand the challenges of the job can help you feel less isolated.</p>
+
+                <h2>Tacoma Truck Repair Center: Supporting Drivers on the Road</h2>
+                <p>At Tacoma Truck Repair Center, we understand the demands of life behind the wheel. Keeping your truck in reliable working condition is an important part of making every trip safer and less stressful. Our team provides professional heavy-duty truck and trailer repair, preventive maintenance, and roadside assistance to help drivers and fleet operators stay on schedule.</p>
+                <p>While taking care of your health, don't forget to take care of the equipment that keeps you moving. If your truck needs maintenance, diagnostics, or repairs, contact Tacoma Truck Repair Center to schedule a service. We're here to help keep your truck road-ready so you can focus on what matters most - getting where you need to go safely.</p>
+
+            </div>
+        </section>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

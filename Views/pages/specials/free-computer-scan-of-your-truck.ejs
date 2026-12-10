@@ -1,38 +1,48 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/free-computer-scan-of-your-truck",
-        "title": "Free computer scan of your truck! Special | TTRC",
-        "description": "Free computer scan of your truck! special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "Free computer scan of your truck!",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Free computer scan of your truck!", "path": "/specials/free-computer-scan-of-your-truck"}],
-        "css": "/pages/specials-free-computer-scan-of-your-truck.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "Free computer scan of your truck! special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Free computer scan of your truck!</h1>
-        <p>Free computer scan of your truck!</p>
-        <p>Hello, we would like to thank all our customers for their loyalty to Tacoma Truck Repair Center.</p>
-        <p>We offer fair and honest prices in the semi truck repair industry.</p>
-        <p>From November 15th- December 15th, we are offering a FREE computer scan of your truck*</p>
-        <p>Do not hesitate to use our special offer!</p>
-        <p>*By appointments only. Call for software availability for your truck. $60 computer scan fee will be waived. Hourly rate of $89/hour starts when the computer is plugged into the truck.</p>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$0.00</dd></div>
-        <div><dt>Regular price</dt><dd>$60.00</dd></div>
-        <div><dt>You save</dt><dd>$60</dd></div>
-        </dl>
+        
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+
+                <p>FREE Truck Computer Diagnostic Scan!</p>
+                <p>Thank you for your continued loyalty to Tacoma Truck Repair Center. We appreciate your business and are pleased to offer this special promotion to our customers.</p>
+                <p>From November 15 through December 15, receive a FREE computer diagnostic scan for your truck!*</p>
+                <p>Take advantage of this offer and let us help you identify potential issues with your truck's systems.</p>
+                <p>*Appointment required. Please call ahead to confirm software compatibility with your truck. The <%= $discount %> diagnostic scan fee will be waived. The standard labor rate of $139 per hour applies once diagnostic work beyond the initial scan begins.</p>
+
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

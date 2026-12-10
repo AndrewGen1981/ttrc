@@ -1,65 +1,121 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners",
-        "title": "DIY vs. Professional Oil Changes: Weighing the Pros and Cons for Truck Owners",
-        "description": "Regular oil changes are essential for maintaining the performance and longevity of your truck's engine.",
-        "h1": "DIY vs. Professional Oil Changes: Weighing the Pros and Cons for Truck Owners",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "DIY vs. Professional Oil Changes: Weighing the Pros and Cons for Truck Owners", "path": "/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners"}],
-        "css": "/pages/blog-diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners.css",
-        "article": {"datePublished": "2023-07-15", "image": "/media/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners/1280.webp"},
-        "ogImage": "/media/blog/diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners",
+        description: "Regular oil changes are essential for maintaining the performance and longevity of your truck's engine."
+    })
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>DIY vs. Professional Oil Changes: Weighing the Pros and Cons for Truck Owners</h1>
-                <p><time datetime="2023-07-15">July 15, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-diy-vs-professional-oil-changes-weighing-the-pros-and-cons-for-truck-owners/how-to-extend-the-oil-change-interval-for-your-semi-truck", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>Regular oil changes are essential for maintaining the performance and longevity of your truck's engine. When it comes to oil changes, truck owners have two options: performing the task themselves or entrusting it to a professional. In this article, we'll explore the pros and cons of DIY (Do-It-Yourself) and professional oil changes, helping you make an informed decision about which approach is best suited for your needs. </p>
-            <h2>DIY Oil Changes</h2>
-            <p>Performing an oil change yourself can be a rewarding experience, providing a sense of accomplishment and potentially saving you money. Here are some key advantages and considerations of DIY oil changes: </p>
-            <ol>
-                <li>Cost Savings: DIY oil changes can be less expensive than professional services since you only need to purchase the oil, filter, and basic tools.</li>
-                <li>Convenience and Control: You have the flexibility to schedule the oil change at your convenience and choose the specific oil and filter brand you prefer.</li>
-                <li>Familiarity with Your Truck: Performing the oil change yourself allows you to have a hands-on understanding of your truck's maintenance needs and can provide a deeper connection with your vehicle.</li>
-            </ol>
-            <p>However, there are a few factors to consider before opting for a DIY oil change: </p>
-            <ol>
-                <li>Time and Effort: Performing an oil change requires time, effort, and knowledge of the process. It involves safely jacking up the vehicle, draining the oil, replacing the filter, and properly disposing of the used oil.</li>
-                <li>Skill and Experience: DIY oil changes require a basic understanding of automotive mechanics and the correct procedures. Incorrectly performed oil changes can lead to oil leaks, damage to the engine, or inadequate lubrication.</li>
-            </ol>
-            <h2>Professional Oil Changes</h2>
-            <p>Seeking professional oil change services can offer several benefits, particularly for truck owners who prefer convenience and expertise. Here are the advantages and considerations of professional oil changes: </p>
-            <ol>
-                <li>Expertise and Efficiency: Professional technicians have the knowledge, experience, and specialized tools to perform oil changes quickly and efficiently, ensuring the job is done right.</li>
-                <li>Comprehensive Inspections: Professional oil changes often include a thorough inspection of your truck's components, allowing technicians to identify potential issues and address them promptly.</li>
-                <li>Manufacturer Recommendations: Professionals are familiar with the specific oil and filter requirements recommended by your truck's manufacturer, ensuring optimal performance and warranty compliance.</li>
-            </ol>
-            <p>However, professional oil changes also have a few considerations: </p>
-            <ol>
-                <li>Cost: Professional services typically come at a higher cost compared to DIY oil changes due to labor and additional maintenance checks.</li>
-                <li>Appointment Availability: Depending on the demand, scheduling an appointment for a professional oil change may require some planning.</li>
-            </ol>
-            <h2>Conclusion</h2>
-            <p>When deciding between a DIY oil change and professional services for your truck, it's important to consider your skill level, available time, convenience, and budget. DIY oil changes can offer cost savings, control, and a sense of accomplishment, but they require proper knowledge, tools, and time commitment. Professional oil changes provide expertise, efficiency, comprehensive inspections, and adherence to manufacturer recommendations but come at a higher cost. </p>
-            <p>At Tacoma Truck Repair Center, we understand the importance of regular oil changes for maintaining your truck's performance. Whether you choose the DIY route or prefer professional services, our skilled technicians are here to assist you. Contact us at +12532105500 to learn more about our oil change services and how we can help keep your truck running smoothly. </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>Regular oil changes are essential for protecting your truck's engine, maintaining reliable performance, and preventing premature wear. When it's time for an oil change, truck owners generally have two options: handle the service themselves or take their vehicle to a professional repair shop. Each approach has its advantages and drawbacks. In this article, we'll compare DIY and professional oil changes to help you decide which option best fits your needs, experience, and schedule.</p>
+            </div>
         </article>
+
+        <article class="block -bold">
+            <div class="inner-block">
+
+                <h2>DIY Oil Changes</h2>
+                <p>Changing your truck's oil yourself can be a practical option if you have the necessary tools, experience, and workspace. It may also give you greater control over the products used and the timing of routine maintenance. Here are some advantages of DIY oil changes:</p>
+                
+                <ul class="flex-box">
+                    <li>
+                        <b>Potential Cost Savings</b>
+                        <small>Performing an oil change yourself can reduce labor costs. You generally need to purchase the correct engine oil, an oil filter, and any necessary supplies or tools.</small>
+                    </li>
+                    <li>
+                        <b>Convenience and Control</b>
+                        <small>You can choose when to perform the service and select the oil and filter that meet your truck manufacturer's specifications.</small>
+                    </li>
+                    <li>
+                        <b>Hands-On Maintenance Experience</b>
+                        <small>Working on your own truck can help you become more familiar with its maintenance requirements and recognize potential problems during routine service.</small>
+                    </li>
+                </ul>
+                
+                <p>However, there are several factors to consider before choosing the DIY approach:</p>
+                
+                <ul class="flex-box">
+                    <li>
+                        <b>Time, Equipment, and Effort</b>
+                        <small>An oil change requires the right tools, a suitable workspace, and enough time to complete the job properly. Heavy-duty trucks may require specialized equipment and larger quantities of oil than passenger vehicles.</small>
+                    </li>
+                    <li>
+                        <b>Knowledge and Experience</b>
+                        <small>You need to know the correct oil specification, filter, service procedure, and tightening requirements for your engine. Mistakes such as using the wrong oil, installing a filter incorrectly, or overfilling or underfilling the engine can cause serious problems.</small>
+                    </li>
+                    <li>
+                        <b>Safe Handling and Disposal</b>
+                        <small>Used engine oil must be collected and disposed of properly. Always follow safe lifting procedures and never work beneath a vehicle supported only by a jack.</small>
+                    </li>
+                </ul>
+                
+                <h2>Professional Oil Changes</h2>
+                <p>Having your truck serviced by a professional repair shop can be a convenient option, especially for heavy-duty trucks with demanding maintenance requirements. Professional technicians have the equipment and experience needed to perform routine oil changes and identify potential issues. Key benefits include:</p>
+                
+                <ul class="flex-box">
+                    <li>
+                        <b>Professional Experience and Proper Equipment</b>
+                        <small>Technicians are familiar with different engine types and maintenance procedures. A professional shop has the tools and equipment needed to service heavy-duty trucks safely and efficiently.</small>
+                    </li>
+                    <li>
+                        <b>Additional Maintenance Checks</b>
+                        <small>An oil change appointment provides an opportunity to inspect other accessible components, check for visible leaks, and identify maintenance concerns before they become more serious.</small>
+                    </li>
+                    <li>
+                        <b>Correct Oil and Filter Selection</b>
+                        <small>Professional technicians can help ensure that the oil and filter meet the engine manufacturer's specifications and are appropriate for your truck's operating conditions.</small>
+                    </li>
+                    <li>
+                        <b>Convenience and Maintenance Records</b>
+                        <small>You don't have to handle the equipment, used oil, or cleanup yourself. Professional service also helps maintain a record of completed maintenance.</small>
+                    </li>
+                </ul>
+                
+                <p>Professional oil changes also have a few considerations:</p>
+                
+                <ul class="flex-box">
+                    <li>
+                        <b>Higher Upfront Cost</b>
+                        <small>Professional service typically costs more than doing the work yourself because the price includes labor, shop equipment, and service-related expenses.</small>
+                    </li>
+                    <li>
+                        <b>Scheduling</b>
+                        <small>Depending on the shop's workload, you may need to schedule an appointment or allow time for your truck to be serviced.</small>
+                    </li>
+                </ul>
+                
+                <h2>Conclusion: DIY vs. Professional Truck Oil Changes</h2>
+                <p>Choosing between a DIY oil change and professional service depends on your experience, available equipment, schedule, and budget. Doing the work yourself can save on labor costs and give you more control over the process, but it requires the right tools, technical knowledge, and safe handling of used oil. Professional oil changes offer convenience, experienced technicians, appropriate equipment, and the opportunity to identify other maintenance concerns during service.</p>
+                
+                <p>At Tacoma Truck Repair Center, we understand how important regular oil changes are to the performance and reliability of your truck. Whether you need a routine oil change or a more comprehensive maintenance inspection, our team is here to help. Contact us at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a> to learn more about our truck oil change services and schedule an appointment. Keeping your truck ready for the road is our priority.</p>
+                
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

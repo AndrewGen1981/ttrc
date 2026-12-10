@@ -1,60 +1,78 @@
 <%
     const { phone, email, address } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/blog/transmission-and-clutch-care-tips-for-your-truck",
-        "title": "Transmission and Clutch Care Tips for Your Truck | TTRC",
-        "description": "Your truck's transmission and clutch are essential components that play a crucial role in your vehicle's performance.",
-        "h1": "Transmission and Clutch Care Tips for Your Truck",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Blog", "path": "/blog"}, {"name": "Transmission and Clutch Care Tips for Your Truck", "path": "/blog/transmission-and-clutch-care-tips-for-your-truck"}],
-        "css": "/pages/blog-transmission-and-clutch-care-tips-for-your-truck.css",
-        "article": {"datePublished": "2023-10-02", "image": "/media/blog/transmission-and-clutch-care-tips-for-your-truck/1280.webp"},
-        "ogImage": "/media/blog/transmission-and-clutch-care-tips-for-your-truck/1280.webp",
-    }
+
+    const { page, title, date, post } = tools.blogArticleHeader({
+        slug: "transmission-and-clutch-care-tips-for-your-truck",
+        description: "Your truck's transmission and clutch are essential components that play a crucial role in your vehicle's performance."
+    })
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+    
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <article>
-            <header>
-                <h1>Transmission and Clutch Care Tips for Your Truck</h1>
-                <p><time datetime="2023-10-02">October 2, 2023</time></p>
-            </header>
-            <p><%- tools.picture("/media/blog-transmission-and-clutch-care-tips-for-your-truck/semi-truck-clutch-repair-3", {"alt": "", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true}) %></p>
-            <p>Your truck's transmission and clutch are essential components that play a crucial role in your vehicle's performance. Whether you're a seasoned trucker or a new driver, understanding how to care for your transmission and clutch is vital for smooth and trouble-free journeys. At Tacoma Truck Repair Center, we're here to share valuable tips on maintaining these critical systems. If you ever need expert transmission and clutch service, don't hesitate to contact us at +1 <%= phone %>. </p>
-            <h2>Regular Transmission Fluid Checks</h2>
-            <p>The transmission fluid is the lifeblood of your truck's transmission system. Regularly check the fluid level and condition to ensure it is clean and at the appropriate level. If you notice discolored or burnt-smelling fluid, it's a sign that a fluid change or transmission service may be necessary. </p>
-            <h2>Follow Manufacturer Recommendations</h2>
-            <p>Consult your truck's manual for manufacturer-recommended maintenance intervals for the transmission and clutch. Adhering to these guidelines will help prolong the life of these critical components. </p>
-            <h2>Clutch Adjustment and Inspection</h2>
-            <p>Pay attention to the feel of your clutch pedal. If it feels too loose or too stiff, it may be time for an adjustment. Additionally, have your clutch system inspected regularly for signs of wear, such as slipping or difficulty shifting gears. </p>
-            <h2>Shift Smoothly</h2>
-            <p>Practice smooth and gentle shifting to reduce strain on both the transmission and clutch. Avoid aggressive gear changes and excessive revving, especially when starting from a stop. </p>
-            <h2>Avoid Overloading</h2>
-            <p>Overloading your truck can place unnecessary stress on the transmission and clutch. Make sure you're within your truck's weight limits and avoid carrying excessive cargo whenever possible. </p>
-            <h2>Proper Gear Selection</h2>
-            <p>Use the appropriate gear for your driving conditions. Downshift when descending steep hills to avoid overheating the brakes, but don't overuse engine braking to prevent excess strain on the transmission. </p>
-            <h2>Check for Leaks</h2>
-            <p>Regularly inspect the area around your transmission and clutch for any signs of fluid leaks. Leaks can indicate a problem that needs immediate attention. </p>
-            <h2>Be Mindful of Towing</h2>
-            <p>If you frequently tow heavy loads, be especially attentive to your transmission and clutch. Use the correct gear for towing and consider installing an auxiliary transmission cooler to prevent overheating. </p>
-            <h2>Stay Up to Date with Maintenance</h2>
-            <p>Keep a maintenance schedule and ensure that both your transmission and clutch are inspected by professionals regularly. Catching potential issues early can prevent costly repairs down the road. </p>
-            <h2>Seek Professional Help</h2>
-            <p>If you notice any unusual sounds, slipping gears, or other transmission or clutch-related problems, don't hesitate to contact Tacoma Truck Repair Center at +1 <%= phone %>. Our experienced technicians can diagnose the issue and provide expert repairs or adjustments to keep your truck running smoothly. </p>
-            <h2>Conclusion: Transmission and Clutch Care Tips for Your Truck</h2>
-            <p>Proper care and maintenance of your truck's transmission and clutch are essential for reliable and safe driving. By following these tips and seeking professional assistance when needed, you can extend the life of these critical components and ensure your truck is always in top condition. Remember, at Tacoma Truck Repair Center, we're here to assist with all your transmission and clutch needs. Call us at +1 <%= phone %> to schedule an appointment or for any truck repair inquiries. Your truck's performance is our priority. </p>
-            <footer>
-                <p><a href="/blog">← Back to all articles</a></p>
-            </footer>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= title %></h1>
+                <time datetime="<%= date %>"><%= date %></time>
+
+                <p>Your truck's transmission and clutch are essential to its performance, reliability, and drivability. Whether you're an experienced truck driver or new to the road, proper care of these components can help prevent breakdowns and keep your truck running smoothly. At Tacoma Truck Repair Center, we're sharing practical tips to help you maintain your transmission and clutch. If you need professional service, contact us at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>.</p>
+            </div>
         </article>
+
+        <section class="block -bold">
+            <div class="inner-block">
+                <h2>Check Transmission Fluid Regularly</h2>
+                <p>Transmission fluid lubricates and helps cool the internal components of your transmission. Check the fluid level and condition according to the manufacturer's recommendations. Discolored fluid, a burnt smell, or signs of leakage may indicate that your truck needs a fluid service or further inspection. Always use the fluid specified for your transmission.</p>
+                
+                <h2>Follow Manufacturer Maintenance Recommendations</h2>
+                <p>Every truck has specific maintenance requirements. Consult your owner's manual or maintenance schedule for the recommended service intervals for your transmission and clutch. Following these guidelines can help reduce wear, identify developing problems, and extend the service life of these components.</p>
+                
+                <h2>Inspect the Clutch and Check Its Adjustment</h2>
+                <p>Pay attention to changes in clutch pedal feel and operation. A pedal that feels unusually loose, stiff, or different from normal may indicate a problem. Watch for warning signs such as clutch slipping, difficulty shifting, unusual noises, or a burning smell. Have the clutch inspected and adjusted when necessary to help prevent further damage.</p>
+                
+                <h2>Shift Smoothly</h2>
+                <p>Use smooth, controlled gear changes to reduce unnecessary stress on the transmission and clutch. Avoid abrupt shifting, excessive engine revving, and riding the clutch pedal. Good shifting habits can help minimize wear, especially in stop-and-go traffic and other demanding driving conditions.</p>
+                
+                <h2>Avoid Overloading Your Truck</h2>
+                <p>Carrying more weight than your truck is designed to handle puts additional strain on the drivetrain, including the transmission and clutch. Stay within the manufacturer's specified weight limits and make sure your load is properly distributed. Proper loading helps protect your equipment and supports safer operation.</p>
+                
+                <h2>Use the Correct Gear for Driving Conditions</h2>
+                <p>Select the appropriate gear for your speed, load, road conditions, and terrain. When traveling downhill, use the recommended lower gear and engine-braking techniques to help control your speed and reduce reliance on the service brakes. Follow your truck manufacturer's guidance to avoid excessive engine RPM or unnecessary drivetrain strain.</p>
+                
+                <h2>Check for Fluid Leaks</h2>
+                <p>Pay attention to fluid spots beneath your truck and signs of leakage around the transmission and related components. Low fluid levels can lead to inadequate lubrication, overheating, and serious transmission damage. If you notice a leak, have it inspected promptly rather than simply topping off the fluid and continuing to drive.</p>
+                
+                <h2>Take Extra Care When Towing Heavy Loads</h2>
+                <p>Heavy towing places additional demands on your truck's transmission and clutch. Use the correct gear, avoid excessive slipping or overheating, and follow the manufacturer's towing recommendations. Depending on your truck and operating conditions, an auxiliary transmission cooler may be worth considering. Have a qualified technician determine whether one is appropriate for your vehicle.</p>
+                
+                <h2>Keep Up with Preventive Maintenance</h2>
+                <p>Follow a consistent maintenance schedule and have your transmission and clutch inspected by qualified technicians at the recommended intervals. Regular inspections can help identify leaks, worn components, adjustment issues, and other problems before they develop into more expensive repairs.</p>
+                
+                <h2>Know When to Seek Professional Service</h2>
+                <p>Unusual noises, slipping gears, delayed engagement, difficulty shifting, fluid leaks, or changes in clutch operation can all indicate a developing problem. Don't ignore these warning signs. Contact Tacoma Truck Repair Center at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a>. Our technicians can inspect your truck, diagnose transmission or clutch issues, and recommend the appropriate repairs or adjustments.</p>
+                
+                <h2>Conclusion: Keep Your Truck's Transmission and Clutch in Good Condition</h2>
+                <p>Proper transmission and clutch maintenance is essential for dependable truck operation. By checking fluid levels, following manufacturer recommendations, using good shifting habits, and addressing problems early, you can help reduce unnecessary wear and avoid unexpected downtime.</p>
+                <p>When your truck needs professional transmission or clutch service, Tacoma Truck Repair Center is here to help. Call us at <a class="phone" href="tel:<%= tel(phone) %>">+1 <%= phone %></a> to schedule an appointment or discuss your truck repair needs. Keeping your truck reliable and road-ready is our priority.</p>
+            </div>
+        </section>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

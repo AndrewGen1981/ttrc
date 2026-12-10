@@ -1,46 +1,64 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
-    const page = {
-        "path": "/specials/brake-shoes-replacement",
-        "title": "Brake Shoes Replacement Special | Tacoma Truck Repair Center",
-        "description": "Brake Shoes Replacement special offer for trucks at Tacoma Truck Repair Center.",
-        "h1": "Brake Shoes Replacement",
-        "schemaType": "WebPage",
-        "breadcrumbs": [{"name": "Home", "path": "/"}, {"name": "Specials", "path": "/specials"}, {"name": "Brake Shoes Replacement", "path": "/specials/brake-shoes-replacement"}],
-        "css": "/pages/specials-brake-shoes-replacement.css",
-        "noindex": true,
-    }
+    const { path, tools = {} } = locals
+    
+    const { page, spec, $price, $special, $discount } = tools.specialsHeader({
+        path, description: "Brake Shoes Replacement special offer for trucks at Tacoma Truck Repair Center."
+    }) || {}
 %>
+
 <!DOCTYPE html>
 <html lang="en-US">
-<%- include('../../partials/head', { page }) %>
+
+    <%- include('../../partials/head', { page }) %>
+
+    <link rel="stylesheet" href="/pages/__block.css">
+    <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
+
 <body>
     
     <%- include('../../partials/header', { page }) %>
     <%- include('../../partials/breadcrumbs', { page }) %>
+
     <main>
-        <h1>Brake Shoes Replacement</h1>
-        <p><%- tools.picture("/media/specials-brake-shoes-replacement/26755289-1538810322871381-363227934-n", {"alt": "Brake shoes replacement", "sizes": "(min-width: 768px) 720px, 100vw", "eager": true, "className": "media-left", "width": 150}) %> We really appreciate your loyalty to Tacoma Truck Repair Center, and we want to reward your trust with our special promotion!!!</p>
-        <p>Includes all of the following for this special coupon offer:</p>
-        <ul>
-            <li>4 High Grade Brake shoes</li>
-        </ul>
-        <ul>
-            <li>2 Brake kit</li>
-        </ul>
-        <ul>
-            <li>Brake shoes replacement labor for one axle</li>
-        </ul>
-        <ul>
-            <li>Free all around inspections</li>
-        </ul>
-        <dl class="price-list">
-        <div><dt>Special price</dt><dd>$179.00</dd></div>
-        <div><dt>Regular price</dt><dd>$200.00</dd></div>
-        <div><dt>You save</dt><dd>$21</dd></div>
-        </dl>
+
+        <article class="block -header">
+            <div class="inner-block">
+                <h1><%= spec.title %></h1>
+
+                <p>We appreciate your loyalty to Tacoma Truck Repair Center and want to thank you for choosing us with this special offer!</p>
+                <p>This coupon includes:</p>
+
+                <ul class="flex-box">
+                    <li>
+                        <strong>🛑 Four High-Quality Brake Shoes</strong>
+                        <small>Four brake shoes included in the offer.</small>
+                    </li>
+                    <li>
+                        <strong>🔧 Two Brake Kits</strong>
+                        <small>Two brake kits included in the offer.</small>
+                    </li>
+                    <li>
+                        <strong>⚙️ Brake Shoe Replacement</strong>
+                        <small>Labor for replacing brake shoes on one axle.</small>
+                    </li>
+                    <li>
+                        <strong>🔍 Complimentary Inspection</strong>
+                        <small>A comprehensive visual inspection of the truck.</small>
+                    </li>
+                </ul>
+
+                <ul class="flex-box" id="specials">
+                    <li>Special price<b><%= $special %></b></li>
+                    <li>Regular price<s><%= $price %></s></li>
+                    <li>You save<strong><%= $discount %></strong></li>
+                </ul>
+
+            </div>
+        </article>
+
     </main>
+
     <%- include('../../partials/footer') %>
+
 </body>
 </html>

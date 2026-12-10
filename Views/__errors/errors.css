@@ -1,4 +1,6 @@
 main.error {
+    min-height: 65svh;
+    
     display: grid;
     place-items: center;
     place-content: center;

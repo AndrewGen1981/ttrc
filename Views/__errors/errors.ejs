@@ -1,6 +1,4 @@
 <%
-    const { phone, email, address } = locals.configs || {}
-    const tel = (v) => String(v || "").replace(/\D/g, "")
     const page = {
         "path": "/",
         "title": "Truck & Trailer Repair in Tacoma, WA | Tacoma Truck Repair Center",
@@ -29,31 +27,16 @@
         } = locals
 
         const { stack } = error
-
-        const { localDateTime } = locals.tools
     %>
 
     <%- include('../partials/header', { page }) %>
 
     <main class="standard-template error">
-        
         <h1 class="main-title"><%= message %></h1>
-        <h2><strong><%= statusCode %></strong>. <%= statusMeaning %> 🤦‍♂️</h2>
-        <h3>mode: <strong><%= isProduction ? "Production" : "Dev" %></strong>. Already working on it...</h3>
-        <h4><%- localDateTime(new Date, "html") %></h4>
-
-        <% if (stack) { %>
-            <details open>
-                <summary>Error stack</summary>
-                <pre><%= stack %></pre>
-            </details>
-        <% } %>
-        
+        <h2><strong><%= statusCode %></strong>. <%= statusMeaning %></h2>
     </main>
 
-
     <%- include('../partials/footer') %>
-
     
 </body>
 </html>
