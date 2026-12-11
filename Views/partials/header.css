@@ -21,6 +21,7 @@
     --accent-gold: #c38c3a;
     --accent-green: #459b70;
     --accent-blue:  #4b83c5;
+    --accent-teal:  #4ea99f;
 
     --header-color: #161618;
 }
@@ -285,6 +286,8 @@ nav.breadcrumbs {
     padding-block: 1rem;
 
     background-color: var(--header-color);
+    position: relative;
+    z-index: 1;
     
     & svg {
         --s: 20px;        

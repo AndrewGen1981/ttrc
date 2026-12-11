@@ -1,7 +1,8 @@
 .block {
     --bold-color: #64648329;
     --card-color: #64648329;
-    --hover-color: var(--accent-rose);
+    /* --hover-color: var(--accent-rose); */
+    --hover-color: var(--accent-teal);
 
     padding-block: 8rem;
 }
