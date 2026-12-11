@@ -1,3 +1,7 @@
+.hero .hero-titles b {
+    text-shadow: 3px 2px 2px #121212;
+}
+
 .vehicles {
     margin-inline: auto;
     padding-block: 3rem;

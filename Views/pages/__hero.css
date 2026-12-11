@@ -71,7 +71,8 @@
 
     & strong {
         font-size: inherit;
-        color: var(--accent-rose);
+        /* color: var(--accent-rose); */
+        text-shadow: 3px 2px 2px #121212;
     }
 }
 
