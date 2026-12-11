@@ -90,3 +90,14 @@ ul.staff-list li .info p {
     text-align: unset;
     text-wrap: balance;
 }
+
+@media (max-width: 700px) {
+    ul.staff-list li {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    ul.staff-list li .info h4 {
+        justify-content: center;
+    }
+}

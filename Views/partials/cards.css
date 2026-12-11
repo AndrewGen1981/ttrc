@@ -70,3 +70,28 @@ ul.cards li span {
     font-size: 1.55rem;
     text-wrap: balance;
 }
+
+
+@media (pointer: coarse) {
+
+    ul.cards li a {
+        /* 1. Створюємо унікальний таймлайн для кожного li */
+        view-timeline-name: --li-in-view;
+        view-timeline-axis: block;
+
+        /* 2. Прив'язуємо анімацію до скрол-таймлайну */
+        animation-name: hover-effect;
+        animation-timeline: --li-in-view;
+
+        /* 3. Налаштовуємо зону активації (діапазон анімації) */
+        /* Анімація почнеться, коли li зайде на 40% знизу екрана, і закінчиться, коли вийде на 40% зверху */
+        /* animation-range: entry 40% exit 60%; */
+        animation-range: contain 7% contain 87%;
+    }
+
+    @keyframes hover-effect {
+        0%, 100% { border-color: var(--bold-color); }
+        /* Пік анімації — коли li знаходиться по центру екрана */
+        50% { border-color: var(--hover-color); }
+    }
+}

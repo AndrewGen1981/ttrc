@@ -59,3 +59,16 @@
         stroke: #c3b13a;
     }
 }
+
+@media (max-width: 725px) {
+    .block ul.cards li a {
+        padding: 2.5rem;
+        width: 30rem;
+    }
+}
+@media (max-width: 610px) {
+    .block ul.cards li,
+    .block ul.cards li a {
+        width: 100%;
+    }
+}

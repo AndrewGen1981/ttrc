@@ -117,3 +117,9 @@
     --c: #777;
     --c: light-dark(#555, #9b9b9b);
 }
+
+@media (max-width: 850px) {
+    .block {
+        padding-block: 5rem;
+    }
+}
