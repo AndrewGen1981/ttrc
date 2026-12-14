@@ -39,7 +39,11 @@
                     </a>
                 </div>
 
-                <%- tools.picture("/media/why-choose-us", { alt: "", sizes: "(min-width: 768px) 720px, 100vw", eager: true, width: 500}) %>
+                <%- tools.picture("/media/why-choose-us", {
+                    widths: [ 640, 960, 1280 ],
+                    eager: true
+                }) %>
+
             </div>
         </section>
 

@@ -130,11 +130,11 @@
                 <p>Pay attention to the following warning signs:</p>
         
                 <ul class="flex-box">
-                    <li>🔍 Cloudy or discolored DEF fluid</li>
-                    <li>⚠️ Visible dirt, debris, or foreign particles</li>
-                    <li>🧪 Signs of contamination or crystallized deposits</li>
-                    <li>🚨 DEF quality or emissions system warning messages</li>
-                    <li>🔧 Recurring DEF system faults after refilling the tank</li>
+                    <li><i>🔍</i><span>Cloudy or discolored DEF fluid</span></li>
+                    <li><i>⚠️</i><span>Visible dirt, debris, or foreign particles</span></li>
+                    <li><i>🧪</i><span>Signs of contamination or crystallized deposits</span></li>
+                    <li><i>🚨</i><span>DEF quality or emissions system warning messages</span></li>
+                    <li><i>🔧</i><span>Recurring DEF system faults after refilling the tank</span></li>
                 </ul>
         
                 <p>If you suspect your DEF has been contaminated, do not use it. Have the fluid and system inspected before continuing operation.</p>                
@@ -148,10 +148,10 @@
                 <p>DEF consumption varies depending on the truck, engine, operating conditions, and fuel consumption. As a general guideline, many diesel trucks use approximately one gallon of DEF for every 300–500 miles, although actual consumption can differ significantly.</p>
 
                 <ul class="flex-box">
-                    <li>⛽ Monitor your DEF level regularly.</li>
-                    <li>📊 Pay attention to dashboard warnings and fluid level indicators.</li>
-                    <li>🛢️ Keep an appropriate supply of DEF available for your operation.</li>
-                    <li>⚠️ Never allow your DEF tank to run completely empty.</li>
+                    <li><i>⛽</i><span>Monitor your DEF level regularly</span></li>
+                    <li><i>📊</i><span>Pay attention to dashboard warnings and fluid level indicators</span></li>
+                    <li><i>🛢️</i><span>Keep an appropriate supply of DEF available for your operation</span></li>
+                    <li><i>⚠️</i><span>Never allow your DEF tank to run completely empty</span></li>
                 </ul>
             </div>
         </section>
@@ -168,19 +168,19 @@
         <%
             const problems = [
                 {
-                    label: "🧪 Incorrect Urea Concentration",
+                    label: "<i>🧪</i><span>Incorrect Urea Concentration</span>",
                     text: "Diluted or improperly mixed DEF can reduce the effectiveness of the SCR system and trigger emissions-related faults."
                 },{
-                    label: "🛢️ Dirt and Contamination",
+                    label: "<i>🛢️</i><span>Dirt and Contamination</span>",
                     text: "Foreign particles, debris, or other contaminants can interfere with DEF pumps, injectors, and fluid delivery components."
                 },{
-                    label: "❄️ DEF Crystallization",
+                    label: "<i>❄️</i><span>DEF Crystallization</span>",
                     text: "Excessive deposits can develop around injectors and fluid lines, potentially restricting proper DEF flow. Damaged components or improper fluid handling can contribute to recurring problems."
                 },{
-                    label: "🥶 Cold Weather Issues",
+                    label: "<i>🥶</i><span>Cold Weather Issues</span>",
                     text: "DEF freezes at approximately 12°F (-11°C). A properly functioning heating system is essential for reliable operation in freezing temperatures. Never add unauthorized additives to thaw or modify DEF."
                 },{
-                    label: "🔌 Electrical and Sensor Faults",
+                    label: "<i>🔌</i><span>Electrical and Sensor Faults</span>",
                     text: "Damaged wiring, faulty sensors, and electrical connection problems can cause warning lights and emissions system malfunctions."
                 }
             ]
@@ -189,38 +189,38 @@
         <section class="block">
             <div class="inner-block">
                 <h2>Common <b>DEF System Problems</b></h2>
-        
                 <p>DEF systems can experience several issues that affect emissions control and overall vehicle performance. Some of the most common causes include:</p>
-                <p>🛠️</p>
         
-                <% for (const pr of problems) { %>
-                    <figure>
-                        <ul class="flex-box"><li><%= pr.label %></li></ul>
-                        <figcaption><%- pr.text %></figcaption>
-                    </figure>
-                <% } %>
+                <ul class="flex-box" style="--h:15.3rem">
+                    <% for (const pr of problems) { %>
+                        <li>
+                            <%- pr.label %>
+                            <small><%= pr.text %></small>
+                        </li>
+                    <% } %>
+                </ul>
             </div>
         </section>
 
         <%
             const methods = [
                 {
-                    label: "🌡️ Store DEF Properly",
-                    text: "Keep DEF containers sealed and protected from direct sunlight and excessive heat. Follow the manufacturer's recommended storage temperature and shelf-life guidelines."
+                    label: "<i>🌡️</i><span>Store DEF Properly</span>",
+                    text: "Store DEF in sealed containers away from direct sunlight and heat. Follow the manufacturer's storage and shelf-life guidelines."
                 },{
-                    label: "🧴 Use Quality DEF",
+                    label: "<i>🧴</i><span>Use Quality DEF</span>",
                     text: "Always purchase fluid that meets the ISO 22241 quality standard from reputable suppliers."
                 },{
-                    label: "🚫 Avoid Contamination",
+                    label: "<i>🚫</i><span>Avoid Contamination</span>",
                     text: "Keep DEF containers, funnels, and filling equipment clean. Never mix DEF with fuel, water, or other fluids."
                 },{
-                    label: "❄️ Prepare for Cold Weather",
+                    label: "<i>❄️</i><span>Prepare for Cold Weather</span>",
                     text: "Make sure the DEF tank heating system and related components are operating correctly."
                 },{
-                    label: "📋 Follow Maintenance Recommendations",
+                    label: "<i>📋</i><span>Follow Maintenance Recommendations</span>",
                     text: "Inspect your DEF system and replace filters according to the manufacturer's service schedule."
                 },{
-                    label: "🔧 Address Warning Messages Promptly",
+                    label: "<i>🔧</i><span>Address Warning Messages Promptly</span>",
                     text: "Have recurring DEF and emissions system warnings diagnosed before they lead to more serious problems."
                 }
             ]
@@ -229,17 +229,16 @@
         <section class="block -bold">
             <div class="inner-block">
                 <h2>How to Prevent <b>DEF System Problems</b></h2>
-
                 <p>Proper DEF handling and regular maintenance can help prevent contamination, reduce system problems, and extend the service life of emissions control components.</p>
-                <p>🚨</p>
 
-                <% for (const m of methods) { %>
-                    <figure>
-                        <ul class="flex-box"><li><%= m.label %></li></ul>
-                        <figcaption><%- m.text %></figcaption>
-                    </figure>
-                <% } %>
-
+                <ul class="flex-box" style="--h:13.3rem">
+                    <% for (const m of methods) { %>
+                        <li>
+                            <%- m.label %>
+                            <small><%= m.text %></small>
+                        </li>
+                    <% } %>
+                </ul>
             </div>
         </section>
 
@@ -255,16 +254,16 @@
         <%
             const adv = [
                 {
-                    label: "📦 Quality Parts",
-                    text: "We help identify and supply suitable DEF system components and replacement parts for your equipment."
+                    label: "<i>📦</i><span>Quality Parts</span>",
+                    text: "We help identify and supply suitable DEF system components and replacement parts."
                 },{
-                    label: "🔧 Experienced Technicians",
+                    label: "<i>🔧</i><span>Experienced Technicians</span>",
                     text: "Our team has the technical knowledge to diagnose and service diesel emissions systems."
                 },{
-                    label: "💻 Technical Diagnostics",
+                    label: "<i>💻</i><span>Technical Diagnostics</span>",
                     text: "We use diagnostic equipment to identify system faults and help determine the appropriate repairs."
                 },{
-                    label: "🛠️ Preventive Maintenance",
+                    label: "<i>🛠️</i><span>Preventive Maintenance</span>",
                     text: "We provide routine DEF system inspections and maintenance to help prevent unexpected breakdowns."
                 }
             ]
@@ -273,35 +272,35 @@
         <section class="block -bold">
             <div class="inner-block">
                 <h2>Professional <b>DEF System Repair by Qualified Technicians</b></h2>
-
                 <p>At Tacoma Truck Repair Center, we understand that vehicle downtime affects your schedules, fleet productivity, and operating costs. That's why we focus on efficient diagnostics, dependable repairs, and customer-focused service.</p>
-                <p>👨‍🔧</p>
 
-                <% for (const a of adv) { %>
-                    <figure>
-                        <ul class="flex-box"><li><%= a.label %></li></ul>
-                        <figcaption><%- a.text %></figcaption>
-                    </figure>
-                <% } %>
+                <ul class="flex-box">
+                    <% for (const a of adv) { %>
+                        <li>
+                            <%- a.label %>
+                            <small><%= a.text %></small>
+                        </li>
+                    <% } %>
+                </ul>
             </div>
         </section>
 
         <%
             const cln = [
                 {
-                    label: "💰 Reduce Repair Costs",
+                    label: "<i>💰</i><span>Reduce Repair Costs</span>",
                     text: "Professional cleaning can help extend filter service life and avoid unnecessary replacement expenses."
                 },{
-                    label: "⚙️ Maintain Engine Performance",
+                    label: "<i>⚙️</i><span>Maintain Engine Performance</span>",
                     text: "Proper DPF flow helps the exhaust aftertreatment system operate as designed."
                 },{
-                    label: "🚛 Reduce Vehicle Downtime",
+                    label: "<i>🚛</i><span>Reduce Vehicle Downtime</span>",
                     text: "Timely filter maintenance helps prevent avoidable interruptions to your fleet operations."
                 },{
-                    label: "♻️ Support Emissions Compliance",
+                    label: "<i>♻️</i><span>Support Emissions Compliance</span>",
                     text: "A properly maintained DPF helps control diesel particulate emissions."
                 },{
-                    label: "📈 Protect Equipment Value",
+                    label: "<i>📈</i><span>Protect Equipment Value</span>",
                     text: "Regular emissions system maintenance contributes to the overall condition and service life of your truck."
                 }
             ]
@@ -313,18 +312,17 @@
 
                 <p>The Diesel Particulate Filter (DPF) captures soot and particulate matter from diesel engine exhaust. Over time, accumulated soot and ash can restrict exhaust flow and affect engine performance. Regular DPF maintenance and professional cleaning help maintain proper exhaust flow and reliable vehicle operation.</p>
                 <p>Our technicians provide diesel particulate filter cleaning services to help restore filter performance and reduce the need for premature replacement. Regular DPF maintenance can offer several benefits:</p>
-                <p>🧹</p>
 
-                <% for (const a of cln) { %>
-                    <figure>
-                        <ul class="flex-box"><li><%= a.label %></li></ul>
-                        <figcaption><%- a.text %></figcaption>
-                    </figure>
-                <% } %>
+                <ul class="flex-box">
+                    <% for (const c of cln) { %>
+                        <li>
+                            <%- c.label %>
+                            <small><%= c.text %></small>
+                        </li>
+                    <% } %>
+                </ul>
 
-                <p>🧼</p>
                 <p>Whether you need DEF system diagnostics, filter replacement, emissions system repairs, or professional DPF cleaning in Tacoma, Tacoma Truck Repair Center is ready to help. Our experienced team provides dependable service and practical solutions to keep your diesel trucks operating efficiently throughout the Greater Seattle area.</p>
-
             </div>
         </section>
 

@@ -90,14 +90,16 @@
     text-transform: capitalize !important;
     text-wrap: balance;
 
-    color: var(--c1) !important;
-
     background-color: var(--bg);
     border: 2px solid var(--c);
     border-radius: 1rem;
 
     corner-shape: notch;
-    box-shadow: 0 4px 10px var(--bg); 
+    box-shadow: 0 4px 10px var(--bg);
+
+    & svg {
+        color: var(--c1);
+    }
 }
 
 .neon.-rose {

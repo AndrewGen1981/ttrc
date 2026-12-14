@@ -30,17 +30,17 @@
         <section class="block -bold">
             <div class="inner-block">
                 <h2>This <b>coupon includes</b> parts & installation.</h2>
-                <ul class="flex-box -big">
+                <ul class="flex-box" style="--h:5lh">
                     <li>
-                        <b>🔋 Four Volvo Batteries</b>
+                        <i>🔋</i><span>Four Volvo Batteries</span>
                         <small>Four batteries rated at 1,140 CCA at 32°F.</small>
                     </li>
                     <li>
-                        <b>🛡️ One-Year Warranty</b>
+                        <i>🛡️</i><span>One-Year Warranty</span>
                         <small>One-year warranty on the batteries.</small>
                     </li>
                     <li>
-                        <b>🔧 Free Installation</b>
+                        <i>🔧</i><span>Free Installation</span>
                         <small>Professional installation of all four batteries in your truck at no additional labor charge.</small>
                     </li>
                 </ul>
@@ -49,7 +49,7 @@
 
         <section class="block">
             <div class="inner-block">
-                <ul class="flex-box" id="specials">
+                <ul class="flex-box -big" id="specials">
                     <li>Special price<b><%= $special %></b></li>
                     <li>Regular price<s><%= $price %></s></li>
                     <li>You save<strong><%= $discount %></strong></li>

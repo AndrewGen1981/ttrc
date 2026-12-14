@@ -7,11 +7,10 @@ ul.flex-box.-big li {
 }
 
 ul.flex-box#specials li {
-    min-width: 25rem;
-
     font-size: 2.2rem;
     text-transform: uppercase;
 
+    grid-template-columns: 12ch 1fr;
     gap: 5px;
 
     & :is(b, s, strong) {
@@ -21,7 +20,7 @@ ul.flex-box#specials li {
     & s {
         color: #7f7f7f;
         text-decoration-thickness: 2px;
-        text-decoration-color: var(--accent-red);
+        text-decoration-color: var(--accent-rose);
     }
     & strong {
         color: var(--accent-green);

@@ -52,40 +52,6 @@
                 <span>24 hours, Mon-Sun</span>
             </dd>
         </dl>
-        <dl>
-            <dt><svg><use href="/__header.svg#phone"></use></svg></dt>
-            <dd>
-                <strong>Call Us</strong>
-                <a href="tel:<%= String(phone).replace(/\D/g, '') %>"><%= phone %></a>
-            </dd>
-        </dl>
-        <% if (instagram) { %>
-            <dl>
-                <!-- <dt><svg><use href="/__header.svg#camera"></use></svg></dt> -->
-                <dd>
-                    <strong>Explore Us</strong>
-                    <a href="<%= instagram %>" rel="me noopener noreferrer" target="_blank">Instagram</a>
-                </dd>
-            </dl>
-        <% } %>
-        <% if (facebook) { %>
-            <dl>
-                <!-- <dt><svg><use href="/__header.svg#heart"></use></svg></dt> -->
-                <dd>
-                    <strong>Follow Us</strong>
-                    <a href="<%= facebook %>" rel="me noopener noreferrer" target="_blank">Facebook</a>
-                </dd>
-            </dl>
-        <% } %>
-        <% if (tiktok) { %>
-            <dl>
-                <!-- <dt><svg><use href="/__header.svg#eighth-note"></use></svg></dt> -->
-                <dd>
-                    <strong>Catch Us</strong>
-                    <a href="<%= tiktok %>" rel="me noopener noreferrer" target="_blank">TikTok</a>
-                </dd>
-            </dl>
-        <% } %>
 
         <select name="lightDark" id="lightDark">
             <option value="system" selected>🌒 System</option>
@@ -99,7 +65,7 @@
 
     <div class="header-line -bottom">
         <a class="logo" href="/" aria-label="Tacoma Truck Repair Center — home">
-            <img src="/favicons/source/logo-gold.png" width="37" height="37" alt="Tacoma Truck Repair Center" />
+            <!-- <img src="/favicons/source/logo-gold.png" width="37" height="37" alt="Tacoma Truck Repair Center" /> -->
             <span>TacomaTruck.Repair</span>
         </a>
         <nav id="primary-nav" aria-label="Primary">

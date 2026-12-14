@@ -8,54 +8,59 @@ ul.flex-box {
     justify-content: center;
     flex-wrap: wrap;
     flex-wrap: balance;
-    gap: 1rem;
+
+    gap: 1.85rem 2.7rem;
 }
 
 ul.flex-box li {
-    padding: 5px 1.5rem;
+    width: 100%;
+    max-width: 40rem;
 
-    --c: hsl(random(auto, 0deg, 360deg, 45deg) 70% 50%);
-    --c1: hsla(from var(--c) h s l / 0.5);
+    min-height: var(--h, 7.3rem);   /* для ejs */
+
+    padding: 1rem 1.5rem;
 
     display: grid;
-    place-items: center;
-    gap: 1rem;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    gap: 1rem 1.5rem;
 
-    text-wrap: balance;
-    text-align: center;
+    border: 1px solid #77777724;
+    border-radius: 1rem;
 
-    border: 2px solid var(--accent-rose);
-    border-color: var(--c1);
-    border-radius: 10rem;
-
-    transition: border-color 0.25s;
+    background-color: #7777770f;
 
     user-select: none;
 
-    &:is(:hover, :focus-visible) {
-        border-color: var(--c);
+    & i {
+        --s: 29px;
+
+        width: var(--s);
+        min-width: var(--s);
+        height: var(--s);
+        min-height: var(--s);
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        font-style: normal;
+
+        background-color: #77777724;
+        border-radius: 3px;
+    }
+    & span {
+        text-wrap: balance;
+    }
+    & small {
+        grid-column: span 2;
+
+        font-size: 1.5rem;
+        text-wrap: pretty;
+        opacity: 0.5;
     }
 }
 
-ul.flex-box li:has(ol) {
-    max-width: unset;
-    padding: 1.3rem 3rem;
-    
-    background-color: var(--header-color);
-    color: #fff;
-}
-ul.flex-box li ol {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 7px;
-}
-
-ul.flex-box li small {
-    max-width: 47ch;
-    font-size: 1.15rem;
-    opacity: 0.8;
-
-    margin-bottom: 7px;
+ul.flex-box li:has(small) {
+    place-content: start;
 }

@@ -22,12 +22,14 @@
             {
                 "label": "Community Involvement",
                 "href": "/our-community",
-                "icon": "handshake"
+                "icon": "handshake",
+                "inactive": true
             },
             {
                 "label": "Business Hours",
                 "href": "/our-hours",
-                "icon": "clock"
+                "icon": "clock",
+                "inactive": true
             }
         ]
     }, {
