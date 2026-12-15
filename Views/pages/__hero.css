@@ -1,27 +1,35 @@
 .hero {
+    min-height: 60svh;
     background-color: var(--header-color);
+
+    margin-bottom: 7rem;
 
     position: relative;
     isolation: isolate;
 }
 
 .hero::after {
+    --c1: transparent;
+    --c2: #121212;
+
     content: "";
     
     position: absolute;
     inset-inline: 0; bottom: 0;
-    height: clamp(96px, 17vw, 232px);
-    
-    background: var(--main-color);
 
-    -webkit-mask: url("/hero-tiles.svg") center bottom / 100% 100% no-repeat;
-    mask: url("/hero-tiles.svg") center bottom / 100% 100% no-repeat;
+    height: 30%;
+    
+    background:
+        url("/favicons/source/logo.svg"),
+        linear-gradient( to bottom, var(--c1) 5%, var(--c2));
+
+    background-size: 223px, 100%;
+    background-repeat: no-repeat;
+    background-position: right 8% bottom 2rem, 100%;
     
     pointer-events: none;
     z-index: 1;
 }
-
-@supports not (mask: url(x)) { .hero::after { display: none; } }
 
 
 .hero .image-box {
@@ -31,7 +39,7 @@
     max-width: var(--max-width);
 
     position: relative;
-    isolation: isolate;
+    /* isolation: isolate; */
 }
 
 .hero .image-box::after {
@@ -59,10 +67,8 @@
     align-content: center;
     gap: 4rem;
 
-    translate: 0 calc(-0.25 * clamp(96px, 17vw, 232px));
-
     color: #cfcfcf;
-    z-index: 1;
+    z-index: 2;
 }
 
 .hero .hero-titles h1 {
@@ -71,7 +77,6 @@
 
     & strong {
         font-size: inherit;
-        /* color: var(--accent-rose); */
         text-shadow: 3px 2px 2px #121212;
     }
 }
@@ -81,9 +86,7 @@
 
     font-size: 1.6rem;
     line-height: 1.7;
-    /* text-align: justify; */
     text-wrap: balance;
-    /* color: #ccc; */
 }
 
 .hero .hero-titles b {
@@ -97,7 +100,7 @@
     width: 100%;
 
     display: block;
-    border-radius: 5px;
+    border-radius: 5px 5px 0 0;
 
     object-fit: contain;
     object-position: center;

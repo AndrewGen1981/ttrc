@@ -384,8 +384,13 @@ svg:has(use) {
     }
 }
 @media (max-width: 800px) {
+    .hero::after {
+        --c1: #00000052;
+
+        height: 100%;
+    }
     .hero .image-box {
-        min-height: 75vh;
+        min-height: 60svh;
     }
     .hero .hero-titles {
         padding: 3rem 4rem;
@@ -393,8 +398,17 @@ svg:has(use) {
 }
 @media (max-width: 750px) {
     header #primary-nav > ul {
-        /* flex-direction: ; */
         justify-content: center;
-        /* flex-wrap: balance; */
+    }
+    .hero .hero-titles h1 {
+        font-size: 4rem;
+    }
+}
+@media (max-width: 630px) {
+    header .logo {
+        display: none;
+    }
+    h2 {
+        margin-inline: 1rem;
     }
 }

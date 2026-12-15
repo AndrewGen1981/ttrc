@@ -1,7 +1,7 @@
 <script>
     // Скрипт у head виконується миттєво, блокуючи рендеринг на частку мілісекунди.
     // Завдяки цьому браузер ОДРАЗУ дізнається, яку тему застосовувати, і блику не буде.
-    const savedTheme = localStorage.getItem("APP-LIGHTDARK-KEY") || "system"
+    const savedTheme = localStorage.getItem("APP-LIGHTDARK-KEY") || "dark"
     document.documentElement.setAttribute("data-theme", savedTheme)
 </script>
 
@@ -10,8 +10,8 @@
     const navItems = locals.nav || []
     const current = (locals.page || {}).path
     
-    const { phone = "", social = {} } = locals.configs || {}
-    const { instagram, facebook, tiktok } = social
+    //const { phone = "", social = {} } = locals.configs || {}
+    //const { instagram, facebook, tiktok } = social
     
     const e = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;")
     const isActive = (it) => it.href === current || (it.children || []).some(isActive)
@@ -54,9 +54,9 @@
         </dl>
 
         <select name="lightDark" id="lightDark">
-            <option value="system" selected>🌒 System</option>
+            <option value="system">🌒 System</option>
             <option value="light">☀️ Light</option>
-            <option value="dark">🌑 Dark</option>
+            <option value="dark" selected>🌑 Dark</option>
         </select>
 
     </div>
