@@ -400,6 +400,13 @@ svg:has(use) {
     header #primary-nav > ul {
         justify-content: center;
     }
+    .hero {
+        min-height: 65svh;
+        margin-bottom: 0rem;
+    }
+    .hero::after {
+        background-position: right 8% bottom 0rem, 100%;
+    }
     .hero .hero-titles h1 {
         font-size: 4rem;
     }
