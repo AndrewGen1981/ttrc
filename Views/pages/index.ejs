@@ -40,7 +40,13 @@
                     widths: [ 640, 960, 1280, 1344 ],
                     eager: true
                 }) %>
-                
+
+                <div class="video-box">
+                    <video id="video" src="/media/index/index.mp4" muted="1" loop="1" ></video>    
+                    <button type="button" id="play">
+                        <svg><use href="/__assets.svg#circle-play"></use></svg>
+                    </button>
+                </div>
             </div>
         </section>
 
@@ -147,6 +153,8 @@
     </main>
 
     <%- include('../partials/footer') %>
+
+    <script src="/pages/index.js" defer></script>
 
 </body>
 </html>

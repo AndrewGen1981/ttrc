@@ -1,9 +1,68 @@
 .hero .hero-titles h1 {
+    max-width: 33ch;
     text-wrap: balance;
 }
 .hero .hero-titles b {
     text-shadow: 3px 2px 2px #121212;
 }
+
+
+/* Video box */
+.video-box {
+    padding: 6px;
+
+    position: absolute;
+    top: 0; right: 0;
+
+    display: grid;
+    place-content: center;
+    transform: translateX(1.2rem);
+
+    background-color: #121212ab;
+    border-radius: 1rem;
+
+    isolation: isolate;
+    z-index: 2;
+
+    & #video {
+        width: 250px;
+        aspect-ratio: 360 / 640;
+        border-radius: 5px;
+    }
+
+    & button#play {
+        position: absolute;
+        top: 50%; left: 50%;
+        width: 5rem; height: 5rem;
+
+        transform: translate(-50%, -50%);
+        
+        border-radius: 50%;
+        transition: opacity 0.25s;
+
+        z-index: 1;
+
+        & svg {
+            --s: 4.85rem;
+
+            rotate: 0deg;
+            transform-origin: center;
+        }
+    }
+}
+
+
+.video-box:not(:is(:hover, :focus-visible)):has(#video[data-status="true"]) button#play {
+    opacity: 0.35;
+}
+.video-box:has(#video[data-status="true"]) button#play svg {
+    animation: rotating 10s infinite alternate;
+}
+
+@keyframes rotating {
+    to { rotate: 360deg; }
+}
+
 
 .vehicles {
     margin-inline: auto;
@@ -57,4 +116,39 @@
     display: block;
     object-fit: contain;
     object-position: center;
+}
+
+
+@media (max-width: 1100px) {
+    .hero .hero-titles {
+        align-content: start !important;
+    }
+    .video-box {
+        width: 100%;
+        background-color: transparent;
+        position: relative;
+    }
+    .video-box #video {
+        width: min(360px, 100%);
+    }
+}
+@media (max-width: 850px) {
+    .video-box {
+        margin-block: 10rem;
+    }
+}
+@media (max-width: 650px) {
+    .video-box {
+        margin-top: 15rem;
+    }
+}
+@media (max-width: 600px) {
+    .video-box {
+        margin-top: 23rem;
+    }
+}
+@media (max-width: 500px) {
+    .video-box {
+        margin-top: 35rem;
+    }
 }
