@@ -35,6 +35,7 @@
 
     <%- include('../partials/head', { page }) %>
 
+    <link rel="stylesheet" href="/pages/__hero.css">
     <link rel="stylesheet" href="/pages/__block.css">
 
 <body>
@@ -43,6 +44,25 @@
     <%- include('../partials/breadcrumbs', { page }) %>
 
     <main>
+
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Know Before You Go</h1>
+                    <p>Explore our repair rates, roadside service pricing, DPF cleaning costs, and current specials to find the right service for your truck and budget.</p>
+
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__assets.svg#chevron-right"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/rates", {
+                    widths: [ 640, 960, 1280, 1344 ],
+                    alt: "Our Staff",
+                    eager: true
+                }) %>
+            </div>
+        </section>
         
         <section class="block -header">
             <div class="inner-block">

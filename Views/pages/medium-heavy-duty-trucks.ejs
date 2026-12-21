@@ -41,7 +41,11 @@
                     </a>
                 </div>
 
-                <%- tools.picture("/media/medium-heavy-duty-trucks", { eager: true }) %>
+                <%- tools.picture("/media/medium-heavy-duty-trucks", {
+                    widths: [ 640, 960, 1280, 1344 ],
+                    eager: true
+                }) %>
+                
             </div>
         </section>
 

@@ -20,7 +20,7 @@
 
     <%- include('../partials/head', { page }) %>
 
-    <!-- <link rel="stylesheet" href="/pages/__hero.css"> -->
+    <link rel="stylesheet" href="/pages/__hero.css">
     <link rel="stylesheet" href="/pages/__block.css">
     <link rel="stylesheet" href="/pages/__flex-box-wrap.css">
 
@@ -31,11 +31,27 @@
 
     <main>
 
+        <section class="hero">
+            <div class="image-box">
+                <div class="hero-titles">
+                    <h1>Fleet <b>Preventive</b> Maintenance</h1>
+                    <p>Every fleet needs regular preventive maintenance to ensure safe, efficient, and reliable operation while extending the service life of its vehicles and equipment. Tacoma Truck Repair Center offers comprehensive fleet preventive maintenance programs throughout the Greater Seattle area, helping you minimize unexpected breakdowns, reduce downtime, and keep your vehicles on the road.</p>
+
+                    <a href="/appointment" class="cta-button">Request Service
+                        <svg><use href="/__header.svg#wrench"></use></svg>
+                    </a>
+                </div>
+
+                <%- tools.picture("/media/autos-light-trucks", {
+                    widths: [ 640, 960, 1280, 1344 ],
+                    eager: true
+                }) %>
+                
+            </div>
+        </section>
+
         <article class="block">
             <div class="inner-block">
-                <h1>Fleet <b>Preventive</b> Maintenance</h1>
-
-                <p>Every fleet needs regular preventive maintenance to ensure safe, efficient, and reliable operation while extending the service life of its vehicles and equipment. Tacoma Truck Repair Center offers comprehensive fleet preventive maintenance programs throughout the Greater Seattle area, helping you minimize unexpected breakdowns, reduce downtime, and keep your vehicles on the road.</p>
                 <p>Our Preventive Maintenance Program covers the following key components and systems:</p>
 
                 <ul class="flex-box">

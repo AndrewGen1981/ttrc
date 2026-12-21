@@ -12,6 +12,9 @@
     --c1: transparent;
     --c2: #121212;
 
+    --posX: max(0px, calc((100vw - var(--max-width)) / 2));
+    --posY: 2rem;
+
     content: "";
     
     position: absolute;
@@ -25,7 +28,7 @@
 
     background-size: 223px, 100%;
     background-repeat: no-repeat;
-    background-position: right 8% bottom 2rem, 100%;
+    background-position: right var(--posX) bottom var(--posY), 100%;
     
     pointer-events: none;
     z-index: 1;

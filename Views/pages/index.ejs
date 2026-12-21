@@ -36,7 +36,11 @@
                     </a>
                 </div>
 
-                <%- tools.picture("/media/index", { eager: true }) %>
+                <%- tools.picture("/media/index", {
+                    widths: [ 640, 960, 1280, 1344 ],
+                    eager: true
+                }) %>
+                
             </div>
         </section>
 

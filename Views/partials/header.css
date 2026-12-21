@@ -402,10 +402,11 @@ svg:has(use) {
     }
     .hero {
         min-height: 65svh;
-        margin-bottom: 0rem;
+        margin-bottom: 5rem;
     }
     .hero::after {
-        background-position: right 8% bottom 0rem, 100%;
+        --posX: 5%;
+        --posY: 0.5rem;
     }
     .hero .hero-titles h1 {
         font-size: 4rem;
