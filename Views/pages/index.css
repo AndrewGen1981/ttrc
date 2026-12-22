@@ -8,6 +8,7 @@
 
 
 /* Video box */
+
 .video-box {
     padding: 6px;
 
@@ -23,32 +24,62 @@
 
     isolation: isolate;
     z-index: 2;
+}
 
-    & #video {
-        width: 250px;
-        aspect-ratio: 360 / 640;
-        border-radius: 5px;
+.video-box #video {
+    width: 250px;
+    aspect-ratio: 360 / 640;
+    border-radius: 5px;
+}
+
+.video-box .controls {
+    position: absolute;
+    top: 50%; left: 0;
+    
+    transform: translate(-35%, -50%);
+
+    display: grid;
+    gap: 1px;
+    
+    isolation: isolate;
+    z-index: 1;
+}
+
+.video-box .controls :is(button, [role="button"]) {
+    --size: 5rem;
+
+    width: var(--size);
+    min-width: var(--size);
+    height: var(--size);
+    min-height: var(--size);
+
+    display: grid;
+    place-items: center;
+    background-color: #34343b;
+    color: #fff;
+    
+    border-radius: 50%;
+
+    transition:
+        opacity 0.25s,
+        border 0.25s;
+
+    cursor: pointer;
+
+    &:is(:hover, :focus-visible) {
+        border-color: var(--accent-rose);
     }
+}
 
-    & button#play {
-        position: absolute;
-        top: 50%; left: 50%;
-        width: 5rem; height: 5rem;
+.video-box .controls button#play svg {
+    --s: 4.85rem;
 
-        transform: translate(-50%, -50%);
-        
-        border-radius: 50%;
-        transition: opacity 0.25s;
+    rotate: 0deg;
+    transform-origin: center;
+}
 
-        z-index: 1;
-
-        & svg {
-            --s: 4.85rem;
-
-            rotate: 0deg;
-            transform-origin: center;
-        }
-    }
+.video-box .controls [role="button"] {
+    border: 4px solid #fff;
 }
 
 

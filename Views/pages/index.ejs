@@ -1,6 +1,7 @@
 <%
-    const { phone, email, address } = locals.configs || {}
+    const { phone, email, address, social } = locals.configs || {}
     const tel = (v) => String(v || "").replace(/\D/g, "")
+
     const page = {
         "path": "/",
         "title": "Truck & Trailer Repair in Tacoma, WA | Tacoma Truck Repair Center",
@@ -42,10 +43,18 @@
                 }) %>
 
                 <div class="video-box">
-                    <video id="video" src="/media/index/index.mp4" muted="1" loop="1" ></video>    
-                    <button type="button" id="play">
-                        <svg><use href="/__assets.svg#circle-play"></use></svg>
-                    </button>
+                    <video id="video" src="/media/index/index.mp4" muted="1" loop="1" ></video>
+                    <div class="controls">
+                        <button type="button" id="play">
+                            <svg><use href="/__assets.svg#circle-play"></use></svg>
+                        </button>
+                        <a href="<%= social.tiktok %>" role="button" target="_blank">
+                            <svg><use href="/__assets.svg#chevrons-right"></use></svg>                            
+                        </a>
+                        <a href="tel:+1<%= tel(phone) %>" role="button">
+                            <svg><use href="/__header.svg#phone"></use></svg>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>

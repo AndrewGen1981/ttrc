@@ -30,8 +30,7 @@
         <article class="hero">
             <div class="image-box">
                 <div class="hero-titles">
-                    <h1>24-Hour Truck Roadside Assistance in Tacoma</h1>
-
+                    <h1>24-Hour Truck <strong>Roadside Assistance</strong> in Tacoma</h1>
                     <p>Truck breakdowns can happen anytime, even when your vehicle is regularly maintained and considered reliable. Flat tires, fuel system problems, electrical failures, and engine issues are just some of the reasons a truck may become stranded on the road. Breakdowns can disrupt deliveries, delay schedules, put drivers at risk, and even lead to cargo damage.</p>
                     
                     <a href="/appointment" class="cta-button">Request Service
@@ -39,7 +38,10 @@
                     </a>
                 </div>
 
-                <%- tools.picture("/media/24-hour-truck-service", { eager: true }) %>
+                <%- tools.picture("/media/24-hour-truck-service", {
+                    widths: [ 640, 960, 1280, 1344 ],
+                    eager: true
+                }) %>
 
             </div>
         </article>
