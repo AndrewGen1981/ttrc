@@ -55,7 +55,8 @@
 
     background: linear-gradient(
         to right,
-        #000000db,
+        /* #000000db, */
+        #12121296,
         #00000047
     );
 
