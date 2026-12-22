@@ -43,7 +43,14 @@
                 }) %>
 
                 <div class="video-box">
-                    <video id="video" src="/media/index/index.mp4" muted="1" loop="1" ></video>
+
+                    <video src="/media/index/index.mp4"
+                        id="video"
+                        muted="1" loop="1"
+                        poster="/video-placeholder.webp"
+                        preload="none"
+                    ></video>
+
                     <div class="controls">
                         <button type="button" id="play">
                             <svg><use href="/__assets.svg#circle-play"></use></svg>

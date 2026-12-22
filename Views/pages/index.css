@@ -155,7 +155,9 @@
         align-content: start !important;
     }
     .video-box {
-        width: 100%;
+        width: min(360px, 100%);
+        margin-inline: auto;
+
         background-color: transparent;
         position: relative;
     }
