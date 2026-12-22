@@ -70,7 +70,7 @@
 
     display: grid;
     align-content: center;
-    gap: 4rem;
+    gap: 3.3rem;
 
     color: #cfcfcf;
     z-index: 2;
@@ -91,11 +91,15 @@
 }
 
 .hero .hero-titles p {
+    padding: 3px 7px;
     max-width: 80ch;
 
     font-size: 1.6rem;
     line-height: 1.7;
     text-wrap: balance;
+
+    background-color: #1616188a;
+    border-radius: 5px;
 }
 
 .hero .hero-titles b {
