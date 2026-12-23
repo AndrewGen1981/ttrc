@@ -112,27 +112,6 @@ header .header-line :is(dl, a[role="button"]) {
     gap: 7px;
 }
 
-header .header-line #ctaCall {
-    --size: 36px;
-
-    width: var(--size);
-    min-width: var(--size);
-    height: var(--size);
-    min-height: var(--size);
-
-    justify-content: center;
-
-    border: 3px solid #fff;
-    border-radius: 50%;
-
-    &:is(:hover, :focus-visible) {
-        border-color: var(--accent-rose);
-        & svg {
-            stroke: #fff;
-        }
-    }
-}
-
 header .header-line dd strong {
     display: block;
     color: #777;
@@ -144,6 +123,71 @@ header .header-line dd :not(strong){
 header .header-line svg {
     --s: 20px;
     stroke: var(--accent-red);
+}
+
+header .header-line #ctaCall {
+    padding: 0.7rem 1.2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+
+    background-color: #202124;
+
+    font-size: 1.2rem;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+
+    color: #f5f5f5;
+
+    border: 1.5px solid #a74650;
+    border-radius: 1rem;
+
+    box-shadow:
+        0 0 8px #ff415540,
+        0 0 20px #ff415526,
+        inset 0 0 6px #ff41551f;
+
+    transition: box-shadow 0.25s, border-color 0.25s;
+
+    & > svg {
+        --s: 19px;
+
+        fill: #e65464;
+        filter: drop-shadow(0 0 5px #ff415580);
+    }
+
+    & .wh {
+        padding: 2px 6px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #e65464;
+
+        background-color: var(--accent-rose);
+        background-color: hsla(from var(--accent-red) h s l / 0.2);
+
+        border-radius: 3rem;
+
+        & > svg {
+            --s: 16px;
+            stroke: #e65464;
+        }
+    }
+
+    &:is(:hover, :focus-visible) {
+        border-color: #ff6575;
+        box-shadow:
+            0 0 12px rgba(255, 65, 85, 0.4),
+            0 0 28px rgba(255, 65, 85, 0.25);
+    }
 }
 
 header #lightDark {

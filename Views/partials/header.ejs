@@ -48,17 +48,15 @@
                 <span>8&nbsp;am - 6&nbsp;pm</span>
             </dd>
         </dl>
-        <dl>
-            <dt><svg><use href="/__header.svg#rotate-cw-clock"></use></svg></dt>
-            <dd>
-                <strong>After-Hours Road Service</strong>
-                <span>24 hours, Mon-Sun</span>
-            </dd>
-        </dl>
 
         <% if (__tel.trim()) { %>
             <a href="tel:+1<%= __tel %>" id="ctaCall" role="button">
                 <svg><use href="/__header.svg#phone"></use></svg>
+                <span>Call <%= (phone?.trim() || __tel).replace(/-/g, ".") %></span>
+                <div class="wh">
+                    <svg><use href="/__header.svg#rotate-cw-clock"></use></svg>
+                    <small>24/7</small>
+                </div>
             </a>
         <% } %>
 
